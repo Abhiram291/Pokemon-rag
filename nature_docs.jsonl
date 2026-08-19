@@ -1,0 +1,25 @@
+{"id": "hardy", "text": "The Hardy nature. This is a neutral nature with no stat changes."}
+{"id": "bold", "text": "The Bold nature. Raises defense by 10% and lowers attack by 10%. Likes Sour-flavored food, dislikes Spicy-flavored food."}
+{"id": "modest", "text": "The Modest nature. Raises special attack by 10% and lowers attack by 10%. Likes Dry-flavored food, dislikes Spicy-flavored food."}
+{"id": "calm", "text": "The Calm nature. Raises special defense by 10% and lowers attack by 10%. Likes Bitter-flavored food, dislikes Spicy-flavored food."}
+{"id": "timid", "text": "The Timid nature. Raises speed by 10% and lowers attack by 10%. Likes Sweet-flavored food, dislikes Spicy-flavored food."}
+{"id": "lonely", "text": "The Lonely nature. Raises attack by 10% and lowers defense by 10%. Likes Spicy-flavored food, dislikes Sour-flavored food."}
+{"id": "docile", "text": "The Docile nature. This is a neutral nature with no stat changes."}
+{"id": "mild", "text": "The Mild nature. Raises special attack by 10% and lowers defense by 10%. Likes Dry-flavored food, dislikes Sour-flavored food."}
+{"id": "gentle", "text": "The Gentle nature. Raises special defense by 10% and lowers defense by 10%. Likes Bitter-flavored food, dislikes Sour-flavored food."}
+{"id": "hasty", "text": "The Hasty nature. Raises speed by 10% and lowers defense by 10%. Likes Sweet-flavored food, dislikes Sour-flavored food."}
+{"id": "adamant", "text": "The Adamant nature. Raises attack by 10% and lowers special attack by 10%. Likes Spicy-flavored food, dislikes Dry-flavored food."}
+{"id": "impish", "text": "The Impish nature. Raises defense by 10% and lowers special attack by 10%. Likes Sour-flavored food, dislikes Dry-flavored food."}
+{"id": "bashful", "text": "The Bashful nature. This is a neutral nature with no stat changes."}
+{"id": "careful", "text": "The Careful nature. Raises special defense by 10% and lowers special attack by 10%. Likes Bitter-flavored food, dislikes Dry-flavored food."}
+{"id": "rash", "text": "The Rash nature. Raises special attack by 10% and lowers special defense by 10%. Likes Dry-flavored food, dislikes Bitter-flavored food."}
+{"id": "jolly", "text": "The Jolly nature. Raises speed by 10% and lowers special attack by 10%. Likes Sweet-flavored food, dislikes Dry-flavored food."}
+{"id": "naughty", "text": "The Naughty nature. Raises attack by 10% and lowers special defense by 10%. Likes Spicy-flavored food, dislikes Bitter-flavored food."}
+{"id": "lax", "text": "The Lax nature. Raises defense by 10% and lowers special defense by 10%. Likes Sour-flavored food, dislikes Bitter-flavored food."}
+{"id": "quirky", "text": "The Quirky nature. This is a neutral nature with no stat changes."}
+{"id": "naive", "text": "The Naive nature. Raises speed by 10% and lowers special defense by 10%. Likes Sweet-flavored food, dislikes Bitter-flavored food."}
+{"id": "brave", "text": "The Brave nature. Raises attack by 10% and lowers speed by 10%. Likes Spicy-flavored food, dislikes Sweet-flavored food."}
+{"id": "relaxed", "text": "The Relaxed nature. Raises defense by 10% and lowers speed by 10%. Likes Sour-flavored food, dislikes Sweet-flavored food."}
+{"id": "quiet", "text": "The Quiet nature. Raises special attack by 10% and lowers speed by 10%. Likes Dry-flavored food, dislikes Sweet-flavored food."}
+{"id": "sassy", "text": "The Sassy nature. Raises special defense by 10% and lowers speed by 10%. Likes Bitter-flavored food, dislikes Sweet-flavored food."}
+{"id": "serious", "text": "The Serious nature. This is a neutral nature with no stat changes."}

@@ -1,0 +1,553 @@
+{"id": "evolution-step-1", "text": "Bulbasaur evolves into Ivysaur by reaching level 16."}
+{"id": "evolution-step-2", "text": "Ivysaur evolves into Venusaur by reaching level 32."}
+{"id": "evolution-step-3", "text": "Charmander evolves into Charmeleon by reaching level 16."}
+{"id": "evolution-step-4", "text": "Charmeleon evolves into Charizard by reaching level 36."}
+{"id": "evolution-step-5", "text": "Squirtle evolves into Wartortle by reaching level 16."}
+{"id": "evolution-step-6", "text": "Wartortle evolves into Blastoise by reaching level 36."}
+{"id": "evolution-step-7", "text": "Caterpie evolves into Metapod by reaching level 7."}
+{"id": "evolution-step-8", "text": "Metapod evolves into Butterfree by reaching level 10."}
+{"id": "evolution-step-9", "text": "Weedle evolves into Kakuna by reaching level 7."}
+{"id": "evolution-step-10", "text": "Kakuna evolves into Beedrill by reaching level 10."}
+{"id": "evolution-step-11", "text": "Pidgey evolves into Pidgeotto by reaching level 18."}
+{"id": "evolution-step-12", "text": "Pidgeotto evolves into Pidgeot by reaching level 36."}
+{"id": "evolution-step-13", "text": "Rattata evolves into Raticate by reaching level 20."}
+{"id": "evolution-step-461", "text": "Rattata evolves into Raticate by reaching level 20, during the night."}
+{"id": "evolution-step-14", "text": "Spearow evolves into Fearow by reaching level 20."}
+{"id": "evolution-step-15", "text": "Ekans evolves into Arbok by reaching level 22."}
+{"id": "evolution-step-16", "text": "Pichu evolves into Pikachu by leveling up, with happiness at least 220."}
+{"id": "evolution-step-17", "text": "Pikachu evolves into Raichu by using a Thunder Stone."}
+{"id": "evolution-step-517", "text": "Pikachu evolves into Raichu by using a Thunder Stone."}
+{"id": "evolution-step-18", "text": "Sandshrew evolves into Sandslash by reaching level 22."}
+{"id": "evolution-step-448", "text": "Sandshrew evolves into Sandslash by using a Ice Stone."}
+{"id": "evolution-step-19", "text": "Nidoran♀ evolves into Nidorina by reaching level 16."}
+{"id": "evolution-step-20", "text": "Nidorina evolves into Nidoqueen by using a Moon Stone."}
+{"id": "evolution-step-21", "text": "Nidoran♂ evolves into Nidorino by reaching level 16."}
+{"id": "evolution-step-22", "text": "Nidorino evolves into Nidoking by using a Moon Stone."}
+{"id": "evolution-step-23", "text": "Cleffa evolves into Clefairy by leveling up, with happiness at least 160."}
+{"id": "evolution-step-24", "text": "Clefairy evolves into Clefable by using a Moon Stone."}
+{"id": "evolution-step-25", "text": "Vulpix evolves into Ninetales by using a Fire Stone."}
+{"id": "evolution-step-449", "text": "Vulpix evolves into Ninetales by using a Ice Stone."}
+{"id": "evolution-step-26", "text": "Igglybuff evolves into Jigglypuff by leveling up, with happiness at least 160."}
+{"id": "evolution-step-27", "text": "Jigglypuff evolves into Wigglytuff by using a Moon Stone."}
+{"id": "evolution-step-28", "text": "Zubat evolves into Golbat by reaching level 22."}
+{"id": "evolution-step-94", "text": "Golbat evolves into Crobat by leveling up, with happiness at least 160."}
+{"id": "evolution-step-29", "text": "Oddish evolves into Gloom by reaching level 21."}
+{"id": "evolution-step-30", "text": "Gloom evolves into Vileplume by using a Leaf Stone."}
+{"id": "evolution-step-100", "text": "Gloom evolves into Bellossom by using a Sun Stone."}
+{"id": "evolution-step-31", "text": "Paras evolves into Parasect by reaching level 24."}
+{"id": "evolution-step-32", "text": "Venonat evolves into Venomoth by reaching level 31."}
+{"id": "evolution-step-33", "text": "Diglett evolves into Dugtrio by reaching level 26."}
+{"id": "evolution-step-518", "text": "Diglett evolves into Dugtrio by reaching level 26."}
+{"id": "evolution-step-34", "text": "Meowth evolves into Persian by reaching level 28."}
+{"id": "evolution-step-450", "text": "Meowth evolves into Persian by leveling up, with happiness at least 160."}
+{"id": "evolution-step-451", "text": "Meowth evolves into Perrserker by reaching level 28."}
+{"id": "evolution-step-35", "text": "Psyduck evolves into Golduck by reaching level 33."}
+{"id": "evolution-step-36", "text": "Mankey evolves into Primeape by reaching level 28."}
+{"id": "evolution-step-504", "text": "Primeape evolves into Annihilape by use move."}
+{"id": "evolution-step-37", "text": "Growlithe evolves into Arcanine by using a Fire Stone."}
+{"id": "evolution-step-523", "text": "Growlithe evolves into Arcanine by using a Fire Stone."}
+{"id": "evolution-step-38", "text": "Poliwag evolves into Poliwhirl by reaching level 25."}
+{"id": "evolution-step-39", "text": "Poliwhirl evolves into Poliwrath by using a Water Stone."}
+{"id": "evolution-step-104", "text": "Poliwhirl evolves into Politoed by trade or linking cord, while holding King’s Rock."}
+{"id": "evolution-step-40", "text": "Abra evolves into Kadabra by reaching level 16."}
+{"id": "evolution-step-41", "text": "Kadabra evolves into Alakazam by trade or linking cord."}
+{"id": "evolution-step-42", "text": "Machop evolves into Machoke by reaching level 28."}
+{"id": "evolution-step-43", "text": "Machoke evolves into Machamp by trade or linking cord."}
+{"id": "evolution-step-44", "text": "Bellsprout evolves into Weepinbell by reaching level 21."}
+{"id": "evolution-step-45", "text": "Weepinbell evolves into Victreebel by using a Leaf Stone."}
+{"id": "evolution-step-46", "text": "Tentacool evolves into Tentacruel by reaching level 30."}
+{"id": "evolution-step-47", "text": "Geodude evolves into Graveler by reaching level 25."}
+{"id": "evolution-step-48", "text": "Graveler evolves into Golem by trade or linking cord."}
+{"id": "evolution-step-519", "text": "Geodude evolves into Graveler by reaching level 25."}
+{"id": "evolution-step-520", "text": "Graveler evolves into Golem by trade or linking cord."}
+{"id": "evolution-step-49", "text": "Ponyta evolves into Rapidash by reaching level 40."}
+{"id": "evolution-step-535", "text": "Ponyta evolves into Rapidash by reaching level 40."}
+{"id": "evolution-step-50", "text": "Slowpoke evolves into Slowbro by reaching level 37."}
+{"id": "evolution-step-111", "text": "Slowpoke evolves into Slowking by trade or linking cord, while holding King’s Rock."}
+{"id": "evolution-step-452", "text": "Slowpoke evolves into Slowbro by using a Galarica Cuff."}
+{"id": "evolution-step-453", "text": "Slowpoke evolves into Slowking by using a Galarica Wreath."}
+{"id": "evolution-step-51", "text": "Magnemite evolves into Magneton by reaching level 30."}
+{"id": "evolution-step-230", "text": "Magneton evolves into Magnezone by leveling up, at Mt. Coronet."}
+{"id": "evolution-step-322", "text": "Magneton evolves into Magnezone by leveling up, at Chargestone Cave."}
+{"id": "evolution-step-362", "text": "Magneton evolves into Magnezone by leveling up, at Route 13."}
+{"id": "evolution-step-366", "text": "Magneton evolves into Magnezone by leveling up, at Blush Mountain."}
+{"id": "evolution-step-368", "text": "Magneton evolves into Magnezone by leveling up, at Vast Poni Canyon."}
+{"id": "evolution-step-406", "text": "Magneton evolves into Magnezone by using a Thunder Stone."}
+{"id": "evolution-step-546", "text": "Magneton evolves into Magnezone by leveling up, at New Mauville."}
+{"id": "evolution-step-52", "text": "Doduo evolves into Dodrio by reaching level 31."}
+{"id": "evolution-step-53", "text": "Seel evolves into Dewgong by reaching level 34."}
+{"id": "evolution-step-54", "text": "Grimer evolves into Muk by reaching level 38."}
+{"id": "evolution-step-521", "text": "Grimer evolves into Muk by reaching level 38."}
+{"id": "evolution-step-55", "text": "Shellder evolves into Cloyster by using a Water Stone."}
+{"id": "evolution-step-56", "text": "Gastly evolves into Haunter by reaching level 25."}
+{"id": "evolution-step-57", "text": "Haunter evolves into Gengar by trade or linking cord."}
+{"id": "evolution-step-58", "text": "Drowzee evolves into Hypno by reaching level 26."}
+{"id": "evolution-step-59", "text": "Krabby evolves into Kingler by reaching level 28."}
+{"id": "evolution-step-60", "text": "Voltorb evolves into Electrode by reaching level 30."}
+{"id": "evolution-step-524", "text": "Voltorb evolves into Electrode by using a Leaf Stone."}
+{"id": "evolution-step-61", "text": "Exeggcute evolves into Exeggutor by using a Leaf Stone."}
+{"id": "evolution-step-522", "text": "Exeggcute evolves into Exeggutor by using a Leaf Stone."}
+{"id": "evolution-step-62", "text": "Cubone evolves into Marowak by reaching level 28."}
+{"id": "evolution-step-367", "text": "Cubone evolves into Marowak by reaching level 28, during the night."}
+{"id": "evolution-step-63", "text": "Tyrogue evolves into Hitmonlee by reaching level 20, if Attack is higher than Defense."}
+{"id": "evolution-step-64", "text": "Tyrogue evolves into Hitmonchan by reaching level 20, if Defense is higher than Attack."}
+{"id": "evolution-step-126", "text": "Tyrogue evolves into Hitmontop by reaching level 20, if Attack equals Defense."}
+{"id": "evolution-step-65", "text": "Koffing evolves into Weezing by reaching level 35."}
+{"id": "evolution-step-536", "text": "Koffing evolves into Weezing by reaching level 35."}
+{"id": "evolution-step-66", "text": "Rhyhorn evolves into Rhydon by reaching level 42."}
+{"id": "evolution-step-232", "text": "Rhydon evolves into Rhyperior by trade or linking cord, while holding Protector."}
+{"id": "evolution-step-67", "text": "Happiny evolves into Chansey by leveling up, while holding Oval Stone, during the day."}
+{"id": "evolution-step-127", "text": "Chansey evolves into Blissey by leveling up, with happiness at least 160."}
+{"id": "evolution-step-68", "text": "Horsea evolves into Seadra by reaching level 32."}
+{"id": "evolution-step-123", "text": "Seadra evolves into Kingdra by trade or linking cord, while holding Dragon Scale."}
+{"id": "evolution-step-69", "text": "Goldeen evolves into Seaking by reaching level 33."}
+{"id": "evolution-step-70", "text": "Staryu evolves into Starmie by using a Water Stone."}
+{"id": "evolution-step-71", "text": "Mime Jr. evolves into Mr. Mime by leveling up, while knowing the move Mimic."}
+{"id": "evolution-step-455", "text": "Mr. Mime evolves into Mr. Rime by reaching level 42."}
+{"id": "evolution-step-537", "text": "Mime Jr. evolves into Mr. Mime by leveling up, while knowing the move Mimic."}
+{"id": "evolution-step-72", "text": "Smoochum evolves into Jynx by reaching level 30."}
+{"id": "evolution-step-73", "text": "Elekid evolves into Electabuzz by reaching level 30."}
+{"id": "evolution-step-234", "text": "Electabuzz evolves into Electivire by trade or linking cord, while holding Electirizer."}
+{"id": "evolution-step-74", "text": "Magby evolves into Magmar by reaching level 30."}
+{"id": "evolution-step-235", "text": "Magmar evolves into Magmortar by trade or linking cord, while holding Magmarizer."}
+{"id": "evolution-step-75", "text": "Magikarp evolves into Gyarados by reaching level 20."}
+{"id": "evolution-step-76", "text": "Eevee evolves into Vaporeon by using a Water Stone."}
+{"id": "evolution-step-77", "text": "Eevee evolves into Jolteon by using a Thunder Stone."}
+{"id": "evolution-step-78", "text": "Eevee evolves into Flareon by using a Fire Stone."}
+{"id": "evolution-step-109", "text": "Eevee evolves into Espeon by leveling up, during the day, with happiness at least 160."}
+{"id": "evolution-step-110", "text": "Eevee evolves into Umbreon by leveling up, during the night, with happiness at least 160."}
+{"id": "evolution-step-238", "text": "Eevee evolves into Leafeon by leveling up, at Eterna Forest."}
+{"id": "evolution-step-239", "text": "Eevee evolves into Glaceon by leveling up, at Route 217."}
+{"id": "evolution-step-324", "text": "Eevee evolves into Leafeon by leveling up, at Pinwheel Forest."}
+{"id": "evolution-step-325", "text": "Eevee evolves into Glaceon by leveling up, at Twist Mountain."}
+{"id": "evolution-step-361", "text": "Eevee evolves into Sylveon by leveling up, with affection at least 2, while knowing a Fairy-type move."}
+{"id": "evolution-step-363", "text": "Eevee evolves into Leafeon by leveling up, at Route 20."}
+{"id": "evolution-step-364", "text": "Eevee evolves into Glaceon by leveling up, at Frost Cavern."}
+{"id": "evolution-step-407", "text": "Eevee evolves into Leafeon by using a Leaf Stone."}
+{"id": "evolution-step-408", "text": "Eevee evolves into Glaceon by using a Ice Stone."}
+{"id": "evolution-step-409", "text": "Eevee evolves into Sylveon by leveling up, with happiness at least 160, while knowing a Fairy-type move."}
+{"id": "evolution-step-548", "text": "Eevee evolves into Leafeon by leveling up, at Petalburg Woods."}
+{"id": "evolution-step-549", "text": "Eevee evolves into Glaceon by leveling up, at Shoal Cave."}
+{"id": "evolution-step-550", "text": "Eevee evolves into Leafeon by leveling up, at Lush Jungle."}
+{"id": "evolution-step-551", "text": "Eevee evolves into Glaceon by leveling up, at Mount Lanakila."}
+{"id": "evolution-step-79", "text": "Omanyte evolves into Omastar by reaching level 40."}
+{"id": "evolution-step-80", "text": "Kabuto evolves into Kabutops by reaching level 40."}
+{"id": "evolution-step-81", "text": "Munchlax evolves into Snorlax by leveling up, with happiness at least 160."}
+{"id": "evolution-step-82", "text": "Dratini evolves into Dragonair by reaching level 30."}
+{"id": "evolution-step-83", "text": "Dragonair evolves into Dragonite by reaching level 55."}
+{"id": "evolution-step-84", "text": "Chikorita evolves into Bayleef by reaching level 16."}
+{"id": "evolution-step-85", "text": "Bayleef evolves into Meganium by reaching level 32."}
+{"id": "evolution-step-86", "text": "Cyndaquil evolves into Quilava by reaching level 14."}
+{"id": "evolution-step-87", "text": "Quilava evolves into Typhlosion by reaching level 36."}
+{"id": "evolution-step-525", "text": "Cyndaquil evolves into Quilava by reaching level 17."}
+{"id": "evolution-step-526", "text": "Quilava evolves into Typhlosion by reaching level 36."}
+{"id": "evolution-step-88", "text": "Totodile evolves into Croconaw by reaching level 18."}
+{"id": "evolution-step-89", "text": "Croconaw evolves into Feraligatr by reaching level 30."}
+{"id": "evolution-step-90", "text": "Sentret evolves into Furret by reaching level 15."}
+{"id": "evolution-step-91", "text": "Hoothoot evolves into Noctowl by reaching level 20."}
+{"id": "evolution-step-92", "text": "Ledyba evolves into Ledian by reaching level 18."}
+{"id": "evolution-step-93", "text": "Spinarak evolves into Ariados by reaching level 22."}
+{"id": "evolution-step-95", "text": "Chinchou evolves into Lanturn by reaching level 27."}
+{"id": "evolution-step-96", "text": "Togepi evolves into Togetic by leveling up, with happiness at least 160."}
+{"id": "evolution-step-236", "text": "Togetic evolves into Togekiss by using a Shiny Stone."}
+{"id": "evolution-step-97", "text": "Natu evolves into Xatu by reaching level 25."}
+{"id": "evolution-step-98", "text": "Mareep evolves into Flaaffy by reaching level 15."}
+{"id": "evolution-step-99", "text": "Flaaffy evolves into Ampharos by reaching level 30."}
+{"id": "evolution-step-101", "text": "Azurill evolves into Marill by leveling up, with happiness at least 160."}
+{"id": "evolution-step-102", "text": "Marill evolves into Azumarill by reaching level 18."}
+{"id": "evolution-step-103", "text": "Bonsly evolves into Sudowoodo by leveling up, while knowing the move Mimic."}
+{"id": "evolution-step-105", "text": "Hoppip evolves into Skiploom by reaching level 18."}
+{"id": "evolution-step-106", "text": "Skiploom evolves into Jumpluff by reaching level 27."}
+{"id": "evolution-step-107", "text": "Sunkern evolves into Sunflora by using a Sun Stone."}
+{"id": "evolution-step-108", "text": "Wooper evolves into Quagsire by reaching level 20."}
+{"id": "evolution-step-505", "text": "Wooper evolves into Clodsire by reaching level 20."}
+{"id": "evolution-step-112", "text": "Wynaut evolves into Wobbuffet by reaching level 15."}
+{"id": "evolution-step-113", "text": "Pineco evolves into Forretress by reaching level 31."}
+{"id": "evolution-step-114", "text": "Onix evolves into Steelix by trade or linking cord, while holding Metal Coat."}
+{"id": "evolution-step-115", "text": "Snubbull evolves into Granbull by reaching level 23."}
+{"id": "evolution-step-116", "text": "Scyther evolves into Scizor by trade or linking cord, while holding Metal Coat."}
+{"id": "evolution-step-463", "text": "Scyther evolves into Kleavor by using a Black Augurite."}
+{"id": "evolution-step-117", "text": "Teddiursa evolves into Ursaring by reaching level 30."}
+{"id": "evolution-step-464", "text": "Ursaring evolves into Ursaluna by using a Peat Block, during the full-moon."}
+{"id": "evolution-step-118", "text": "Slugma evolves into Magcargo by reaching level 38."}
+{"id": "evolution-step-119", "text": "Swinub evolves into Piloswine by reaching level 33."}
+{"id": "evolution-step-241", "text": "Piloswine evolves into Mamoswine by leveling up, while knowing the move Ancient Power."}
+{"id": "evolution-step-120", "text": "Remoraid evolves into Octillery by reaching level 25."}
+{"id": "evolution-step-121", "text": "Mantyke evolves into Mantine by leveling up."}
+{"id": "evolution-step-122", "text": "Houndour evolves into Houndoom by reaching level 24."}
+{"id": "evolution-step-124", "text": "Phanpy evolves into Donphan by reaching level 25."}
+{"id": "evolution-step-125", "text": "Porygon evolves into Porygon2 by trade or linking cord, while holding Upgrade."}
+{"id": "evolution-step-242", "text": "Porygon2 evolves into Porygon-Z by trade or linking cord, while holding Dubious Disc."}
+{"id": "evolution-step-128", "text": "Larvitar evolves into Pupitar by reaching level 30."}
+{"id": "evolution-step-129", "text": "Pupitar evolves into Tyranitar by reaching level 55."}
+{"id": "evolution-step-130", "text": "Treecko evolves into Grovyle by reaching level 16."}
+{"id": "evolution-step-131", "text": "Grovyle evolves into Sceptile by reaching level 36."}
+{"id": "evolution-step-132", "text": "Torchic evolves into Combusken by reaching level 16."}
+{"id": "evolution-step-133", "text": "Combusken evolves into Blaziken by reaching level 36."}
+{"id": "evolution-step-134", "text": "Mudkip evolves into Marshtomp by reaching level 16."}
+{"id": "evolution-step-135", "text": "Marshtomp evolves into Swampert by reaching level 36."}
+{"id": "evolution-step-136", "text": "Poochyena evolves into Mightyena by reaching level 18."}
+{"id": "evolution-step-137", "text": "Zigzagoon evolves into Linoone by reaching level 20."}
+{"id": "evolution-step-457", "text": "Linoone evolves into Obstagoon by reaching level 35, during the night."}
+{"id": "evolution-step-538", "text": "Zigzagoon evolves into Linoone by reaching level 20."}
+{"id": "evolution-step-138", "text": "Wurmple evolves into Silcoon by reaching level 7."}
+{"id": "evolution-step-139", "text": "Silcoon evolves into Beautifly by reaching level 10."}
+{"id": "evolution-step-140", "text": "Wurmple evolves into Cascoon by reaching level 7."}
+{"id": "evolution-step-141", "text": "Cascoon evolves into Dustox by reaching level 10."}
+{"id": "evolution-step-142", "text": "Lotad evolves into Lombre by reaching level 14."}
+{"id": "evolution-step-143", "text": "Lombre evolves into Ludicolo by using a Water Stone."}
+{"id": "evolution-step-144", "text": "Seedot evolves into Nuzleaf by reaching level 14."}
+{"id": "evolution-step-145", "text": "Nuzleaf evolves into Shiftry by using a Leaf Stone."}
+{"id": "evolution-step-146", "text": "Taillow evolves into Swellow by reaching level 22."}
+{"id": "evolution-step-147", "text": "Wingull evolves into Pelipper by reaching level 25."}
+{"id": "evolution-step-148", "text": "Ralts evolves into Kirlia by reaching level 20."}
+{"id": "evolution-step-149", "text": "Kirlia evolves into Gardevoir by reaching level 30."}
+{"id": "evolution-step-243", "text": "Kirlia evolves into Gallade by using a Dawn Stone, if male."}
+{"id": "evolution-step-150", "text": "Surskit evolves into Masquerain by reaching level 22."}
+{"id": "evolution-step-151", "text": "Shroomish evolves into Breloom by reaching level 23."}
+{"id": "evolution-step-152", "text": "Slakoth evolves into Vigoroth by reaching level 18."}
+{"id": "evolution-step-153", "text": "Vigoroth evolves into Slaking by reaching level 36."}
+{"id": "evolution-step-154", "text": "Nincada evolves into Ninjask by reaching level 20."}
+{"id": "evolution-step-155", "text": "Nincada evolves into Shedinja by leveling up with an open party slot and a spare Poke Ball."}
+{"id": "evolution-step-156", "text": "Whismur evolves into Loudred by reaching level 20."}
+{"id": "evolution-step-157", "text": "Loudred evolves into Exploud by reaching level 40."}
+{"id": "evolution-step-158", "text": "Makuhita evolves into Hariyama by reaching level 24."}
+{"id": "evolution-step-159", "text": "Skitty evolves into Delcatty by using a Moon Stone."}
+{"id": "evolution-step-160", "text": "Aron evolves into Lairon by reaching level 32."}
+{"id": "evolution-step-161", "text": "Lairon evolves into Aggron by reaching level 42."}
+{"id": "evolution-step-162", "text": "Meditite evolves into Medicham by reaching level 37."}
+{"id": "evolution-step-163", "text": "Electrike evolves into Manectric by reaching level 26."}
+{"id": "evolution-step-164", "text": "Budew evolves into Roselia by leveling up, during the day, with happiness at least 160."}
+{"id": "evolution-step-204", "text": "Roselia evolves into Roserade by using a Shiny Stone."}
+{"id": "evolution-step-165", "text": "Gulpin evolves into Swalot by reaching level 26."}
+{"id": "evolution-step-166", "text": "Carvanha evolves into Sharpedo by reaching level 30."}
+{"id": "evolution-step-167", "text": "Wailmer evolves into Wailord by reaching level 40."}
+{"id": "evolution-step-168", "text": "Numel evolves into Camerupt by reaching level 33."}
+{"id": "evolution-step-169", "text": "Spoink evolves into Grumpig by reaching level 32."}
+{"id": "evolution-step-170", "text": "Trapinch evolves into Vibrava by reaching level 35."}
+{"id": "evolution-step-171", "text": "Vibrava evolves into Flygon by reaching level 45."}
+{"id": "evolution-step-172", "text": "Cacnea evolves into Cacturne by reaching level 32."}
+{"id": "evolution-step-173", "text": "Swablu evolves into Altaria by reaching level 35."}
+{"id": "evolution-step-174", "text": "Barboach evolves into Whiscash by reaching level 30."}
+{"id": "evolution-step-175", "text": "Corphish evolves into Crawdaunt by reaching level 30."}
+{"id": "evolution-step-176", "text": "Baltoy evolves into Claydol by reaching level 36."}
+{"id": "evolution-step-177", "text": "Lileep evolves into Cradily by reaching level 40."}
+{"id": "evolution-step-178", "text": "Anorith evolves into Armaldo by reaching level 40."}
+{"id": "evolution-step-179", "text": "Feebas evolves into Milotic by leveling up, with beauty at least 170."}
+{"id": "evolution-step-321", "text": "Feebas evolves into Milotic by trade or linking cord, while holding Prism Scale."}
+{"id": "evolution-step-553", "text": "Feebas evolves into Milotic by leveling up, with beauty at least 170."}
+{"id": "evolution-step-180", "text": "Shuppet evolves into Banette by reaching level 37."}
+{"id": "evolution-step-181", "text": "Duskull evolves into Dusclops by reaching level 37."}
+{"id": "evolution-step-245", "text": "Dusclops evolves into Dusknoir by trade or linking cord, while holding Reaper Cloth."}
+{"id": "evolution-step-182", "text": "Chingling evolves into Chimecho by leveling up, during the night, with happiness at least 220."}
+{"id": "evolution-step-183", "text": "Snorunt evolves into Glalie by reaching level 42."}
+{"id": "evolution-step-246", "text": "Snorunt evolves into Froslass by using a Dawn Stone, if female."}
+{"id": "evolution-step-184", "text": "Spheal evolves into Sealeo by reaching level 32."}
+{"id": "evolution-step-185", "text": "Sealeo evolves into Walrein by reaching level 44."}
+{"id": "evolution-step-186", "text": "Clamperl evolves into Huntail by trade or linking cord, while holding Deep Sea Tooth."}
+{"id": "evolution-step-187", "text": "Clamperl evolves into Gorebyss by trade or linking cord, while holding Deep Sea Scale."}
+{"id": "evolution-step-188", "text": "Bagon evolves into Shelgon by reaching level 30."}
+{"id": "evolution-step-189", "text": "Shelgon evolves into Salamence by reaching level 50."}
+{"id": "evolution-step-190", "text": "Beldum evolves into Metang by reaching level 20."}
+{"id": "evolution-step-191", "text": "Metang evolves into Metagross by reaching level 45."}
+{"id": "evolution-step-192", "text": "Turtwig evolves into Grotle by reaching level 18."}
+{"id": "evolution-step-193", "text": "Grotle evolves into Torterra by reaching level 32."}
+{"id": "evolution-step-194", "text": "Chimchar evolves into Monferno by reaching level 14."}
+{"id": "evolution-step-195", "text": "Monferno evolves into Infernape by reaching level 36."}
+{"id": "evolution-step-196", "text": "Piplup evolves into Prinplup by reaching level 16."}
+{"id": "evolution-step-197", "text": "Prinplup evolves into Empoleon by reaching level 36."}
+{"id": "evolution-step-198", "text": "Starly evolves into Staravia by reaching level 14."}
+{"id": "evolution-step-199", "text": "Staravia evolves into Staraptor by reaching level 34."}
+{"id": "evolution-step-200", "text": "Bidoof evolves into Bibarel by reaching level 15."}
+{"id": "evolution-step-201", "text": "Kricketot evolves into Kricketune by reaching level 10."}
+{"id": "evolution-step-202", "text": "Shinx evolves into Luxio by reaching level 15."}
+{"id": "evolution-step-203", "text": "Luxio evolves into Luxray by reaching level 30."}
+{"id": "evolution-step-205", "text": "Cranidos evolves into Rampardos by reaching level 30."}
+{"id": "evolution-step-206", "text": "Shieldon evolves into Bastiodon by reaching level 30."}
+{"id": "evolution-step-207", "text": "Burmy evolves into Wormadam by reaching level 20, if female."}
+{"id": "evolution-step-208", "text": "Burmy evolves into Mothim by reaching level 20, if male."}
+{"id": "evolution-step-209", "text": "Combee evolves into Vespiquen by reaching level 21, if female."}
+{"id": "evolution-step-210", "text": "Buizel evolves into Floatzel by reaching level 26."}
+{"id": "evolution-step-211", "text": "Cherubi evolves into Cherrim by reaching level 25."}
+{"id": "evolution-step-212", "text": "Shellos evolves into Gastrodon by reaching level 30."}
+{"id": "evolution-step-213", "text": "Aipom evolves into Ambipom by leveling up, while knowing the move Double Hit."}
+{"id": "evolution-step-214", "text": "Drifloon evolves into Drifblim by reaching level 28."}
+{"id": "evolution-step-215", "text": "Buneary evolves into Lopunny by leveling up, with happiness at least 160."}
+{"id": "evolution-step-216", "text": "Misdreavus evolves into Mismagius by using a Dusk Stone."}
+{"id": "evolution-step-217", "text": "Murkrow evolves into Honchkrow by using a Dusk Stone."}
+{"id": "evolution-step-218", "text": "Glameow evolves into Purugly by reaching level 38."}
+{"id": "evolution-step-219", "text": "Stunky evolves into Skuntank by reaching level 34."}
+{"id": "evolution-step-220", "text": "Bronzor evolves into Bronzong by reaching level 33."}
+{"id": "evolution-step-221", "text": "Gible evolves into Gabite by reaching level 24."}
+{"id": "evolution-step-222", "text": "Gabite evolves into Garchomp by reaching level 48."}
+{"id": "evolution-step-223", "text": "Riolu evolves into Lucario by leveling up, during the day, with happiness at least 160."}
+{"id": "evolution-step-224", "text": "Hippopotas evolves into Hippowdon by reaching level 34."}
+{"id": "evolution-step-225", "text": "Skorupi evolves into Drapion by reaching level 40."}
+{"id": "evolution-step-226", "text": "Croagunk evolves into Toxicroak by reaching level 37."}
+{"id": "evolution-step-227", "text": "Finneon evolves into Lumineon by reaching level 31."}
+{"id": "evolution-step-228", "text": "Snover evolves into Abomasnow by reaching level 40."}
+{"id": "evolution-step-229", "text": "Sneasel evolves into Weavile by leveling up, while holding Razor Claw, during the night."}
+{"id": "evolution-step-466", "text": "Sneasel evolves into Sneasler by leveling up, while holding Razor Claw, during the day."}
+{"id": "evolution-step-231", "text": "Lickitung evolves into Lickilicky by leveling up, while knowing the move Rollout."}
+{"id": "evolution-step-233", "text": "Tangela evolves into Tangrowth by leveling up, while knowing the move Ancient Power."}
+{"id": "evolution-step-237", "text": "Yanma evolves into Yanmega by leveling up, while knowing the move Ancient Power."}
+{"id": "evolution-step-240", "text": "Gligar evolves into Gliscor by leveling up, while holding Razor Fang, during the night."}
+{"id": "evolution-step-244", "text": "Nosepass evolves into Probopass by leveling up, at Mt. Coronet."}
+{"id": "evolution-step-323", "text": "Nosepass evolves into Probopass by leveling up, at Chargestone Cave."}
+{"id": "evolution-step-365", "text": "Nosepass evolves into Probopass by leveling up, at Route 13."}
+{"id": "evolution-step-369", "text": "Nosepass evolves into Probopass by leveling up, at Blush Mountain."}
+{"id": "evolution-step-370", "text": "Nosepass evolves into Probopass by leveling up, at Vast Poni Canyon."}
+{"id": "evolution-step-514", "text": "Nosepass evolves into Probopass by using a Thunder Stone."}
+{"id": "evolution-step-547", "text": "Nosepass evolves into Probopass by leveling up, at New Mauville."}
+{"id": "evolution-step-247", "text": "Snivy evolves into Servine by reaching level 17."}
+{"id": "evolution-step-248", "text": "Servine evolves into Serperior by reaching level 36."}
+{"id": "evolution-step-249", "text": "Tepig evolves into Pignite by reaching level 17."}
+{"id": "evolution-step-250", "text": "Pignite evolves into Emboar by reaching level 36."}
+{"id": "evolution-step-251", "text": "Oshawott evolves into Dewott by reaching level 17."}
+{"id": "evolution-step-252", "text": "Dewott evolves into Samurott by reaching level 36."}
+{"id": "evolution-step-527", "text": "Dewott evolves into Samurott by reaching level 36."}
+{"id": "evolution-step-253", "text": "Patrat evolves into Watchog by reaching level 20."}
+{"id": "evolution-step-254", "text": "Lillipup evolves into Herdier by reaching level 16."}
+{"id": "evolution-step-255", "text": "Herdier evolves into Stoutland by reaching level 32."}
+{"id": "evolution-step-256", "text": "Purrloin evolves into Liepard by reaching level 20."}
+{"id": "evolution-step-257", "text": "Pansage evolves into Simisage by using a Leaf Stone."}
+{"id": "evolution-step-258", "text": "Pansear evolves into Simisear by using a Fire Stone."}
+{"id": "evolution-step-259", "text": "Panpour evolves into Simipour by using a Water Stone."}
+{"id": "evolution-step-260", "text": "Munna evolves into Musharna by using a Moon Stone."}
+{"id": "evolution-step-261", "text": "Pidove evolves into Tranquill by reaching level 21."}
+{"id": "evolution-step-262", "text": "Tranquill evolves into Unfezant by reaching level 32."}
+{"id": "evolution-step-263", "text": "Blitzle evolves into Zebstrika by reaching level 27."}
+{"id": "evolution-step-264", "text": "Roggenrola evolves into Boldore by reaching level 25."}
+{"id": "evolution-step-265", "text": "Boldore evolves into Gigalith by trade or linking cord."}
+{"id": "evolution-step-266", "text": "Woobat evolves into Swoobat by leveling up, with happiness at least 160."}
+{"id": "evolution-step-267", "text": "Drilbur evolves into Excadrill by reaching level 31."}
+{"id": "evolution-step-268", "text": "Timburr evolves into Gurdurr by reaching level 25."}
+{"id": "evolution-step-269", "text": "Gurdurr evolves into Conkeldurr by trade or linking cord."}
+{"id": "evolution-step-270", "text": "Tympole evolves into Palpitoad by reaching level 25."}
+{"id": "evolution-step-271", "text": "Palpitoad evolves into Seismitoad by reaching level 36."}
+{"id": "evolution-step-272", "text": "Sewaddle evolves into Swadloon by reaching level 20."}
+{"id": "evolution-step-273", "text": "Swadloon evolves into Leavanny by leveling up, with happiness at least 220."}
+{"id": "evolution-step-274", "text": "Venipede evolves into Whirlipede by reaching level 22."}
+{"id": "evolution-step-275", "text": "Whirlipede evolves into Scolipede by reaching level 30."}
+{"id": "evolution-step-276", "text": "Cottonee evolves into Whimsicott by using a Sun Stone."}
+{"id": "evolution-step-277", "text": "Petilil evolves into Lilligant by using a Sun Stone."}
+{"id": "evolution-step-528", "text": "Petilil evolves into Lilligant by using a Sun Stone."}
+{"id": "evolution-step-278", "text": "Sandile evolves into Krokorok by reaching level 29."}
+{"id": "evolution-step-279", "text": "Krokorok evolves into Krookodile by reaching level 40."}
+{"id": "evolution-step-280", "text": "Darumaka evolves into Darmanitan by reaching level 35."}
+{"id": "evolution-step-458", "text": "Darumaka evolves into Darmanitan by using a Ice Stone."}
+{"id": "evolution-step-281", "text": "Dwebble evolves into Crustle by reaching level 34."}
+{"id": "evolution-step-282", "text": "Scraggy evolves into Scrafty by reaching level 39."}
+{"id": "evolution-step-283", "text": "Yamask evolves into Cofagrigus by reaching level 34."}
+{"id": "evolution-step-459", "text": "Yamask evolves into Runerigus by go somewhere after taking damage."}
+{"id": "evolution-step-284", "text": "Tirtouga evolves into Carracosta by reaching level 37."}
+{"id": "evolution-step-285", "text": "Archen evolves into Archeops by reaching level 37."}
+{"id": "evolution-step-286", "text": "Trubbish evolves into Garbodor by reaching level 36."}
+{"id": "evolution-step-287", "text": "Zorua evolves into Zoroark by reaching level 30."}
+{"id": "evolution-step-529", "text": "Zorua evolves into Zoroark by reaching level 30."}
+{"id": "evolution-step-288", "text": "Minccino evolves into Cinccino by using a Shiny Stone."}
+{"id": "evolution-step-289", "text": "Gothita evolves into Gothorita by reaching level 32."}
+{"id": "evolution-step-290", "text": "Gothorita evolves into Gothitelle by reaching level 41."}
+{"id": "evolution-step-291", "text": "Solosis evolves into Duosion by reaching level 32."}
+{"id": "evolution-step-292", "text": "Duosion evolves into Reuniclus by reaching level 41."}
+{"id": "evolution-step-293", "text": "Ducklett evolves into Swanna by reaching level 35."}
+{"id": "evolution-step-294", "text": "Vanillite evolves into Vanillish by reaching level 35."}
+{"id": "evolution-step-295", "text": "Vanillish evolves into Vanilluxe by reaching level 47."}
+{"id": "evolution-step-296", "text": "Deerling evolves into Sawsbuck by reaching level 34."}
+{"id": "evolution-step-297", "text": "Karrablast evolves into Escavalier by trade or linking cord."}
+{"id": "evolution-step-298", "text": "Foongus evolves into Amoonguss by reaching level 39."}
+{"id": "evolution-step-299", "text": "Frillish evolves into Jellicent by reaching level 40."}
+{"id": "evolution-step-300", "text": "Joltik evolves into Galvantula by reaching level 36."}
+{"id": "evolution-step-301", "text": "Ferroseed evolves into Ferrothorn by reaching level 40."}
+{"id": "evolution-step-302", "text": "Klink evolves into Klang by reaching level 38."}
+{"id": "evolution-step-303", "text": "Klang evolves into Klinklang by reaching level 49."}
+{"id": "evolution-step-304", "text": "Tynamo evolves into Eelektrik by reaching level 39."}
+{"id": "evolution-step-305", "text": "Eelektrik evolves into Eelektross by using a Thunder Stone."}
+{"id": "evolution-step-306", "text": "Elgyem evolves into Beheeyem by reaching level 42."}
+{"id": "evolution-step-307", "text": "Litwick evolves into Lampent by reaching level 41."}
+{"id": "evolution-step-308", "text": "Lampent evolves into Chandelure by using a Dusk Stone."}
+{"id": "evolution-step-309", "text": "Axew evolves into Fraxure by reaching level 38."}
+{"id": "evolution-step-310", "text": "Fraxure evolves into Haxorus by reaching level 48."}
+{"id": "evolution-step-311", "text": "Cubchoo evolves into Beartic by reaching level 37."}
+{"id": "evolution-step-312", "text": "Shelmet evolves into Accelgor by trade or linking cord."}
+{"id": "evolution-step-313", "text": "Mienfoo evolves into Mienshao by reaching level 50."}
+{"id": "evolution-step-314", "text": "Golett evolves into Golurk by reaching level 43."}
+{"id": "evolution-step-315", "text": "Pawniard evolves into Bisharp by reaching level 52."}
+{"id": "evolution-step-508", "text": "Bisharp evolves into Kingambit by defeat three bisharp that hold a leader's crest."}
+{"id": "evolution-step-316", "text": "Rufflet evolves into Braviary by reaching level 54."}
+{"id": "evolution-step-530", "text": "Rufflet evolves into Braviary by reaching level 54."}
+{"id": "evolution-step-317", "text": "Vullaby evolves into Mandibuzz by reaching level 54."}
+{"id": "evolution-step-318", "text": "Deino evolves into Zweilous by reaching level 50."}
+{"id": "evolution-step-319", "text": "Zweilous evolves into Hydreigon by reaching level 64."}
+{"id": "evolution-step-320", "text": "Larvesta evolves into Volcarona by reaching level 59."}
+{"id": "evolution-step-327", "text": "Spritzee evolves into Aromatisse by trade or linking cord, while holding Sachet."}
+{"id": "evolution-step-328", "text": "Fletchling evolves into Fletchinder by reaching level 17."}
+{"id": "evolution-step-330", "text": "Fletchinder evolves into Talonflame by reaching level 35."}
+{"id": "evolution-step-329", "text": "Phantump evolves into Trevenant by trade or linking cord."}
+{"id": "evolution-step-331", "text": "Fennekin evolves into Braixen by reaching level 16."}
+{"id": "evolution-step-333", "text": "Braixen evolves into Delphox by reaching level 36."}
+{"id": "evolution-step-332", "text": "Inkay evolves into Malamar by reaching level 30, while the device is turned upside down."}
+{"id": "evolution-step-334", "text": "Chespin evolves into Quilladin by reaching level 16."}
+{"id": "evolution-step-336", "text": "Quilladin evolves into Chesnaught by reaching level 36."}
+{"id": "evolution-step-335", "text": "Clauncher evolves into Clawitzer by reaching level 37."}
+{"id": "evolution-step-337", "text": "Froakie evolves into Frogadier by reaching level 16."}
+{"id": "evolution-step-338", "text": "Frogadier evolves into Greninja by reaching level 36."}
+{"id": "evolution-step-339", "text": "Honedge evolves into Doublade by reaching level 35."}
+{"id": "evolution-step-348", "text": "Doublade evolves into Aegislash by using a Dusk Stone."}
+{"id": "evolution-step-340", "text": "Goomy evolves into Sliggoo by reaching level 40."}
+{"id": "evolution-step-358", "text": "Sliggoo evolves into Goodra by reaching level 50, while it is raining."}
+{"id": "evolution-step-531", "text": "Goomy evolves into Sliggoo by reaching level 40."}
+{"id": "evolution-step-532", "text": "Sliggoo evolves into Goodra by reaching level 50, while it is raining."}
+{"id": "evolution-step-341", "text": "Spewpa evolves into Vivillon by reaching level 12."}
+{"id": "evolution-step-342", "text": "Scatterbug evolves into Spewpa by reaching level 9."}
+{"id": "evolution-step-343", "text": "Binacle evolves into Barbaracle by reaching level 39."}
+{"id": "evolution-step-344", "text": "Pumpkaboo evolves into Gourgeist by trade or linking cord."}
+{"id": "evolution-step-554", "text": "Pumpkaboo evolves into Gourgeist by trade or linking cord."}
+{"id": "evolution-step-555", "text": "Pumpkaboo evolves into Gourgeist by trade or linking cord."}
+{"id": "evolution-step-556", "text": "Pumpkaboo evolves into Gourgeist by trade or linking cord."}
+{"id": "evolution-step-345", "text": "Bunnelby evolves into Diggersby by reaching level 20."}
+{"id": "evolution-step-346", "text": "Flabébé evolves into Floette by reaching level 19."}
+{"id": "evolution-step-347", "text": "Floette evolves into Florges by using a Shiny Stone."}
+{"id": "evolution-step-349", "text": "Pancham evolves into Pangoro by reaching level 32."}
+{"id": "evolution-step-350", "text": "Swirlix evolves into Slurpuff by trade or linking cord, while holding Whipped Dream."}
+{"id": "evolution-step-351", "text": "Skrelp evolves into Dragalge by reaching level 48."}
+{"id": "evolution-step-352", "text": "Tyrunt evolves into Tyrantrum by reaching level 39, during the day."}
+{"id": "evolution-step-353", "text": "Amaura evolves into Aurorus by reaching level 39, during the night."}
+{"id": "evolution-step-354", "text": "Bergmite evolves into Avalugg by reaching level 37."}
+{"id": "evolution-step-533", "text": "Bergmite evolves into Avalugg by reaching level 37."}
+{"id": "evolution-step-355", "text": "Helioptile evolves into Heliolisk by using a Sun Stone."}
+{"id": "evolution-step-356", "text": "Litleo evolves into Pyroar by reaching level 35."}
+{"id": "evolution-step-357", "text": "Skiddo evolves into Gogoat by reaching level 32."}
+{"id": "evolution-step-359", "text": "Noibat evolves into Noivern by reaching level 48."}
+{"id": "evolution-step-360", "text": "Espurr evolves into Meowstic by reaching level 25."}
+{"id": "evolution-step-371", "text": "Charjabug evolves into Vikavolt by leveling up, at Vast Poni Canyon."}
+{"id": "evolution-step-382", "text": "Grubbin evolves into Charjabug by reaching level 20."}
+{"id": "evolution-step-383", "text": "Charjabug evolves into Vikavolt by leveling up, at Blush Mountain."}
+{"id": "evolution-step-410", "text": "Charjabug evolves into Vikavolt by using a Thunder Stone."}
+{"id": "evolution-step-373", "text": "Rowlet evolves into Dartrix by reaching level 17."}
+{"id": "evolution-step-374", "text": "Dartrix evolves into Decidueye by reaching level 34."}
+{"id": "evolution-step-534", "text": "Dartrix evolves into Decidueye by reaching level 36."}
+{"id": "evolution-step-375", "text": "Litten evolves into Torracat by reaching level 17."}
+{"id": "evolution-step-376", "text": "Torracat evolves into Incineroar by reaching level 34."}
+{"id": "evolution-step-377", "text": "Popplio evolves into Brionne by reaching level 17."}
+{"id": "evolution-step-378", "text": "Brionne evolves into Primarina by reaching level 34."}
+{"id": "evolution-step-379", "text": "Pikipek evolves into Trumbeak by reaching level 14."}
+{"id": "evolution-step-380", "text": "Trumbeak evolves into Toucannon by reaching level 28."}
+{"id": "evolution-step-381", "text": "Yungoos evolves into Gumshoos by reaching level 20, during the day."}
+{"id": "evolution-step-384", "text": "Crabrawler evolves into Crabominable by leveling up, at Mount Lanakila."}
+{"id": "evolution-step-512", "text": "Crabrawler evolves into Crabominable by using a Ice Stone."}
+{"id": "evolution-step-385", "text": "Cutiefly evolves into Ribombee by reaching level 25."}
+{"id": "evolution-step-386", "text": "Rockruff evolves into Lycanroc by reaching level 25, during the day."}
+{"id": "evolution-step-387", "text": "Rockruff evolves into Lycanroc by reaching level 25, during the night."}
+{"id": "evolution-step-460", "text": "Rockruff evolves into Lycanroc by reaching level 25, during the dusk."}
+{"id": "evolution-step-388", "text": "Mareanie evolves into Toxapex by reaching level 38."}
+{"id": "evolution-step-389", "text": "Mudbray evolves into Mudsdale by reaching level 30."}
+{"id": "evolution-step-390", "text": "Dewpider evolves into Araquanid by reaching level 22."}
+{"id": "evolution-step-391", "text": "Fomantis evolves into Lurantis by reaching level 34, during the day."}
+{"id": "evolution-step-392", "text": "Morelull evolves into Shiinotic by reaching level 24."}
+{"id": "evolution-step-393", "text": "Salandit evolves into Salazzle by reaching level 33, if female."}
+{"id": "evolution-step-394", "text": "Stufful evolves into Bewear by reaching level 27."}
+{"id": "evolution-step-395", "text": "Bounsweet evolves into Steenee by reaching level 18."}
+{"id": "evolution-step-396", "text": "Steenee evolves into Tsareena by leveling up, while knowing the move Stomp."}
+{"id": "evolution-step-397", "text": "Wimpod evolves into Golisopod by reaching level 30."}
+{"id": "evolution-step-398", "text": "Sandygast evolves into Palossand by reaching level 42."}
+{"id": "evolution-step-399", "text": "Type: Null evolves into Silvally by leveling up, with happiness at least 160."}
+{"id": "evolution-step-400", "text": "Jangmo-o evolves into Hakamo-o by reaching level 35."}
+{"id": "evolution-step-401", "text": "Hakamo-o evolves into Kommo-o by reaching level 45."}
+{"id": "evolution-step-402", "text": "Cosmog evolves into Cosmoem by reaching level 43."}
+{"id": "evolution-step-403", "text": "Cosmoem evolves into Solgaleo by reaching level 53."}
+{"id": "evolution-step-404", "text": "Cosmoem evolves into Lunala by reaching level 53."}
+{"id": "evolution-step-405", "text": "Poipole evolves into Naganadel by leveling up, while knowing the move Dragon Pulse."}
+{"id": "evolution-step-411", "text": "Grookey evolves into Thwackey by reaching level 16."}
+{"id": "evolution-step-412", "text": "Thwackey evolves into Rillaboom by reaching level 35."}
+{"id": "evolution-step-413", "text": "Scorbunny evolves into Raboot by reaching level 16."}
+{"id": "evolution-step-414", "text": "Raboot evolves into Cinderace by reaching level 35."}
+{"id": "evolution-step-415", "text": "Sobble evolves into Drizzile by reaching level 16."}
+{"id": "evolution-step-416", "text": "Drizzile evolves into Inteleon by reaching level 35."}
+{"id": "evolution-step-417", "text": "Skwovet evolves into Greedent by reaching level 24."}
+{"id": "evolution-step-418", "text": "Rookidee evolves into Corvisquire by reaching level 18."}
+{"id": "evolution-step-419", "text": "Corvisquire evolves into Corviknight by reaching level 38."}
+{"id": "evolution-step-420", "text": "Blipbug evolves into Dottler by reaching level 10."}
+{"id": "evolution-step-421", "text": "Dottler evolves into Orbeetle by reaching level 30."}
+{"id": "evolution-step-422", "text": "Nickit evolves into Thievul by reaching level 18."}
+{"id": "evolution-step-423", "text": "Gossifleur evolves into Eldegoss by reaching level 20."}
+{"id": "evolution-step-424", "text": "Wooloo evolves into Dubwool by reaching level 24."}
+{"id": "evolution-step-425", "text": "Chewtle evolves into Drednaw by reaching level 22."}
+{"id": "evolution-step-426", "text": "Yamper evolves into Boltund by reaching level 25."}
+{"id": "evolution-step-427", "text": "Rolycoly evolves into Carkol by reaching level 18."}
+{"id": "evolution-step-428", "text": "Carkol evolves into Coalossal by reaching level 34."}
+{"id": "evolution-step-429", "text": "Applin evolves into Flapple by using a Tart Apple."}
+{"id": "evolution-step-430", "text": "Applin evolves into Appletun by using a Sweet Apple."}
+{"id": "evolution-step-541", "text": "Applin evolves into Dipplin by using a Syrupy Apple."}
+{"id": "evolution-step-543", "text": "Dipplin evolves into Hydrapple by leveling up, while knowing the move Dragon Cheer."}
+{"id": "evolution-step-431", "text": "Silicobra evolves into Sandaconda by reaching level 36."}
+{"id": "evolution-step-432", "text": "Arrokuda evolves into Barraskewda by reaching level 26."}
+{"id": "evolution-step-433", "text": "Toxel evolves into Toxtricity by reaching level 30."}
+{"id": "evolution-step-434", "text": "Sizzlipede evolves into Centiskorch by reaching level 28."}
+{"id": "evolution-step-435", "text": "Clobbopus evolves into Grapploct by leveling up, while knowing the move Taunt."}
+{"id": "evolution-step-436", "text": "Sinistea evolves into Polteageist by using a Cracked Pot."}
+{"id": "evolution-step-552", "text": "Sinistea evolves into Polteageist by using a Chipped Pot."}
+{"id": "evolution-step-437", "text": "Hatenna evolves into Hattrem by reaching level 32."}
+{"id": "evolution-step-438", "text": "Hattrem evolves into Hatterene by reaching level 42."}
+{"id": "evolution-step-439", "text": "Impidimp evolves into Morgrem by reaching level 32."}
+{"id": "evolution-step-440", "text": "Morgrem evolves into Grimmsnarl by reaching level 42."}
+{"id": "evolution-step-441", "text": "Milcery evolves into Alcremie by spin."}
+{"id": "evolution-step-442", "text": "Snom evolves into Frosmoth by leveling up, during the night, with happiness at least 160."}
+{"id": "evolution-step-443", "text": "Cufant evolves into Copperajah by reaching level 34."}
+{"id": "evolution-step-444", "text": "Dreepy evolves into Drakloak by reaching level 50."}
+{"id": "evolution-step-445", "text": "Drakloak evolves into Dragapult by reaching level 60."}
+{"id": "evolution-step-446", "text": "Kubfu evolves into Urshifu by train in the tower of darkness."}
+{"id": "evolution-step-447", "text": "Kubfu evolves into Urshifu by train in the tower of waters."}
+{"id": "evolution-step-539", "text": "Kubfu evolves into Urshifu by using a Scroll of Darkness."}
+{"id": "evolution-step-540", "text": "Kubfu evolves into Urshifu by using a Scroll of Waters."}
+{"id": "evolution-step-454", "text": "Farfetch’d evolves into Sirfetch’d by land three critical hits in a battle."}
+{"id": "evolution-step-456", "text": "Corsola evolves into Cursola by reaching level 38."}
+{"id": "evolution-step-462", "text": "Stantler evolves into Wyrdeer by use move in agile style."}
+{"id": "evolution-step-465", "text": "Basculin evolves into Basculegion by take recoil damage."}
+{"id": "evolution-step-467", "text": "Qwilfish evolves into Overqwil by use move in strong style."}
+{"id": "evolution-step-515", "text": "Qwilfish evolves into Overqwil by leveling up, while knowing the move Barb Barrage."}
+{"id": "evolution-step-516", "text": "Qwilfish evolves into Overqwil by use move."}
+{"id": "evolution-step-468", "text": "Sprigatito evolves into Floragato by reaching level 16."}
+{"id": "evolution-step-469", "text": "Floragato evolves into Meowscarada by reaching level 36."}
+{"id": "evolution-step-470", "text": "Fuecoco evolves into Crocalor by reaching level 16."}
+{"id": "evolution-step-471", "text": "Crocalor evolves into Skeledirge by reaching level 36."}
+{"id": "evolution-step-472", "text": "Quaxly evolves into Quaxwell by reaching level 16."}
+{"id": "evolution-step-473", "text": "Quaxwell evolves into Quaquaval by reaching level 36."}
+{"id": "evolution-step-474", "text": "Lechonk evolves into Oinkologne by reaching level 18."}
+{"id": "evolution-step-475", "text": "Tarountula evolves into Spidops by reaching level 15."}
+{"id": "evolution-step-476", "text": "Nymble evolves into Lokix by reaching level 24."}
+{"id": "evolution-step-477", "text": "Pawmi evolves into Pawmo by reaching level 18."}
+{"id": "evolution-step-478", "text": "Pawmo evolves into Pawmot by leveling up, after walking 1000 steps."}
+{"id": "evolution-step-479", "text": "Tandemaus evolves into Maushold by other."}
+{"id": "evolution-step-480", "text": "Fidough evolves into Dachsbun by reaching level 26."}
+{"id": "evolution-step-481", "text": "Smoliv evolves into Dolliv by reaching level 25."}
+{"id": "evolution-step-482", "text": "Dolliv evolves into Arboliva by reaching level 35."}
+{"id": "evolution-step-483", "text": "Nacli evolves into Naclstack by reaching level 24."}
+{"id": "evolution-step-484", "text": "Naclstack evolves into Garganacl by reaching level 38."}
+{"id": "evolution-step-485", "text": "Charcadet evolves into Armarouge by using a Auspicious Armor."}
+{"id": "evolution-step-486", "text": "Charcadet evolves into Ceruledge by using a Malicious Armor."}
+{"id": "evolution-step-487", "text": "Tadbulb evolves into Bellibolt by using a Thunder Stone."}
+{"id": "evolution-step-488", "text": "Wattrel evolves into Kilowattrel by reaching level 25."}
+{"id": "evolution-step-489", "text": "Maschiff evolves into Mabosstiff by reaching level 30."}
+{"id": "evolution-step-490", "text": "Shroodle evolves into Grafaiai by reaching level 28."}
+{"id": "evolution-step-491", "text": "Bramblin evolves into Brambleghast by leveling up, after walking 1000 steps."}
+{"id": "evolution-step-492", "text": "Toedscool evolves into Toedscruel by reaching level 30."}
+{"id": "evolution-step-493", "text": "Capsakid evolves into Scovillain by using a Fire Stone."}
+{"id": "evolution-step-494", "text": "Rellor evolves into Rabsca by leveling up, after walking 1000 steps."}
+{"id": "evolution-step-495", "text": "Flittle evolves into Espathra by reaching level 35."}
+{"id": "evolution-step-496", "text": "Tinkatink evolves into Tinkatuff by reaching level 24."}
+{"id": "evolution-step-497", "text": "Tinkatuff evolves into Tinkaton by reaching level 38."}
+{"id": "evolution-step-498", "text": "Wiglett evolves into Wugtrio by reaching level 26."}
+{"id": "evolution-step-499", "text": "Finizen evolves into Palafin by reaching level 38."}
+{"id": "evolution-step-500", "text": "Varoom evolves into Revavroom by reaching level 40."}
+{"id": "evolution-step-501", "text": "Glimmet evolves into Glimmora by reaching level 35."}
+{"id": "evolution-step-502", "text": "Greavard evolves into Houndstone by reaching level 30, during the night."}
+{"id": "evolution-step-503", "text": "Cetoddle evolves into Cetitan by using a Ice Stone."}
+{"id": "evolution-step-506", "text": "Girafarig evolves into Farigiraf by leveling up, while knowing the move Twin Beam."}
+{"id": "evolution-step-507", "text": "Dunsparce evolves into Dudunsparce by leveling up, while knowing the move Hyper Drill."}
+{"id": "evolution-step-509", "text": "Frigibax evolves into Arctibax by reaching level 35."}
+{"id": "evolution-step-510", "text": "Arctibax evolves into Baxcalibur by reaching level 54."}
+{"id": "evolution-step-511", "text": "Gimmighoul evolves into Gholdengo by collect 999 gimmighoul coins."}
+{"id": "evolution-step-542", "text": "Duraludon evolves into Archaludon by using a Metal Alloy."}
+{"id": "evolution-step-544", "text": "Poltchageist evolves into Sinistcha by using a Unremarkable Teacup."}
+{"id": "evolution-step-545", "text": "Poltchageist evolves into Sinistcha by using a Masterpiece Teacup."}

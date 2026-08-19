@@ -1,0 +1,618 @@
+{"id": "form-unown-a-201", "text": "A Unown is a alternate form of Unown."}
+{"id": "form-deoxys-normal-386", "text": "Normal Deoxys is a alternate form of Deoxys."}
+{"id": "form-burmy-plant-412", "text": "Plant Burmy is a alternate form of Burmy."}
+{"id": "form-wormadam-plant-413", "text": "Plant Wormadam is a alternate form of Wormadam."}
+{"id": "form-mothim-plant-414", "text": "Plant Mothim is a alternate form of Mothim."}
+{"id": "form-cherrim-overcast-421", "text": "Overcast Cherrim is a alternate form of Cherrim."}
+{"id": "form-shellos-west-422", "text": "West Shellos is a alternate form of Shellos."}
+{"id": "form-gastrodon-west-423", "text": "West Gastrodon is a alternate form of Gastrodon."}
+{"id": "form-giratina-altered-487", "text": "Altered Giratina is a alternate form of Giratina."}
+{"id": "form-shaymin-land-492", "text": "Land Shaymin is a alternate form of Shaymin."}
+{"id": "form-arceus-normal-493", "text": "Normal Arceus is a alternate form of Arceus."}
+{"id": "form-basculin-red-striped-550", "text": "Red Striped Basculin is a alternate form of Basculin."}
+{"id": "form-darmanitan-standard-555", "text": "Standard Darmanitan is a alternate form of Darmanitan."}
+{"id": "form-deerling-spring-585", "text": "Spring Deerling is a alternate form of Deerling."}
+{"id": "form-sawsbuck-spring-586", "text": "Spring Sawsbuck is a alternate form of Sawsbuck."}
+{"id": "form-frillish-male-592", "text": "Male Frillish is a alternate form of Frillish."}
+{"id": "form-jellicent-male-593", "text": "Male Jellicent is a alternate form of Jellicent."}
+{"id": "form-tornadus-incarnate-641", "text": "Incarnate Tornadus is a alternate form of Tornadus."}
+{"id": "form-thundurus-incarnate-642", "text": "Incarnate Thundurus is a alternate form of Thundurus."}
+{"id": "form-landorus-incarnate-645", "text": "Incarnate Landorus is a alternate form of Landorus."}
+{"id": "form-keldeo-ordinary-647", "text": "Ordinary Keldeo is a alternate form of Keldeo."}
+{"id": "form-meloetta-aria-648", "text": "Aria Meloetta is a alternate form of Meloetta."}
+{"id": "form-scatterbug-icy-snow-664", "text": "Icy Snow Scatterbug is a alternate form of Scatterbug."}
+{"id": "form-spewpa-icy-snow-665", "text": "Icy Snow Spewpa is a alternate form of Spewpa."}
+{"id": "form-vivillon-meadow-666", "text": "Meadow Vivillon is a alternate form of Vivillon."}
+{"id": "form-pyroar-male-668", "text": "Male Pyroar is a alternate form of Pyroar."}
+{"id": "form-flabebe-red-669", "text": "Red Flabébé is a alternate form of Flabébé."}
+{"id": "form-floette-red-670", "text": "Red Floette is a alternate form of Floette."}
+{"id": "form-florges-red-671", "text": "Red Florges is a alternate form of Florges."}
+{"id": "form-furfrou-natural-676", "text": "Natural Furfrou is a alternate form of Furfrou."}
+{"id": "form-meowstic-male-678", "text": "Male Meowstic is a alternate form of Meowstic."}
+{"id": "form-aegislash-shield-681", "text": "Shield Aegislash is a alternate form of Aegislash."}
+{"id": "form-pumpkaboo-average-710", "text": "Average Pumpkaboo is a alternate form of Pumpkaboo."}
+{"id": "form-gourgeist-average-711", "text": "Average Gourgeist is a alternate form of Gourgeist."}
+{"id": "form-xerneas-active-716", "text": "Active Xerneas is a battle-only form of Xerneas."}
+{"id": "form-zygarde-50-718", "text": "50 Zygarde is a alternate form of Zygarde."}
+{"id": "form-hoopa-720", "text": "Confined Hoopa is a alternate form of Hoopa."}
+{"id": "form-oricorio-baile-741", "text": "Baile Oricorio is a alternate form of Oricorio."}
+{"id": "form-lycanroc-midday-745", "text": "Midday Lycanroc is a alternate form of Lycanroc."}
+{"id": "form-wishiwashi-solo-746", "text": "Solo Wishiwashi is a alternate form of Wishiwashi."}
+{"id": "form-silvally-normal-773", "text": "Normal Silvally is a alternate form of Silvally."}
+{"id": "form-minior-red-meteor-774", "text": "Red Meteor Minior is a alternate form of Minior."}
+{"id": "form-mimikyu-disguised-778", "text": "Disguised Mimikyu is a alternate form of Mimikyu."}
+{"id": "form-toxtricity-amped-849", "text": "Amped Toxtricity is a alternate form of Toxtricity."}
+{"id": "form-sinistea-phony-854", "text": "Phony Sinistea is a alternate form of Sinistea."}
+{"id": "form-polteageist-phony-855", "text": "Phony Polteageist is a alternate form of Polteageist."}
+{"id": "form-alcremie-vanilla-cream-strawberry-sweet-869", "text": "Vanilla Cream Strawberry Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-eiscue-ice-875", "text": "Ice Eiscue is a alternate form of Eiscue."}
+{"id": "form-indeedee-male-876", "text": "Male Indeedee is a alternate form of Indeedee."}
+{"id": "form-morpeko-full-belly-877", "text": "Full Belly Morpeko is a alternate form of Morpeko."}
+{"id": "form-urshifu-single-strike-892", "text": "Single Strike Urshifu is a alternate form of Urshifu."}
+{"id": "form-basculegion-male-902", "text": "Male Basculegion is a alternate form of Basculegion."}
+{"id": "form-enamorus-incarnate-905", "text": "Incarnate Enamorus is a alternate form of Enamorus."}
+{"id": "form-oinkologne-male-916", "text": "Male Oinkologne is a alternate form of Oinkologne."}
+{"id": "form-maushold-family-of-four-925", "text": "Family Of Four Maushold is a alternate form of Maushold."}
+{"id": "form-squawkabilly-green-plumage-931", "text": "Green Plumage Squawkabilly is a alternate form of Squawkabilly."}
+{"id": "form-palafin-zero-964", "text": "Zero Palafin is a alternate form of Palafin."}
+{"id": "form-tatsugiri-curly-978", "text": "Curly Tatsugiri is a alternate form of Tatsugiri."}
+{"id": "form-dudunsparce-two-segment-982", "text": "Two Segment Dudunsparce is a alternate form of Dudunsparce."}
+{"id": "form-gimmighoul-chest-999", "text": "Chest Gimmighoul is a alternate form of Gimmighoul."}
+{"id": "form-koraidon-apex-build-1007", "text": "Apex Build Koraidon is a alternate form of Koraidon."}
+{"id": "form-miraidon-ultimate-mode-1008", "text": "Ultimate Mode Miraidon is a alternate form of Miraidon."}
+{"id": "form-poltchageist-counterfeit-1012", "text": "Counterfeit Poltchageist is a alternate form of Poltchageist."}
+{"id": "form-sinistcha-unremarkable-1013", "text": "Unremarkable Sinistcha is a alternate form of Sinistcha."}
+{"id": "form-unown-b-10001", "text": "B Unown is a alternate form of Unown."}
+{"id": "form-unown-c-10002", "text": "C Unown is a alternate form of Unown."}
+{"id": "form-unown-d-10003", "text": "D Unown is a alternate form of Unown."}
+{"id": "form-unown-e-10004", "text": "E Unown is a alternate form of Unown."}
+{"id": "form-unown-f-10005", "text": "F Unown is a alternate form of Unown."}
+{"id": "form-unown-g-10006", "text": "G Unown is a alternate form of Unown."}
+{"id": "form-unown-h-10007", "text": "H Unown is a alternate form of Unown."}
+{"id": "form-unown-i-10008", "text": "I Unown is a alternate form of Unown."}
+{"id": "form-unown-j-10009", "text": "J Unown is a alternate form of Unown."}
+{"id": "form-unown-k-10010", "text": "K Unown is a alternate form of Unown."}
+{"id": "form-unown-l-10011", "text": "L Unown is a alternate form of Unown."}
+{"id": "form-unown-m-10012", "text": "M Unown is a alternate form of Unown."}
+{"id": "form-unown-n-10013", "text": "N Unown is a alternate form of Unown."}
+{"id": "form-unown-o-10014", "text": "O Unown is a alternate form of Unown."}
+{"id": "form-unown-p-10015", "text": "P Unown is a alternate form of Unown."}
+{"id": "form-unown-q-10016", "text": "Q Unown is a alternate form of Unown."}
+{"id": "form-unown-r-10017", "text": "R Unown is a alternate form of Unown."}
+{"id": "form-unown-s-10018", "text": "S Unown is a alternate form of Unown."}
+{"id": "form-unown-t-10019", "text": "T Unown is a alternate form of Unown."}
+{"id": "form-unown-u-10020", "text": "U Unown is a alternate form of Unown."}
+{"id": "form-unown-v-10021", "text": "V Unown is a alternate form of Unown."}
+{"id": "form-unown-w-10022", "text": "W Unown is a alternate form of Unown."}
+{"id": "form-unown-x-10023", "text": "X Unown is a alternate form of Unown."}
+{"id": "form-unown-y-10024", "text": "Y Unown is a alternate form of Unown."}
+{"id": "form-unown-z-10025", "text": "Z Unown is a alternate form of Unown."}
+{"id": "form-unown-exclamation-10026", "text": "Exclamation Unown is a alternate form of Unown."}
+{"id": "form-unown-question-10027", "text": "Question Unown is a alternate form of Unown."}
+{"id": "form-castform-sunny-10028", "text": "Sunny Castform is a battle-only form of Castform."}
+{"id": "form-castform-rainy-10029", "text": "Rainy Castform is a battle-only form of Castform."}
+{"id": "form-castform-snowy-10030", "text": "Snowy Castform is a battle-only form of Castform."}
+{"id": "form-deoxys-attack-10031", "text": "Attack Deoxys is a alternate form of Deoxys."}
+{"id": "form-deoxys-defense-10032", "text": "Defense Deoxys is a alternate form of Deoxys."}
+{"id": "form-deoxys-speed-10033", "text": "Speed Deoxys is a alternate form of Deoxys."}
+{"id": "form-burmy-sandy-10034", "text": "Sandy Burmy is a alternate form of Burmy."}
+{"id": "form-burmy-trash-10035", "text": "Trash Burmy is a alternate form of Burmy."}
+{"id": "form-wormadam-sandy-10036", "text": "Sandy Wormadam is a alternate form of Wormadam."}
+{"id": "form-wormadam-trash-10037", "text": "Trash Wormadam is a alternate form of Wormadam."}
+{"id": "form-cherrim-sunshine-10038", "text": "Sunshine Cherrim is a battle-only form of Cherrim."}
+{"id": "form-shellos-east-10039", "text": "East Shellos is a alternate form of Shellos."}
+{"id": "form-gastrodon-east-10040", "text": "East Gastrodon is a alternate form of Gastrodon."}
+{"id": "form-arceus-bug-10041", "text": "Bug Arceus is a alternate form of Arceus. This form is Bug-type."}
+{"id": "form-arceus-dark-10042", "text": "Dark Arceus is a alternate form of Arceus. This form is Dark-type."}
+{"id": "form-arceus-dragon-10043", "text": "Dragon Arceus is a alternate form of Arceus. This form is Dragon-type."}
+{"id": "form-arceus-electric-10044", "text": "Electric Arceus is a alternate form of Arceus. This form is Electric-type."}
+{"id": "form-arceus-fighting-10045", "text": "Fighting Arceus is a alternate form of Arceus. This form is Fighting-type."}
+{"id": "form-arceus-fire-10046", "text": "Fire Arceus is a alternate form of Arceus. This form is Fire-type."}
+{"id": "form-arceus-flying-10047", "text": "Flying Arceus is a alternate form of Arceus. This form is Flying-type."}
+{"id": "form-arceus-ghost-10048", "text": "Ghost Arceus is a alternate form of Arceus. This form is Ghost-type."}
+{"id": "form-arceus-grass-10049", "text": "Grass Arceus is a alternate form of Arceus. This form is Grass-type."}
+{"id": "form-arceus-ground-10050", "text": "Ground Arceus is a alternate form of Arceus. This form is Ground-type."}
+{"id": "form-arceus-ice-10051", "text": "Ice Arceus is a alternate form of Arceus. This form is Ice-type."}
+{"id": "form-arceus-poison-10052", "text": "Poison Arceus is a alternate form of Arceus. This form is Poison-type."}
+{"id": "form-arceus-psychic-10053", "text": "Psychic Arceus is a alternate form of Arceus. This form is Psychic-type."}
+{"id": "form-arceus-rock-10054", "text": "Rock Arceus is a alternate form of Arceus. This form is Rock-type."}
+{"id": "form-arceus-steel-10055", "text": "Steel Arceus is a alternate form of Arceus. This form is Steel-type."}
+{"id": "form-arceus-water-10056", "text": "Water Arceus is a alternate form of Arceus. This form is Water-type."}
+{"id": "form-arceus-unknown-10057", "text": "Unknown Arceus is a alternate form of Arceus. This form is Unknown-type."}
+{"id": "form-rotom-heat-10058", "text": "Heat Rotom is a alternate form of Rotom."}
+{"id": "form-rotom-wash-10059", "text": "Wash Rotom is a alternate form of Rotom."}
+{"id": "form-rotom-frost-10060", "text": "Frost Rotom is a alternate form of Rotom."}
+{"id": "form-rotom-fan-10061", "text": "Fan Rotom is a alternate form of Rotom."}
+{"id": "form-rotom-mow-10062", "text": "Mow Rotom is a alternate form of Rotom."}
+{"id": "form-giratina-origin-10063", "text": "Origin Giratina is a alternate form of Giratina."}
+{"id": "form-shaymin-sky-10064", "text": "Sky Shaymin is a alternate form of Shaymin."}
+{"id": "form-pichu-spiky-eared-10065", "text": "Spiky Eared Pichu is a alternate form of Pichu."}
+{"id": "form-basculin-blue-striped-10066", "text": "Blue Striped Basculin is a alternate form of Basculin."}
+{"id": "form-darmanitan-zen-10067", "text": "Zen Darmanitan is a battle-only form of Darmanitan."}
+{"id": "form-deerling-summer-10068", "text": "Summer Deerling is a alternate form of Deerling."}
+{"id": "form-deerling-autumn-10069", "text": "Autumn Deerling is a alternate form of Deerling."}
+{"id": "form-deerling-winter-10070", "text": "Winter Deerling is a alternate form of Deerling."}
+{"id": "form-sawsbuck-summer-10071", "text": "Summer Sawsbuck is a alternate form of Sawsbuck."}
+{"id": "form-sawsbuck-autumn-10072", "text": "Autumn Sawsbuck is a alternate form of Sawsbuck."}
+{"id": "form-sawsbuck-winter-10073", "text": "Winter Sawsbuck is a alternate form of Sawsbuck."}
+{"id": "form-meloetta-pirouette-10074", "text": "Pirouette Meloetta is a battle-only form of Meloetta."}
+{"id": "form-genesect-douse-10075", "text": "Douse Genesect is a alternate form of Genesect."}
+{"id": "form-genesect-shock-10076", "text": "Shock Genesect is a alternate form of Genesect."}
+{"id": "form-genesect-burn-10077", "text": "Burn Genesect is a alternate form of Genesect."}
+{"id": "form-genesect-chill-10078", "text": "Chill Genesect is a alternate form of Genesect."}
+{"id": "form-tornadus-therian-10079", "text": "Therian Tornadus is a alternate form of Tornadus."}
+{"id": "form-thundurus-therian-10080", "text": "Therian Thundurus is a alternate form of Thundurus."}
+{"id": "form-landorus-therian-10081", "text": "Therian Landorus is a alternate form of Landorus."}
+{"id": "form-kyurem-black-10082", "text": "Black Kyurem is a alternate form of Kyurem."}
+{"id": "form-kyurem-white-10083", "text": "White Kyurem is a alternate form of Kyurem."}
+{"id": "form-keldeo-resolute-10084", "text": "Resolute Keldeo is a alternate form of Keldeo."}
+{"id": "form-arceus-fairy-10085", "text": "Fairy Arceus is a alternate form of Arceus. This form is Fairy-type."}
+{"id": "form-vivillon-icy-snow-10086", "text": "Icy Snow Vivillon is a alternate form of Vivillon."}
+{"id": "form-vivillon-polar-10087", "text": "Polar Vivillon is a alternate form of Vivillon."}
+{"id": "form-vivillon-tundra-10088", "text": "Tundra Vivillon is a alternate form of Vivillon."}
+{"id": "form-vivillon-continental-10089", "text": "Continental Vivillon is a alternate form of Vivillon."}
+{"id": "form-vivillon-garden-10090", "text": "Garden Vivillon is a alternate form of Vivillon."}
+{"id": "form-vivillon-elegant-10091", "text": "Elegant Vivillon is a alternate form of Vivillon."}
+{"id": "form-vivillon-modern-10092", "text": "Modern Vivillon is a alternate form of Vivillon."}
+{"id": "form-vivillon-marine-10093", "text": "Marine Vivillon is a alternate form of Vivillon."}
+{"id": "form-vivillon-archipelago-10094", "text": "Archipelago Vivillon is a alternate form of Vivillon."}
+{"id": "form-vivillon-high-plains-10095", "text": "High Plains Vivillon is a alternate form of Vivillon."}
+{"id": "form-vivillon-sandstorm-10096", "text": "Sandstorm Vivillon is a alternate form of Vivillon."}
+{"id": "form-vivillon-river-10097", "text": "River Vivillon is a alternate form of Vivillon."}
+{"id": "form-vivillon-monsoon-10098", "text": "Monsoon Vivillon is a alternate form of Vivillon."}
+{"id": "form-vivillon-savanna-10099", "text": "Savanna Vivillon is a alternate form of Vivillon."}
+{"id": "form-vivillon-sun-10100", "text": "Sun Vivillon is a alternate form of Vivillon."}
+{"id": "form-vivillon-ocean-10101", "text": "Ocean Vivillon is a alternate form of Vivillon."}
+{"id": "form-vivillon-jungle-10102", "text": "Jungle Vivillon is a alternate form of Vivillon."}
+{"id": "form-flabebe-yellow-10103", "text": "Yellow Flabébé is a alternate form of Flabébé."}
+{"id": "form-flabebe-orange-10104", "text": "Orange Flabébé is a alternate form of Flabébé."}
+{"id": "form-flabebe-blue-10105", "text": "Blue Flabébé is a alternate form of Flabébé."}
+{"id": "form-flabebe-white-10106", "text": "White Flabébé is a alternate form of Flabébé."}
+{"id": "form-floette-yellow-10107", "text": "Yellow Floette is a alternate form of Floette."}
+{"id": "form-floette-orange-10108", "text": "Orange Floette is a alternate form of Floette."}
+{"id": "form-floette-blue-10109", "text": "Blue Floette is a alternate form of Floette."}
+{"id": "form-floette-white-10110", "text": "White Floette is a alternate form of Floette."}
+{"id": "form-florges-yellow-10111", "text": "Yellow Florges is a alternate form of Florges."}
+{"id": "form-florges-orange-10112", "text": "Orange Florges is a alternate form of Florges."}
+{"id": "form-florges-blue-10113", "text": "Blue Florges is a alternate form of Florges."}
+{"id": "form-florges-white-10114", "text": "White Florges is a alternate form of Florges."}
+{"id": "form-furfrou-heart-10115", "text": "Heart Furfrou is a alternate form of Furfrou."}
+{"id": "form-furfrou-star-10116", "text": "Star Furfrou is a alternate form of Furfrou."}
+{"id": "form-furfrou-diamond-10117", "text": "Diamond Furfrou is a alternate form of Furfrou."}
+{"id": "form-furfrou-debutante-10118", "text": "Debutante Furfrou is a alternate form of Furfrou."}
+{"id": "form-furfrou-matron-10119", "text": "Matron Furfrou is a alternate form of Furfrou."}
+{"id": "form-furfrou-dandy-10120", "text": "Dandy Furfrou is a alternate form of Furfrou."}
+{"id": "form-furfrou-la-reine-10121", "text": "La Reine Furfrou is a alternate form of Furfrou."}
+{"id": "form-furfrou-kabuki-10122", "text": "Kabuki Furfrou is a alternate form of Furfrou."}
+{"id": "form-furfrou-pharaoh-10123", "text": "Pharaoh Furfrou is a alternate form of Furfrou."}
+{"id": "form-meowstic-female-10124", "text": "Female Meowstic is a alternate form of Meowstic."}
+{"id": "form-aegislash-blade-10125", "text": "Blade Aegislash is a battle-only form of Aegislash."}
+{"id": "form-pumpkaboo-small-10126", "text": "Small Pumpkaboo is a alternate form of Pumpkaboo."}
+{"id": "form-pumpkaboo-large-10127", "text": "Large Pumpkaboo is a alternate form of Pumpkaboo."}
+{"id": "form-pumpkaboo-super-10128", "text": "Super Pumpkaboo is a alternate form of Pumpkaboo."}
+{"id": "form-gourgeist-small-10129", "text": "Small Gourgeist is a alternate form of Gourgeist."}
+{"id": "form-gourgeist-large-10130", "text": "Large Gourgeist is a alternate form of Gourgeist."}
+{"id": "form-gourgeist-super-10131", "text": "Super Gourgeist is a alternate form of Gourgeist."}
+{"id": "form-xerneas-neutral-10132", "text": "Neutral Xerneas is a alternate form of Xerneas."}
+{"id": "form-venusaur-mega-10133", "text": "Mega Venusaur is a Mega Evolution and battle-only form of Venusaur."}
+{"id": "form-charizard-mega-x-10134", "text": "Mega Charizard X is a Mega Evolution and battle-only form of Charizard."}
+{"id": "form-charizard-mega-y-10135", "text": "Mega Charizard Y is a Mega Evolution and battle-only form of Charizard."}
+{"id": "form-blastoise-mega-10136", "text": "Mega Blastoise is a Mega Evolution and battle-only form of Blastoise."}
+{"id": "form-alakazam-mega-10137", "text": "Mega Alakazam is a Mega Evolution and battle-only form of Alakazam."}
+{"id": "form-gengar-mega-10138", "text": "Mega Gengar is a Mega Evolution and battle-only form of Gengar."}
+{"id": "form-kangaskhan-mega-10139", "text": "Mega Kangaskhan is a Mega Evolution and battle-only form of Kangaskhan."}
+{"id": "form-pinsir-mega-10140", "text": "Mega Pinsir is a Mega Evolution and battle-only form of Pinsir."}
+{"id": "form-gyarados-mega-10141", "text": "Mega Gyarados is a Mega Evolution and battle-only form of Gyarados."}
+{"id": "form-aerodactyl-mega-10142", "text": "Mega Aerodactyl is a Mega Evolution and battle-only form of Aerodactyl."}
+{"id": "form-mewtwo-mega-x-10143", "text": "Mega Mewtwo X is a Mega Evolution and battle-only form of Mewtwo."}
+{"id": "form-mewtwo-mega-y-10144", "text": "Mega Mewtwo Y is a Mega Evolution and battle-only form of Mewtwo."}
+{"id": "form-ampharos-mega-10145", "text": "Mega Ampharos is a Mega Evolution and battle-only form of Ampharos."}
+{"id": "form-scizor-mega-10146", "text": "Mega Scizor is a Mega Evolution and battle-only form of Scizor."}
+{"id": "form-heracross-mega-10147", "text": "Mega Heracross is a Mega Evolution and battle-only form of Heracross."}
+{"id": "form-houndoom-mega-10148", "text": "Mega Houndoom is a Mega Evolution and battle-only form of Houndoom."}
+{"id": "form-tyranitar-mega-10149", "text": "Mega Tyranitar is a Mega Evolution and battle-only form of Tyranitar."}
+{"id": "form-blaziken-mega-10150", "text": "Mega Blaziken is a Mega Evolution and battle-only form of Blaziken."}
+{"id": "form-gardevoir-mega-10151", "text": "Mega Gardevoir is a Mega Evolution and battle-only form of Gardevoir."}
+{"id": "form-mawile-mega-10152", "text": "Mega Mawile is a Mega Evolution and battle-only form of Mawile."}
+{"id": "form-aggron-mega-10153", "text": "Mega Aggron is a Mega Evolution and battle-only form of Aggron."}
+{"id": "form-medicham-mega-10154", "text": "Mega Medicham is a Mega Evolution and battle-only form of Medicham."}
+{"id": "form-manectric-mega-10155", "text": "Mega Manectric is a Mega Evolution and battle-only form of Manectric."}
+{"id": "form-banette-mega-10156", "text": "Mega Banette is a Mega Evolution and battle-only form of Banette."}
+{"id": "form-absol-mega-10157", "text": "Mega Absol is a Mega Evolution and battle-only form of Absol."}
+{"id": "form-garchomp-mega-10158", "text": "Mega Garchomp is a Mega Evolution and battle-only form of Garchomp."}
+{"id": "form-lucario-mega-10159", "text": "Mega Lucario is a Mega Evolution and battle-only form of Lucario."}
+{"id": "form-abomasnow-mega-10160", "text": "Mega Abomasnow is a Mega Evolution and battle-only form of Abomasnow."}
+{"id": "form-vivillon-fancy-10161", "text": "Fancy Vivillon is a alternate form of Vivillon."}
+{"id": "form-vivillon-poke-ball-10162", "text": "Poke Ball Vivillon is a alternate form of Vivillon."}
+{"id": "form-floette-eternal-10163", "text": "Eternal Floette is a alternate form of Floette."}
+{"id": "form-latias-mega-10164", "text": "Mega Latias is a Mega Evolution and battle-only form of Latias."}
+{"id": "form-latios-mega-10165", "text": "Mega Latios is a Mega Evolution and battle-only form of Latios."}
+{"id": "form-swampert-mega-10166", "text": "Mega Swampert is a Mega Evolution and battle-only form of Swampert."}
+{"id": "form-sceptile-mega-10167", "text": "Mega Sceptile is a Mega Evolution and battle-only form of Sceptile."}
+{"id": "form-sableye-mega-10168", "text": "Mega Sableye is a Mega Evolution and battle-only form of Sableye."}
+{"id": "form-altaria-mega-10169", "text": "Mega Altaria is a Mega Evolution and battle-only form of Altaria."}
+{"id": "form-gallade-mega-10170", "text": "Mega Gallade is a Mega Evolution and battle-only form of Gallade."}
+{"id": "form-audino-mega-10171", "text": "Mega Audino is a Mega Evolution and battle-only form of Audino."}
+{"id": "form-sharpedo-mega-10172", "text": "Mega Sharpedo is a Mega Evolution and battle-only form of Sharpedo."}
+{"id": "form-slowbro-mega-10173", "text": "Mega Slowbro is a Mega Evolution and battle-only form of Slowbro."}
+{"id": "form-steelix-mega-10174", "text": "Mega Steelix is a Mega Evolution and battle-only form of Steelix."}
+{"id": "form-pidgeot-mega-10175", "text": "Mega Pidgeot is a Mega Evolution and battle-only form of Pidgeot."}
+{"id": "form-glalie-mega-10176", "text": "Mega Glalie is a Mega Evolution and battle-only form of Glalie."}
+{"id": "form-diancie-mega-10177", "text": "Mega Diancie is a Mega Evolution and battle-only form of Diancie."}
+{"id": "form-metagross-mega-10178", "text": "Mega Metagross is a Mega Evolution and battle-only form of Metagross."}
+{"id": "form-kyogre-primal-10179", "text": "Primal Kyogre is a battle-only form of Kyogre."}
+{"id": "form-groudon-primal-10180", "text": "Primal Groudon is a battle-only form of Groudon."}
+{"id": "form-rayquaza-mega-10181", "text": "Mega Rayquaza is a Mega Evolution and battle-only form of Rayquaza."}
+{"id": "form-pikachu-rock-star-10182", "text": "Rock Star Pikachu is a alternate form of Pikachu."}
+{"id": "form-pikachu-belle-10183", "text": "Belle Pikachu is a alternate form of Pikachu."}
+{"id": "form-pikachu-pop-star-10184", "text": "Pop Star Pikachu is a alternate form of Pikachu."}
+{"id": "form-pikachu-phd-10185", "text": "Phd Pikachu is a alternate form of Pikachu."}
+{"id": "form-pikachu-libre-10186", "text": "Libre Pikachu is a alternate form of Pikachu."}
+{"id": "form-pikachu-cosplay-10187", "text": "Cosplay Pikachu is a alternate form of Pikachu."}
+{"id": "form-hoopa-unbound-10188", "text": "Unbound Hoopa is a alternate form of Hoopa."}
+{"id": "form-camerupt-mega-10189", "text": "Mega Camerupt is a Mega Evolution and battle-only form of Camerupt."}
+{"id": "form-lopunny-mega-10190", "text": "Mega Lopunny is a Mega Evolution and battle-only form of Lopunny."}
+{"id": "form-salamence-mega-10191", "text": "Mega Salamence is a Mega Evolution and battle-only form of Salamence."}
+{"id": "form-beedrill-mega-10192", "text": "Mega Beedrill is a Mega Evolution and battle-only form of Beedrill."}
+{"id": "form-rattata-alola-10193", "text": "Alola Rattata is a alternate form of Rattata."}
+{"id": "form-raticate-alola-10194", "text": "Alola Raticate is a alternate form of Raticate."}
+{"id": "form-raticate-totem-alola-10195", "text": "Totem Alola Raticate is a alternate form of Raticate."}
+{"id": "form-pikachu-original-cap-10196", "text": "Original Cap Pikachu is a alternate form of Pikachu."}
+{"id": "form-pikachu-hoenn-cap-10197", "text": "Hoenn Cap Pikachu is a alternate form of Pikachu."}
+{"id": "form-pikachu-sinnoh-cap-10198", "text": "Sinnoh Cap Pikachu is a alternate form of Pikachu."}
+{"id": "form-pikachu-unova-cap-10199", "text": "Unova Cap Pikachu is a alternate form of Pikachu."}
+{"id": "form-pikachu-kalos-cap-10200", "text": "Kalos Cap Pikachu is a alternate form of Pikachu."}
+{"id": "form-pikachu-alola-cap-10201", "text": "Alola Cap Pikachu is a alternate form of Pikachu."}
+{"id": "form-raichu-alola-10202", "text": "Alola Raichu is a alternate form of Raichu."}
+{"id": "form-sandshrew-alola-10203", "text": "Alola Sandshrew is a alternate form of Sandshrew."}
+{"id": "form-sandslash-alola-10204", "text": "Alola Sandslash is a alternate form of Sandslash."}
+{"id": "form-vulpix-alola-10205", "text": "Alola Vulpix is a alternate form of Vulpix."}
+{"id": "form-ninetales-alola-10206", "text": "Alola Ninetales is a alternate form of Ninetales."}
+{"id": "form-diglett-alola-10207", "text": "Alola Diglett is a alternate form of Diglett."}
+{"id": "form-dugtrio-alola-10208", "text": "Alola Dugtrio is a alternate form of Dugtrio."}
+{"id": "form-meowth-alola-10209", "text": "Alola Meowth is a alternate form of Meowth."}
+{"id": "form-persian-alola-10210", "text": "Alola Persian is a alternate form of Persian."}
+{"id": "form-geodude-alola-10211", "text": "Alola Geodude is a alternate form of Geodude."}
+{"id": "form-graveler-alola-10212", "text": "Alola Graveler is a alternate form of Graveler."}
+{"id": "form-golem-alola-10213", "text": "Alola Golem is a alternate form of Golem."}
+{"id": "form-grimer-alola-10214", "text": "Alola Grimer is a alternate form of Grimer."}
+{"id": "form-muk-alola-10215", "text": "Alola Muk is a alternate form of Muk."}
+{"id": "form-exeggutor-alola-10216", "text": "Alola Exeggutor is a alternate form of Exeggutor."}
+{"id": "form-marowak-alola-10217", "text": "Alola Marowak is a alternate form of Marowak."}
+{"id": "form-greninja-battle-bond-10218", "text": "Battle Bond Greninja is a alternate form of Greninja."}
+{"id": "form-greninja-ash-10219", "text": "Ash Greninja is a battle-only form of Greninja."}
+{"id": "form-zygarde-10-power-construct-10220", "text": "10 Power Construct Zygarde is a alternate form of Zygarde."}
+{"id": "form-zygarde-50-power-construct-10221", "text": "50 Power Construct Zygarde is a alternate form of Zygarde."}
+{"id": "form-zygarde-complete-10222", "text": "Complete Zygarde is a battle-only form of Zygarde."}
+{"id": "form-gumshoos-totem-10223", "text": "Totem Gumshoos is a alternate form of Gumshoos."}
+{"id": "form-vikavolt-totem-10224", "text": "Totem Vikavolt is a alternate form of Vikavolt."}
+{"id": "form-oricorio-pom-pom-10225", "text": "Pom Pom Oricorio is a alternate form of Oricorio."}
+{"id": "form-oricorio-pau-10226", "text": "Pau Oricorio is a alternate form of Oricorio."}
+{"id": "form-oricorio-sensu-10227", "text": "Sensu Oricorio is a alternate form of Oricorio."}
+{"id": "form-lycanroc-midnight-10228", "text": "Midnight Lycanroc is a alternate form of Lycanroc."}
+{"id": "form-wishiwashi-school-10229", "text": "School Wishiwashi is a battle-only form of Wishiwashi."}
+{"id": "form-lurantis-totem-10230", "text": "Totem Lurantis is a alternate form of Lurantis."}
+{"id": "form-salazzle-totem-10231", "text": "Totem Salazzle is a alternate form of Salazzle."}
+{"id": "form-silvally-fighting-10232", "text": "Fighting Silvally is a alternate form of Silvally. This form is Fighting-type."}
+{"id": "form-silvally-flying-10233", "text": "Flying Silvally is a alternate form of Silvally. This form is Flying-type."}
+{"id": "form-silvally-poison-10234", "text": "Poison Silvally is a alternate form of Silvally. This form is Poison-type."}
+{"id": "form-silvally-ground-10235", "text": "Ground Silvally is a alternate form of Silvally. This form is Ground-type."}
+{"id": "form-silvally-rock-10236", "text": "Rock Silvally is a alternate form of Silvally. This form is Rock-type."}
+{"id": "form-silvally-bug-10237", "text": "Bug Silvally is a alternate form of Silvally. This form is Bug-type."}
+{"id": "form-silvally-ghost-10238", "text": "Ghost Silvally is a alternate form of Silvally. This form is Ghost-type."}
+{"id": "form-silvally-steel-10239", "text": "Steel Silvally is a alternate form of Silvally. This form is Steel-type."}
+{"id": "form-silvally-fire-10240", "text": "Fire Silvally is a alternate form of Silvally. This form is Fire-type."}
+{"id": "form-silvally-water-10241", "text": "Water Silvally is a alternate form of Silvally. This form is Water-type."}
+{"id": "form-silvally-grass-10242", "text": "Grass Silvally is a alternate form of Silvally. This form is Grass-type."}
+{"id": "form-silvally-electric-10243", "text": "Electric Silvally is a alternate form of Silvally. This form is Electric-type."}
+{"id": "form-silvally-psychic-10244", "text": "Psychic Silvally is a alternate form of Silvally. This form is Psychic-type."}
+{"id": "form-silvally-ice-10245", "text": "Ice Silvally is a alternate form of Silvally. This form is Ice-type."}
+{"id": "form-silvally-dragon-10246", "text": "Dragon Silvally is a alternate form of Silvally. This form is Dragon-type."}
+{"id": "form-silvally-dark-10247", "text": "Dark Silvally is a alternate form of Silvally. This form is Dark-type."}
+{"id": "form-silvally-fairy-10248", "text": "Fairy Silvally is a alternate form of Silvally. This form is Fairy-type."}
+{"id": "form-minior-orange-meteor-10249", "text": "Orange Meteor Minior is a battle-only form of Minior."}
+{"id": "form-minior-yellow-meteor-10250", "text": "Yellow Meteor Minior is a battle-only form of Minior."}
+{"id": "form-minior-green-meteor-10251", "text": "Green Meteor Minior is a battle-only form of Minior."}
+{"id": "form-minior-blue-meteor-10252", "text": "Blue Meteor Minior is a battle-only form of Minior."}
+{"id": "form-minior-indigo-meteor-10253", "text": "Indigo Meteor Minior is a battle-only form of Minior."}
+{"id": "form-minior-violet-meteor-10254", "text": "Violet Meteor Minior is a battle-only form of Minior."}
+{"id": "form-minior-red-10255", "text": "Red Minior is a alternate form of Minior."}
+{"id": "form-minior-orange-10256", "text": "Orange Minior is a alternate form of Minior."}
+{"id": "form-minior-yellow-10257", "text": "Yellow Minior is a alternate form of Minior."}
+{"id": "form-minior-green-10258", "text": "Green Minior is a alternate form of Minior."}
+{"id": "form-minior-blue-10259", "text": "Blue Minior is a alternate form of Minior."}
+{"id": "form-minior-indigo-10260", "text": "Indigo Minior is a alternate form of Minior."}
+{"id": "form-minior-violet-10261", "text": "Violet Minior is a alternate form of Minior."}
+{"id": "form-mimikyu-busted-10262", "text": "Busted Mimikyu is a battle-only form of Mimikyu."}
+{"id": "form-mimikyu-totem-disguised-10263", "text": "Totem Disguised Mimikyu is a alternate form of Mimikyu."}
+{"id": "form-mimikyu-totem-busted-10264", "text": "Totem Busted Mimikyu is a battle-only form of Mimikyu."}
+{"id": "form-kommo-o-totem-10265", "text": "Totem Kommo-o is a alternate form of Kommo-o."}
+{"id": "form-magearna-original-10266", "text": "Original Magearna is a alternate form of Magearna."}
+{"id": "form-pikachu-partner-cap-10267", "text": "Partner Cap Pikachu is a alternate form of Pikachu."}
+{"id": "form-marowak-totem-10268", "text": "Totem Marowak is a alternate form of Marowak."}
+{"id": "form-mothim-sandy-10269", "text": "Sandy Mothim is a alternate form of Mothim."}
+{"id": "form-mothim-trash-10270", "text": "Trash Mothim is a alternate form of Mothim."}
+{"id": "form-scatterbug-polar-10271", "text": "Polar Scatterbug is a alternate form of Scatterbug."}
+{"id": "form-scatterbug-tundra-10272", "text": "Tundra Scatterbug is a alternate form of Scatterbug."}
+{"id": "form-scatterbug-continental-10273", "text": "Continental Scatterbug is a alternate form of Scatterbug."}
+{"id": "form-scatterbug-garden-10274", "text": "Garden Scatterbug is a alternate form of Scatterbug."}
+{"id": "form-scatterbug-elegant-10275", "text": "Elegant Scatterbug is a alternate form of Scatterbug."}
+{"id": "form-scatterbug-meadow-10276", "text": "Meadow Scatterbug is a alternate form of Scatterbug."}
+{"id": "form-scatterbug-modern-10277", "text": "Modern Scatterbug is a alternate form of Scatterbug."}
+{"id": "form-scatterbug-marine-10278", "text": "Marine Scatterbug is a alternate form of Scatterbug."}
+{"id": "form-scatterbug-archipelago-10279", "text": "Archipelago Scatterbug is a alternate form of Scatterbug."}
+{"id": "form-scatterbug-high-plains-10280", "text": "High Plains Scatterbug is a alternate form of Scatterbug."}
+{"id": "form-scatterbug-sandstorm-10281", "text": "Sandstorm Scatterbug is a alternate form of Scatterbug."}
+{"id": "form-scatterbug-river-10282", "text": "River Scatterbug is a alternate form of Scatterbug."}
+{"id": "form-scatterbug-monsoon-10283", "text": "Monsoon Scatterbug is a alternate form of Scatterbug."}
+{"id": "form-scatterbug-savanna-10284", "text": "Savanna Scatterbug is a alternate form of Scatterbug."}
+{"id": "form-scatterbug-sun-10285", "text": "Sun Scatterbug is a alternate form of Scatterbug."}
+{"id": "form-scatterbug-ocean-10286", "text": "Ocean Scatterbug is a alternate form of Scatterbug."}
+{"id": "form-scatterbug-jungle-10287", "text": "Jungle Scatterbug is a alternate form of Scatterbug."}
+{"id": "form-scatterbug-fancy-10288", "text": "Fancy Scatterbug is a alternate form of Scatterbug."}
+{"id": "form-scatterbug-poke-ball-10289", "text": "Poke Ball Scatterbug is a alternate form of Scatterbug."}
+{"id": "form-spewpa-polar-10290", "text": "Polar Spewpa is a alternate form of Spewpa."}
+{"id": "form-spewpa-tundra-10291", "text": "Tundra Spewpa is a alternate form of Spewpa."}
+{"id": "form-spewpa-continental-10292", "text": "Continental Spewpa is a alternate form of Spewpa."}
+{"id": "form-spewpa-garden-10293", "text": "Garden Spewpa is a alternate form of Spewpa."}
+{"id": "form-spewpa-elegant-10294", "text": "Elegant Spewpa is a alternate form of Spewpa."}
+{"id": "form-spewpa-meadow-10295", "text": "Meadow Spewpa is a alternate form of Spewpa."}
+{"id": "form-spewpa-modern-10296", "text": "Modern Spewpa is a alternate form of Spewpa."}
+{"id": "form-spewpa-marine-10297", "text": "Marine Spewpa is a alternate form of Spewpa."}
+{"id": "form-spewpa-archipelago-10298", "text": "Archipelago Spewpa is a alternate form of Spewpa."}
+{"id": "form-spewpa-high-plains-10299", "text": "High Plains Spewpa is a alternate form of Spewpa."}
+{"id": "form-spewpa-sandstorm-10300", "text": "Sandstorm Spewpa is a alternate form of Spewpa."}
+{"id": "form-spewpa-river-10301", "text": "River Spewpa is a alternate form of Spewpa."}
+{"id": "form-spewpa-monsoon-10302", "text": "Monsoon Spewpa is a alternate form of Spewpa."}
+{"id": "form-spewpa-savanna-10303", "text": "Savanna Spewpa is a alternate form of Spewpa."}
+{"id": "form-spewpa-sun-10304", "text": "Sun Spewpa is a alternate form of Spewpa."}
+{"id": "form-spewpa-ocean-10305", "text": "Ocean Spewpa is a alternate form of Spewpa."}
+{"id": "form-spewpa-jungle-10306", "text": "Jungle Spewpa is a alternate form of Spewpa."}
+{"id": "form-spewpa-fancy-10307", "text": "Fancy Spewpa is a alternate form of Spewpa."}
+{"id": "form-spewpa-poke-ball-10308", "text": "Poke Ball Spewpa is a alternate form of Spewpa."}
+{"id": "form-ribombee-totem-10309", "text": "Totem Ribombee is a alternate form of Ribombee."}
+{"id": "form-rockruff-own-tempo-10310", "text": "Own Tempo Rockruff is a alternate form of Rockruff."}
+{"id": "form-lycanroc-dusk-10311", "text": "Dusk Lycanroc is a alternate form of Lycanroc."}
+{"id": "form-araquanid-totem-10312", "text": "Totem Araquanid is a alternate form of Araquanid."}
+{"id": "form-togedemaru-totem-10313", "text": "Totem Togedemaru is a alternate form of Togedemaru."}
+{"id": "form-necrozma-dusk-10314", "text": "Dusk Necrozma is a alternate form of Necrozma."}
+{"id": "form-necrozma-dawn-10315", "text": "Dawn Necrozma is a alternate form of Necrozma."}
+{"id": "form-necrozma-ultra-10316", "text": "Ultra Necrozma is a battle-only form of Necrozma."}
+{"id": "form-pikachu-starter-10317", "text": "Starter Pikachu is a alternate form of Pikachu."}
+{"id": "form-eevee-starter-10318", "text": "Starter Eevee is a alternate form of Eevee."}
+{"id": "form-pikachu-world-cap-10319", "text": "World Cap Pikachu is a alternate form of Pikachu."}
+{"id": "form-meowth-galar-10320", "text": "Galar Meowth is a alternate form of Meowth."}
+{"id": "form-ponyta-galar-10321", "text": "Galar Ponyta is a alternate form of Ponyta."}
+{"id": "form-rapidash-galar-10322", "text": "Galar Rapidash is a alternate form of Rapidash."}
+{"id": "form-slowpoke-galar-10323", "text": "Galar Slowpoke is a alternate form of Slowpoke."}
+{"id": "form-slowbro-galar-10324", "text": "Galar Slowbro is a alternate form of Slowbro."}
+{"id": "form-farfetchd-galar-10325", "text": "Galar Farfetch’d is a alternate form of Farfetch’d."}
+{"id": "form-weezing-galar-10326", "text": "Galar Weezing is a alternate form of Weezing."}
+{"id": "form-mr-mime-galar-10327", "text": "Galar Mr. Mime is a alternate form of Mr. Mime."}
+{"id": "form-articuno-galar-10328", "text": "Galar Articuno is a alternate form of Articuno."}
+{"id": "form-zapdos-galar-10329", "text": "Galar Zapdos is a alternate form of Zapdos."}
+{"id": "form-moltres-galar-10330", "text": "Galar Moltres is a alternate form of Moltres."}
+{"id": "form-slowking-galar-10331", "text": "Galar Slowking is a alternate form of Slowking."}
+{"id": "form-corsola-galar-10332", "text": "Galar Corsola is a alternate form of Corsola."}
+{"id": "form-zigzagoon-galar-10333", "text": "Galar Zigzagoon is a alternate form of Zigzagoon."}
+{"id": "form-linoone-galar-10334", "text": "Galar Linoone is a alternate form of Linoone."}
+{"id": "form-darumaka-galar-10335", "text": "Galar Darumaka is a alternate form of Darumaka."}
+{"id": "form-darmanitan-galar-standard-10336", "text": "Galar Standard Darmanitan is a alternate form of Darmanitan."}
+{"id": "form-darmanitan-galar-zen-10337", "text": "Galar Zen Darmanitan is a battle-only form of Darmanitan."}
+{"id": "form-yamask-galar-10338", "text": "Galar Yamask is a alternate form of Yamask."}
+{"id": "form-stunfisk-galar-10339", "text": "Galar Stunfisk is a alternate form of Stunfisk."}
+{"id": "form-zygarde-10-10340", "text": "10 Zygarde is a alternate form of Zygarde."}
+{"id": "form-cramorant-gulping-10341", "text": "Gulping Cramorant is a battle-only form of Cramorant."}
+{"id": "form-cramorant-gorging-10342", "text": "Gorging Cramorant is a battle-only form of Cramorant."}
+{"id": "form-toxtricity-low-key-10343", "text": "Low Key Toxtricity is a alternate form of Toxtricity."}
+{"id": "form-sinistea-antique-10344", "text": "Antique Sinistea is a alternate form of Sinistea."}
+{"id": "form-polteageist-antique-10345", "text": "Antique Polteageist is a alternate form of Polteageist."}
+{"id": "form-alcremie-ruby-cream-strawberry-sweet-10346", "text": "Ruby Cream Strawberry Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-matcha-cream-strawberry-sweet-10347", "text": "Matcha Cream Strawberry Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-mint-cream-strawberry-sweet-10348", "text": "Mint Cream Strawberry Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-lemon-cream-strawberry-sweet-10349", "text": "Lemon Cream Strawberry Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-salted-cream-strawberry-sweet-10350", "text": "Salted Cream Strawberry Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-ruby-swirl-strawberry-sweet-10351", "text": "Ruby Swirl Strawberry Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-caramel-swirl-strawberry-sweet-10352", "text": "Caramel Swirl Strawberry Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-rainbow-swirl-strawberry-sweet-10353", "text": "Rainbow Swirl Strawberry Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-eiscue-noice-10354", "text": "Noice Eiscue is a battle-only form of Eiscue."}
+{"id": "form-indeedee-female-10355", "text": "Female Indeedee is a alternate form of Indeedee."}
+{"id": "form-morpeko-hangry-10356", "text": "Hangry Morpeko is a battle-only form of Morpeko."}
+{"id": "form-zacian-crowned-10357", "text": "Crowned Zacian is a battle-only form of Zacian."}
+{"id": "form-zamazenta-crowned-10358", "text": "Crowned Zamazenta is a battle-only form of Zamazenta."}
+{"id": "form-eternatus-eternamax-10359", "text": "Eternamax Eternatus is a alternate form of Eternatus."}
+{"id": "form-urshifu-rapid-strike-10360", "text": "Rapid Strike Urshifu is a alternate form of Urshifu."}
+{"id": "form-zarude-dada-10361", "text": "Dada Zarude is a alternate form of Zarude."}
+{"id": "form-calyrex-ice-10362", "text": "Ice Calyrex is a alternate form of Calyrex."}
+{"id": "form-calyrex-shadow-10363", "text": "Shadow Calyrex is a alternate form of Calyrex."}
+{"id": "form-venusaur-gmax-10364", "text": "Gmax Venusaur is a battle-only form of Venusaur."}
+{"id": "form-charizard-gmax-10365", "text": "Gmax Charizard is a battle-only form of Charizard."}
+{"id": "form-blastoise-gmax-10366", "text": "Gmax Blastoise is a battle-only form of Blastoise."}
+{"id": "form-butterfree-gmax-10367", "text": "Gmax Butterfree is a battle-only form of Butterfree."}
+{"id": "form-pikachu-gmax-10368", "text": "Gmax Pikachu is a battle-only form of Pikachu."}
+{"id": "form-meowth-gmax-10369", "text": "Gmax Meowth is a battle-only form of Meowth."}
+{"id": "form-machamp-gmax-10370", "text": "Gmax Machamp is a battle-only form of Machamp."}
+{"id": "form-gengar-gmax-10371", "text": "Gmax Gengar is a battle-only form of Gengar."}
+{"id": "form-kingler-gmax-10372", "text": "Gmax Kingler is a battle-only form of Kingler."}
+{"id": "form-lapras-gmax-10373", "text": "Gmax Lapras is a battle-only form of Lapras."}
+{"id": "form-eevee-gmax-10374", "text": "Gmax Eevee is a battle-only form of Eevee."}
+{"id": "form-snorlax-gmax-10375", "text": "Gmax Snorlax is a battle-only form of Snorlax."}
+{"id": "form-garbodor-gmax-10376", "text": "Gmax Garbodor is a battle-only form of Garbodor."}
+{"id": "form-melmetal-gmax-10377", "text": "Gmax Melmetal is a battle-only form of Melmetal."}
+{"id": "form-rillaboom-gmax-10378", "text": "Gmax Rillaboom is a battle-only form of Rillaboom."}
+{"id": "form-cinderace-gmax-10379", "text": "Gmax Cinderace is a battle-only form of Cinderace."}
+{"id": "form-inteleon-gmax-10380", "text": "Gmax Inteleon is a battle-only form of Inteleon."}
+{"id": "form-corviknight-gmax-10381", "text": "Gmax Corviknight is a battle-only form of Corviknight."}
+{"id": "form-orbeetle-gmax-10382", "text": "Gmax Orbeetle is a battle-only form of Orbeetle."}
+{"id": "form-drednaw-gmax-10383", "text": "Gmax Drednaw is a battle-only form of Drednaw."}
+{"id": "form-coalossal-gmax-10384", "text": "Gmax Coalossal is a battle-only form of Coalossal."}
+{"id": "form-flapple-gmax-10385", "text": "Gmax Flapple is a battle-only form of Flapple."}
+{"id": "form-appletun-gmax-10386", "text": "Gmax Appletun is a battle-only form of Appletun."}
+{"id": "form-sandaconda-gmax-10387", "text": "Gmax Sandaconda is a battle-only form of Sandaconda."}
+{"id": "form-toxtricity-amped-gmax-10388", "text": "Gmax Toxtricity is a battle-only form of Toxtricity."}
+{"id": "form-centiskorch-gmax-10389", "text": "Gmax Centiskorch is a battle-only form of Centiskorch."}
+{"id": "form-hatterene-gmax-10390", "text": "Gmax Hatterene is a battle-only form of Hatterene."}
+{"id": "form-grimmsnarl-gmax-10391", "text": "Gmax Grimmsnarl is a battle-only form of Grimmsnarl."}
+{"id": "form-alcremie-gmax-10392", "text": "Gmax Alcremie is a battle-only form of Alcremie."}
+{"id": "form-copperajah-gmax-10393", "text": "Gmax Copperajah is a battle-only form of Copperajah."}
+{"id": "form-duraludon-gmax-10394", "text": "Gmax Duraludon is a battle-only form of Duraludon."}
+{"id": "form-urshifu-single-strike-gmax-10395", "text": "Gmax Urshifu is a battle-only form of Urshifu."}
+{"id": "form-urshifu-rapid-strike-gmax-10396", "text": "Gmax Urshifu is a battle-only form of Urshifu."}
+{"id": "form-toxtricity-low-key-gmax-10397", "text": "Gmax Toxtricity is a battle-only form of Toxtricity."}
+{"id": "form-growlithe-hisui-10398", "text": "Hisui Growlithe is a alternate form of Growlithe."}
+{"id": "form-arcanine-hisui-10399", "text": "Hisui Arcanine is a alternate form of Arcanine."}
+{"id": "form-voltorb-hisui-10400", "text": "Hisui Voltorb is a alternate form of Voltorb."}
+{"id": "form-electrode-hisui-10401", "text": "Hisui Electrode is a alternate form of Electrode."}
+{"id": "form-typhlosion-hisui-10402", "text": "Hisui Typhlosion is a alternate form of Typhlosion."}
+{"id": "form-qwilfish-hisui-10403", "text": "Hisui Qwilfish is a alternate form of Qwilfish."}
+{"id": "form-sneasel-hisui-10404", "text": "Hisui Sneasel is a alternate form of Sneasel."}
+{"id": "form-samurott-hisui-10405", "text": "Hisui Samurott is a alternate form of Samurott."}
+{"id": "form-lilligant-hisui-10406", "text": "Hisui Lilligant is a alternate form of Lilligant."}
+{"id": "form-zorua-hisui-10407", "text": "Hisui Zorua is a alternate form of Zorua."}
+{"id": "form-zoroark-hisui-10408", "text": "Hisui Zoroark is a alternate form of Zoroark."}
+{"id": "form-braviary-hisui-10409", "text": "Hisui Braviary is a alternate form of Braviary."}
+{"id": "form-sliggoo-hisui-10410", "text": "Hisui Sliggoo is a alternate form of Sliggoo."}
+{"id": "form-goodra-hisui-10411", "text": "Hisui Goodra is a alternate form of Goodra."}
+{"id": "form-avalugg-hisui-10412", "text": "Hisui Avalugg is a alternate form of Avalugg."}
+{"id": "form-decidueye-hisui-10413", "text": "Hisui Decidueye is a alternate form of Decidueye."}
+{"id": "form-dialga-origin-10414", "text": "Origin Dialga is a alternate form of Dialga."}
+{"id": "form-palkia-origin-10415", "text": "Origin Palkia is a alternate form of Palkia."}
+{"id": "form-basculin-white-striped-10416", "text": "White Striped Basculin is a alternate form of Basculin."}
+{"id": "form-basculegion-female-10417", "text": "Female Basculegion is a alternate form of Basculegion."}
+{"id": "form-enamorus-therian-10418", "text": "Therian Enamorus is a alternate form of Enamorus."}
+{"id": "form-tauros-paldea-combat-breed-10419", "text": "Paldea Combat Breed Tauros is a alternate form of Tauros."}
+{"id": "form-tauros-paldea-blaze-breed-10420", "text": "Paldea Blaze Breed Tauros is a alternate form of Tauros."}
+{"id": "form-tauros-paldea-aqua-breed-10421", "text": "Paldea Aqua Breed Tauros is a alternate form of Tauros."}
+{"id": "form-wooper-paldea-10422", "text": "Paldea Wooper is a alternate form of Wooper."}
+{"id": "form-oinkologne-female-10423", "text": "Female Oinkologne is a alternate form of Oinkologne."}
+{"id": "form-dudunsparce-three-segment-10424", "text": "Three Segment Dudunsparce is a alternate form of Dudunsparce."}
+{"id": "form-palafin-hero-10425", "text": "Hero Palafin is a battle-only form of Palafin."}
+{"id": "form-maushold-family-of-three-10426", "text": "Family Of Three Maushold is a alternate form of Maushold."}
+{"id": "form-tatsugiri-droopy-10427", "text": "Droopy Tatsugiri is a alternate form of Tatsugiri."}
+{"id": "form-tatsugiri-stretchy-10428", "text": "Stretchy Tatsugiri is a alternate form of Tatsugiri."}
+{"id": "form-squawkabilly-blue-plumage-10429", "text": "Blue Plumage Squawkabilly is a alternate form of Squawkabilly."}
+{"id": "form-squawkabilly-yellow-plumage-10430", "text": "Yellow Plumage Squawkabilly is a alternate form of Squawkabilly."}
+{"id": "form-squawkabilly-white-plumage-10431", "text": "White Plumage Squawkabilly is a alternate form of Squawkabilly."}
+{"id": "form-gimmighoul-roaming-10432", "text": "Roaming Gimmighoul is a alternate form of Gimmighoul."}
+{"id": "form-koraidon-limited-build-10433", "text": "Limited Build Koraidon is a alternate form of Koraidon."}
+{"id": "form-koraidon-sprinting-build-10434", "text": "Sprinting Build Koraidon is a alternate form of Koraidon."}
+{"id": "form-koraidon-swimming-build-10435", "text": "Swimming Build Koraidon is a alternate form of Koraidon."}
+{"id": "form-koraidon-gliding-build-10436", "text": "Gliding Build Koraidon is a alternate form of Koraidon."}
+{"id": "form-miraidon-low-power-mode-10437", "text": "Low Power Mode Miraidon is a alternate form of Miraidon."}
+{"id": "form-miraidon-drive-mode-10438", "text": "Drive Mode Miraidon is a alternate form of Miraidon."}
+{"id": "form-miraidon-aquatic-mode-10439", "text": "Aquatic Mode Miraidon is a alternate form of Miraidon."}
+{"id": "form-miraidon-glide-mode-10440", "text": "Glide Mode Miraidon is a alternate form of Miraidon."}
+{"id": "form-ursaluna-bloodmoon-10441", "text": "Bloodmoon Ursaluna is a alternate form of Ursaluna."}
+{"id": "form-ogerpon-wellspring-mask-10442", "text": "Wellspring Mask Ogerpon is a alternate form of Ogerpon."}
+{"id": "form-ogerpon-hearthflame-mask-10443", "text": "Hearthflame Mask Ogerpon is a alternate form of Ogerpon."}
+{"id": "form-ogerpon-cornerstone-mask-10444", "text": "Cornerstone Mask Ogerpon is a alternate form of Ogerpon."}
+{"id": "form-terapagos-terastal-10445", "text": "Terastal Terapagos is a battle-only form of Terapagos."}
+{"id": "form-terapagos-stellar-10446", "text": "Stellar Terapagos is a battle-only form of Terapagos."}
+{"id": "form-poltchageist-artisan-10447", "text": "Artisan Poltchageist is a alternate form of Poltchageist."}
+{"id": "form-sinistcha-masterpiece-10448", "text": "Masterpiece Sinistcha is a alternate form of Sinistcha."}
+{"id": "form-alcremie-vanilla-cream-berry-sweet-10449", "text": "Vanilla Cream Berry Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-ruby-cream-berry-sweet-10450", "text": "Ruby Cream Berry Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-matcha-cream-berry-sweet-10451", "text": "Matcha Cream Berry Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-mint-cream-berry-sweet-10452", "text": "Mint Cream Berry Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-lemon-cream-berry-sweet-10453", "text": "Lemon Cream Berry Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-salted-cream-berry-sweet-10454", "text": "Salted Cream Berry Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-ruby-swirl-berry-sweet-10455", "text": "Ruby Swirl Berry Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-caramel-swirl-berry-sweet-10456", "text": "Caramel Swirl Berry Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-rainbow-swirl-berry-sweet-10457", "text": "Rainbow Swirl Berry Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-vanilla-cream-love-sweet-10458", "text": "Vanilla Cream Love Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-ruby-cream-love-sweet-10459", "text": "Ruby Cream Love Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-matcha-cream-love-sweet-10460", "text": "Matcha Cream Love Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-mint-cream-love-sweet-10461", "text": "Mint Cream Love Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-lemon-cream-love-sweet-10462", "text": "Lemon Cream Love Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-salted-cream-love-sweet-10463", "text": "Salted Cream Love Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-ruby-swirl-love-sweet-10464", "text": "Ruby Swirl Love Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-caramel-swirl-love-sweet-10465", "text": "Caramel Swirl Love Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-rainbow-swirl-love-sweet-10466", "text": "Rainbow Swirl Love Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-vanilla-cream-star-sweet-10467", "text": "Vanilla Cream Star Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-ruby-cream-star-sweet-10468", "text": "Ruby Cream Star Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-matcha-cream-star-sweet-10469", "text": "Matcha Cream Star Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-mint-cream-star-sweet-10470", "text": "Mint Cream Star Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-lemon-cream-star-sweet-10471", "text": "Lemon Cream Star Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-salted-cream-star-sweet-10472", "text": "Salted Cream Star Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-ruby-swirl-star-sweet-10473", "text": "Ruby Swirl Star Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-caramel-swirl-star-sweet-10474", "text": "Caramel Swirl Star Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-rainbow-swirl-star-sweet-10475", "text": "Rainbow Swirl Star Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-vanilla-cream-clover-sweet-10476", "text": "Vanilla Cream Clover Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-ruby-cream-clover-sweet-10477", "text": "Ruby Cream Clover Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-matcha-cream-clover-sweet-10478", "text": "Matcha Cream Clover Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-mint-cream-clover-sweet-10479", "text": "Mint Cream Clover Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-lemon-cream-clover-sweet-10480", "text": "Lemon Cream Clover Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-salted-cream-clover-sweet-10481", "text": "Salted Cream Clover Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-ruby-swirl-clover-sweet-10482", "text": "Ruby Swirl Clover Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-caramel-swirl-clover-sweet-10483", "text": "Caramel Swirl Clover Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-rainbow-swirl-clover-sweet-10484", "text": "Rainbow Swirl Clover Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-vanilla-cream-flower-sweet-10485", "text": "Vanilla Cream Flower Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-ruby-cream-flower-sweet-10486", "text": "Ruby Cream Flower Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-matcha-cream-flower-sweet-10487", "text": "Matcha Cream Flower Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-mint-cream-flower-sweet-10488", "text": "Mint Cream Flower Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-lemon-cream-flower-sweet-10489", "text": "Lemon Cream Flower Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-salted-cream-flower-sweet-10490", "text": "Salted Cream Flower Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-ruby-swirl-flower-sweet-10491", "text": "Ruby Swirl Flower Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-caramel-swirl-flower-sweet-10492", "text": "Caramel Swirl Flower Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-rainbow-swirl-flower-sweet-10493", "text": "Rainbow Swirl Flower Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-vanilla-cream-ribbon-sweet-10494", "text": "Vanilla Cream Ribbon Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-ruby-cream-ribbon-sweet-10495", "text": "Ruby Cream Ribbon Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-matcha-cream-ribbon-sweet-10496", "text": "Matcha Cream Ribbon Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-mint-cream-ribbon-sweet-10497", "text": "Mint Cream Ribbon Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-lemon-cream-ribbon-sweet-10498", "text": "Lemon Cream Ribbon Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-salted-cream-ribbon-sweet-10499", "text": "Salted Cream Ribbon Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-ruby-swirl-ribbon-sweet-10500", "text": "Ruby Swirl Ribbon Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-caramel-swirl-ribbon-sweet-10501", "text": "Caramel Swirl Ribbon Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-alcremie-rainbow-swirl-ribbon-sweet-10502", "text": "Rainbow Swirl Ribbon Sweet Alcremie is a alternate form of Alcremie."}
+{"id": "form-clefable-mega-10503", "text": "Mega Clefable is a Mega Evolution and battle-only form of Clefable."}
+{"id": "form-victreebel-mega-10504", "text": "Mega Victreebel is a Mega Evolution and battle-only form of Victreebel."}
+{"id": "form-starmie-mega-10505", "text": "Mega Starmie is a Mega Evolution and battle-only form of Starmie."}
+{"id": "form-dragonite-mega-10506", "text": "Mega Dragonite is a Mega Evolution and battle-only form of Dragonite."}
+{"id": "form-meganium-mega-10507", "text": "Mega Meganium is a Mega Evolution and battle-only form of Meganium."}
+{"id": "form-feraligatr-mega-10508", "text": "Mega Feraligatr is a Mega Evolution and battle-only form of Feraligatr."}
+{"id": "form-skarmory-mega-10509", "text": "Mega Skarmory is a Mega Evolution and battle-only form of Skarmory."}
+{"id": "form-froslass-mega-10510", "text": "Mega Froslass is a Mega Evolution and battle-only form of Froslass."}
+{"id": "form-emboar-mega-10511", "text": "Mega Emboar is a Mega Evolution and battle-only form of Emboar."}
+{"id": "form-excadrill-mega-10512", "text": "Mega Excadrill is a Mega Evolution and battle-only form of Excadrill."}
+{"id": "form-scolipede-mega-10513", "text": "Mega Scolipede is a Mega Evolution and battle-only form of Scolipede."}
+{"id": "form-scrafty-mega-10514", "text": "Mega Scrafty is a Mega Evolution and battle-only form of Scrafty."}
+{"id": "form-eelektross-mega-10515", "text": "Mega Eelektross is a Mega Evolution and battle-only form of Eelektross."}
+{"id": "form-chandelure-mega-10516", "text": "Mega Chandelure is a Mega Evolution and battle-only form of Chandelure."}
+{"id": "form-chesnaught-mega-10517", "text": "Mega Chesnaught is a Mega Evolution and battle-only form of Chesnaught."}
+{"id": "form-delphox-mega-10518", "text": "Mega Delphox is a Mega Evolution and battle-only form of Delphox."}
+{"id": "form-greninja-mega-10519", "text": "Mega Greninja is a Mega Evolution and battle-only form of Greninja."}
+{"id": "form-pyroar-mega-10520", "text": "Mega Pyroar is a Mega Evolution and battle-only form of Pyroar."}
+{"id": "form-floette-mega-10521", "text": "Mega Floette is a Mega Evolution and battle-only form of Floette."}
+{"id": "form-malamar-mega-10522", "text": "Mega Malamar is a Mega Evolution and battle-only form of Malamar."}
+{"id": "form-barbaracle-mega-10523", "text": "Mega Barbaracle is a Mega Evolution and battle-only form of Barbaracle."}
+{"id": "form-dragalge-mega-10524", "text": "Mega Dragalge is a Mega Evolution and battle-only form of Dragalge."}
+{"id": "form-hawlucha-mega-10525", "text": "Mega Hawlucha is a Mega Evolution and battle-only form of Hawlucha."}
+{"id": "form-zygarde-mega-10526", "text": "Mega Zygarde is a Mega Evolution and battle-only form of Zygarde."}
+{"id": "form-drampa-mega-10527", "text": "Mega Drampa is a Mega Evolution and battle-only form of Drampa."}
+{"id": "form-falinks-mega-10528", "text": "Mega Falinks is a Mega Evolution and battle-only form of Falinks."}
+{"id": "form-raichu-mega-x-10529", "text": "Mega Raichu X is a Mega Evolution and battle-only form of Raichu."}
+{"id": "form-raichu-mega-y-10530", "text": "Mega Raichu Y is a Mega Evolution and battle-only form of Raichu."}
+{"id": "form-chimecho-mega-10531", "text": "Mega Chimecho is a Mega Evolution and battle-only form of Chimecho."}
+{"id": "form-absol-mega-z-10532", "text": "Mega Z Absol is a Mega Evolution and battle-only form of Absol."}
+{"id": "form-staraptor-mega-10533", "text": "Mega Staraptor is a Mega Evolution and battle-only form of Staraptor."}
+{"id": "form-garchomp-mega-z-10534", "text": "Mega Z Garchomp is a Mega Evolution and battle-only form of Garchomp."}
+{"id": "form-lucario-mega-z-10535", "text": "Mega Z Lucario is a Mega Evolution and battle-only form of Lucario."}
+{"id": "form-heatran-mega-10536", "text": "Mega Heatran is a Mega Evolution and battle-only form of Heatran."}
+{"id": "form-darkrai-mega-10537", "text": "Mega Darkrai is a Mega Evolution and battle-only form of Darkrai."}
+{"id": "form-golurk-mega-10538", "text": "Mega Golurk is a Mega Evolution and battle-only form of Golurk."}
+{"id": "form-meowstic-male-mega-10539", "text": "Mega Male Meowstic is a Mega Evolution and battle-only form of Meowstic."}
+{"id": "form-crabominable-mega-10540", "text": "Mega Crabominable is a Mega Evolution and battle-only form of Crabominable."}
+{"id": "form-golisopod-mega-10541", "text": "Mega Golisopod is a Mega Evolution and battle-only form of Golisopod."}
+{"id": "form-magearna-mega-10542", "text": "Mega Magearna is a Mega Evolution and battle-only form of Magearna."}
+{"id": "form-magearna-original-mega-10543", "text": "Mega Magearna is a Mega Evolution and battle-only form of Magearna."}
+{"id": "form-zeraora-mega-10544", "text": "Mega Zeraora is a Mega Evolution and battle-only form of Zeraora."}
+{"id": "form-scovillain-mega-10545", "text": "Mega Scovillain is a Mega Evolution and battle-only form of Scovillain."}
+{"id": "form-glimmora-mega-10546", "text": "Mega Glimmora is a Mega Evolution and battle-only form of Glimmora."}
+{"id": "form-tatsugiri-curly-mega-10547", "text": "Mega Tatsugiri is a Mega Evolution and battle-only form of Tatsugiri."}
+{"id": "form-tatsugiri-droopy-mega-10548", "text": "Mega Tatsugiri is a Mega Evolution and battle-only form of Tatsugiri."}
+{"id": "form-tatsugiri-stretchy-mega-10549", "text": "Mega Tatsugiri is a Mega Evolution and battle-only form of Tatsugiri."}
+{"id": "form-baxcalibur-mega-10550", "text": "Mega Baxcalibur is a Mega Evolution and battle-only form of Baxcalibur."}
+{"id": "form-pyroar-female-10551", "text": "Female Pyroar is a alternate form of Pyroar."}
+{"id": "form-frillish-female-10552", "text": "Female Frillish is a alternate form of Frillish."}
+{"id": "form-jellicent-female-10553", "text": "Female Jellicent is a alternate form of Jellicent."}
+{"id": "form-meowstic-female-mega-10554", "text": "Mega Female Meowstic is a Mega Evolution and battle-only form of Meowstic."}

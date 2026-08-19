@@ -1,0 +1,296 @@
+{
+  "total_questions": 26,
+  "answerable_total": 22,
+  "answerable_scored": 22,
+  "decline_path_correct": "4/4",
+  "generation_failures": [],
+  "ragas_scores": {
+    "faithfulness": 0.9208333333333332
+  },
+  "per_question_scores": [
+    {
+      "question": "What type is Gengar?",
+      "answer": "Based on the provided context, Gengar is a Ghost/Poison-type Pok\u00e9mon (source: *gengar (pokemon)*).",
+      "contexts": [
+        "Gengar (Pokedex #94) is a Ghost/Poison-type Pokemon. Defensively, Gengar is 2x weak to Dark, Ghost, Ground, Psychic; resists Fairy, Grass (0.5x); resists Bug, Poison (0.25x); immune to Fighting, Normal. Base stats: hp 60, attack 65, defense 60, special attack 130, special defense 75, speed 110. Abilities: Cursed Body. Egg groups: Amorphous. Growth rate: medium slow. Color: Purple. Body shape: Upright. Habitat: cave. Pokedex entry: Under a full moon, this POK\u00e9MON likes to mimic the shadows of people and laugh at their fright.",
+        "Gengar's current learnset: Level-up moves: level 1: Confuse Ray; level 1: Hypnosis; level 1: Lick; level 1: Mean Look; level 1: Perish Song; level 1: Reflect Type; level 1: Shadow Punch; level 12: Payback; level 16: Spite; level 20: Curse; level 24: Hex; level 30: Night Shade; level 36: Sucker Punch; level 42: Dark Pulse; level 48: Shadow Ball; level 54: Destiny Bond; level 60: Dream Eater. TM/HM-compatible moves: Acid Spray (TM13), Body Slam (TM66), Brick Break (TM58), Confuse Ray (TM17), Curse (TM224), Dark Pulse (TM94), Dazzling Gleam (TM79), Drain Punch (TM73), Encore (TM122), Endure (TM47), Energy Ball (TM119), Facade (TM25), Fire Punch (TM67), Fling (TM43), Focus Blast (TM158), Focus Punch (TM192), Foul Play (TM62), Giga Drain (TM111), Giga Impact (TM152), Gunk Shot (TM102), Haze (TM174), Hex (TM29), Hyper Beam (TM163), Ice Punch (TM69), Icy Wind (TM34), Imprison (TM92), Knock Off (TM181), Metronome (TM80), Nasty Plot (TM140), Night Shade (TM42), Pain Split (TM202), Phantom Force (TM151), Poison Jab (TM83), Poltergeist (TM198), Protect (TM07), Psych Up (TM203), Psychic (TM120), Psychic Noise (TM228), Rain Dance (TM50), Rest (TM85), Scary Face (TM06), Shadow Ball (TM114), Shadow Claw (TM61), Skill Swap (TM98), Skitter Smack (TM219), Sleep Talk (TM70), Sludge Bomb (TM148), Sludge Wave (TM214), Spite (TM177), Substitute (TM103), Sunny Day (TM49), Taunt (TM87), Tera Blast (TM171), Thief (TM18), Thunder (TM166), Thunder Punch (TM68), Thunder Wave (TM82), Thunderbolt (TM126), Toxic (TM175), Toxic Spikes (TM91), Trick (TM109), Trick Room (TM161), Venoshock (TM45), Will-O-Wisp (TM107).",
+        "Gmax Gengar is a battle-only form of Gengar.",
+        "Mega Gengar is a Mega Evolution and battle-only form of Gengar.",
+        "In the wild, Gengar can be found holding: Spell Tag (5% chance)."
+      ],
+      "ground_truth": "Gengar is a Ghost/Poison-type Pokemon.",
+      "faithfulness": 1.0
+    },
+    {
+      "question": "What is Snorlax's base HP stat?",
+      "answer": "Based on the provided context, there is no mention of Snorlax's base HP stat (the context only provides Snorlax's special stat of 65 as of Generation 1 from `history-stat-snorlax-9-gen1`). Therefore, the context does not contain enough information to answer the question.",
+      "contexts": [
+        "Snorlax's special stat was 65 as of Generation 1. Note: Generation 1 used a single combined 'Special' stat that later split into Special Attack and Special Defense starting in Generation 2.",
+        "Corsola's hp stat was 55 as of Generation 6. Note: Generation 1 used a single combined 'Special' stat that later split into Special Attack and Special Defense starting in Generation 2.",
+        "Magcargo's hp stat was 50 as of Generation 6. Note: Generation 1 used a single combined 'Special' stat that later split into Special Attack and Special Defense starting in Generation 2.",
+        "Woobat's hp stat was 55 as of Generation 6. Note: Generation 1 used a single combined 'Special' stat that later split into Special Attack and Special Defense starting in Generation 2.",
+        "Mantine's hp stat was 65 as of Generation 6. Note: Generation 1 used a single combined 'Special' stat that later split into Special Attack and Special Defense starting in Generation 2."
+      ],
+      "ground_truth": "Snorlax has a base HP of 160.",
+      "faithfulness": 0.6666666666666666
+    },
+    {
+      "question": "What is Charizard weak to?",
+      "answer": "Based on the provided context (from the source `charizard (pokemon)`), Charizard's weaknesses are:\n* **4x weak to:** Rock\n* **2x weak to:** Electric, Water",
+      "contexts": [
+        "Charizard (Pokedex #6) is a Fire/Flying-type Pokemon. Defensively, Charizard is 4x weak to Rock; 2x weak to Electric, Water; resists Fairy, Fighting, Fire, Steel (0.5x); resists Bug, Grass (0.25x); immune to Ground. Base stats: hp 78, attack 84, defense 78, special attack 109, special defense 85, speed 100. Abilities: Blaze, Solar Power (hidden ability). Egg groups: Monster, Dragon. Growth rate: medium slow. Color: Red. Body shape: Upright. Habitat: mountain. Pokedex entry: Spits fire that is hot enough to melt boulders. Known to cause forest fires unintentionally.",
+        "Gmax Charizard is a battle-only form of Charizard.",
+        "Mega Charizard X is a Mega Evolution and battle-only form of Charizard.",
+        "Mega Charizard Y is a Mega Evolution and battle-only form of Charizard.",
+        "Charizardite X is an item in category 'Mega Stones'. Effect: Held: Allows Charizard to Mega Evolve into Mega Charizard X. Fling power: 80. Description: One of a variety of mysterious Mega Stones. Have Charizard hold it, and this stone will enable it to Mega Evolve during battle."
+      ],
+      "ground_truth": "Charizard is 4x weak to Rock, and 2x weak to Electric and Water."
+    },
+    {
+      "question": "Is Gengar immune to any types?",
+      "answer": "Based on the provided context, Gengar is immune to **Fighting** and **Normal** types (Source: gengar (pokemon)).",
+      "contexts": [
+        "Ring Target is an item in category 'Held items'. Cost: 4000 Poke Dollars. Effect: Held :   When one of the user\u2019s types would render it immune to damage, that type is ignored for damage calculation. Fling power: 10. Description: An item to be held by a Pok\u00e9mon. Moves that normally have no effect will land on a Pok\u00e9mon holding it.",
+        "Gengar (Pokedex #94) is a Ghost/Poison-type Pokemon. Defensively, Gengar is 2x weak to Dark, Ghost, Ground, Psychic; resists Fairy, Grass (0.5x); resists Bug, Poison (0.25x); immune to Fighting, Normal. Base stats: hp 60, attack 65, defense 60, special attack 130, special defense 75, speed 110. Abilities: Cursed Body. Egg groups: Amorphous. Growth rate: medium slow. Color: Purple. Body shape: Upright. Habitat: cave. Pokedex entry: Under a full moon, this POK\u00e9MON likes to mimic the shadows of people and laugh at their fright.",
+        "Gmax Gengar is a battle-only form of Gengar.",
+        "Mega Gengar is a Mega Evolution and battle-only form of Gengar.",
+        "In the wild, Gengar can be found holding: Spell Tag (5% chance)."
+      ],
+      "ground_truth": "Gengar is immune to Fighting and Normal type moves."
+    },
+    {
+      "question": "What are Snorlax's abilities?",
+      "answer": "Based on the provided context, Snorlax's abilities are Immunity, Thick Fat, and Gluttony (hidden ability). This fact comes from the **snorlax (pokemon)** document.",
+      "contexts": [
+        "Snorlium Z is an item in category 'Z-Crystals'. Effect: Held: Allows Snorlax to upgrade Giga Impact into Pulverizing Pancake. Description: This is a crystallized form of Z-Power. It upgrades Snorlax\u2019s Giga Impact to a Z-Move.",
+        "Snorlax (Pokedex #143) is a Normal-type Pokemon. Defensively, Snorlax is 2x weak to Fighting; immune to Ghost. Base stats: hp 160, attack 110, defense 65, special attack 65, special defense 110, speed 30. Abilities: Immunity, Thick Fat, Gluttony (hidden ability). Egg groups: Monster. Growth rate: slow. Color: Black. Body shape: Humanoid. Habitat: mountain. Pokedex entry: Very lazy. Just eats and sleeps. As its rotund bulk builds, it becomes steadily more slothful.",
+        "Snorlium Z is an item in category 'Unused'. Effect: XXX new effect for snorlium-z--bag Description: It converts Z-Power into crystals that upgrade Snorlax\u2019s Giga Impact to an exclusive Z-Move.",
+        "Snorlax's special stat was 65 as of Generation 1. Note: Generation 1 used a single combined 'Special' stat that later split into Special Attack and Special Defense starting in Generation 2.",
+        "Snipe Shot is a Water-type special move. Power: 80. Accuracy: 100%. PP: 15. Target: Selected Pok\u00e9mon. Effect: The user ignores the effects of opposing Pok\u00e9mon's moves and Abilities that draw in moves, allowing this move to hit the chosen target. Additional effects: increased critical hit rate (+1 stage)."
+      ],
+      "ground_truth": "Snorlax's abilities are Immunity, Thick Fat, and the hidden ability Gluttony.",
+      "faithfulness": 0.75
+    },
+    {
+      "question": "What is Toxic's accuracy?",
+      "answer": "Based on the provided context, Toxic has an accuracy of 90% (Source: toxic).",
+      "contexts": [
+        "X Accuracy 2 is an item in category 'Miracle shooter'. Effect: Used on a party Pok\u00e9mon in battle :   Raises the target\u2019s accuracy by two stages. This item can only be obtained or used via the Wonder Launcher. Description: It sharply raises the accuracy of a Pok\u00e9mon in battle. It wears off if the Pok\u00e9mon is withdrawn.",
+        "X Accuracy 3 is an item in category 'Miracle shooter'. Effect: Used on a party Pok\u00e9mon in battle :   Raises the target\u2019s accuracy by three stages. This item can only be obtained or used via the Wonder Launcher. Description: It drastically raises the accuracy of a Pok\u00e9mon in battle. It wears off if the Pok\u00e9mon is withdrawn.",
+        "X Accuracy 6 is an item in category 'Miracle shooter'. Effect: Used on a party Pok\u00e9mon in battle :   Raises the target\u2019s accuracy by six stages.  This item can only be obtained or used via the Wonder Launcher. Description: It raises the accuracy of a Pok\u00e9mon in battle immensely. It wears off if the Pok\u00e9mon is withdrawn.",
+        "Toxic is a Poison-type status move. Power: no direct damage. Accuracy: 90%. PP: 10. Target: Selected Pok\u00e9mon. Effect: Badly poisons the target.  Never misses when used by a Poison-type Pok\u00e9mon.",
+        "X Accuracy is an item in category 'Stat boosts'. Cost: 1000 Poke Dollars. Effect: Used on a party Pok\u00e9mon in battle :   Raises the target\u2019s accuracy by one stage.  Increases happiness by 1/1/0. Fling power: 30. Description: An item that sharply boosts the accuracy of a Pok\u00e9mon during a battle. It wears off once the Pok\u00e9mon is withdrawn."
+      ],
+      "ground_truth": "Toxic has 90% accuracy (but never misses when used by a Poison-type Pokemon).",
+      "faithfulness": 1.0
+    },
+    {
+      "question": "What does Swords Dance do?",
+      "answer": "Based on the provided context, Swords Dance is a Normal-type status move with no direct damage, an accuracy of \"always hits (no accuracy check)\", and 20 PP. Its effect targets the user and raises the user's Attack by two stages. \n\nThis fact comes from the following source:\n* **swords-dance (move)**",
+      "contexts": [
+        "Petal Dance is a Grass-type special move. Power: 120. Accuracy: 100%. PP: 10. Target: Random opponent. Effect: Inflicts regular damage.  User is forced to attack with this move for 2\u20133 turns,selected at random.  After the last hit, the user becomes confused.\n\nSafeguard does not protect against the confusion from this move.",
+        "Swords Dance is a Normal-type status move. Power: no direct damage. Accuracy: always hits (no accuracy check). PP: 20. Target: User. Effect: Raises the user\u2019s Attack by two stages.",
+        "TM75 is an item in category 'All machines'. Cost: 1000 Poke Dollars. Effect: Teaches Swords Dance to a compatible Pok\u00e9mon. Description: The user makes a swift attack on the target\u2019s legs, which lowers the target\u2019s Speed stat.",
+        "Doduo's current learnset: Level-up moves: level 1: Growl; level 1: Peck; level 5: Quick Attack; level 9: Fury Attack; level 14: Pluck; level 19: Double Hit; level 23: Agility; level 27: Uproar; level 30: Acupressure; level 33: Swords Dance; level 36: Drill Peck; level 39: Endeavor; level 43: Thrash. TM/HM-compatible moves: Acrobatics (TM14), Aerial Ace (TM27), Agility (TM04), Baton Pass (TM132), Body Slam (TM66), Brave Bird (TM164), Double-Edge (TM204), Endeavor (TM205), Endure (TM47), Facade (TM25), Feather Dance (TM216), Helping Hand (TM130), Knock Off (TM181), Low Kick (TM12), Lunge (TM185), Mud-Slap (TM05), Protect (TM07), Rain Dance (TM50), Rest (TM85), Sleep Talk (TM70), Substitute (TM103), Sunny Day (TM49), Swift (TM32), Swords Dance (TM88), Tailwind (TM113), Take Down (TM01), Tera Blast (TM171), Thief (TM18), Throat Chop (TM221), Uproar (TM191). Egg moves (via breeding): Assurance, Flail, Sky Attack, Whirlwind.",
+        "Dodrio's current learnset: Level-up moves: Tri Attack (known from start); level 1: Growl; level 1: Peck; level 1: Quick Attack; level 12: Fury Attack; level 15: Pluck; level 19: Double Hit; level 23: Agility; level 26: Uproar; level 30: Acupressure; level 34: Swords Dance; level 38: Drill Peck; level 43: Endeavor; level 50: Thrash. TM/HM-compatible moves: Acrobatics (TM14), Aerial Ace (TM27), Agility (TM04), Baton Pass (TM132), Body Slam (TM66), Brave Bird (TM164), Double-Edge (TM204), Drill Run (TM106), Endeavor (TM205), Endure (TM47), Facade (TM25), Feather Dance (TM216), Fly (TM97), Giga Impact (TM152), Helping Hand (TM130), Hyper Beam (TM163), Knock Off (TM181), Low Kick (TM12), Lunge (TM185), Mud-Slap (TM05), Pounce (TM21), Protect (TM07), Rain Dance (TM50), Rest (TM85), Scary Face (TM06), Sleep Talk (TM70), Stomping Tantrum (TM84), Substitute (TM103), Sunny Day (TM49), Swift (TM32), Swords Dance (TM88), Tailwind (TM113), Take Down (TM01), Taunt (TM87), Tera Blast (TM171), Thief (TM18), Throat Chop (TM221), Trailblaze (TM20), Uproar (TM191). Egg moves (via breeding): Assurance, Flail, Sky Attack, Whirlwind."
+      ],
+      "ground_truth": "Swords Dance raises the user's Attack by two stages.",
+      "faithfulness": 1.0
+    },
+    {
+      "question": "Does Toxic deal direct damage?",
+      "answer": "Based on the provided context, Toxic has \"no direct damage\" (source: toxic (move)).",
+      "contexts": [
+        "Celebrate is a Normal-type status move. Power: no direct damage. Accuracy: always hits (no accuracy check). PP: 40. Target: User. Effect: Does nothing.",
+        "Hold Hands is a Normal-type status move. Power: no direct damage. Accuracy: always hits (no accuracy check). PP: 40. Target: Ally. Effect: Does nothing.",
+        "Splash is a Normal-type status move. Power: no direct damage. Accuracy: always hits (no accuracy check). PP: 40. Target: User. Effect: Does nothing.\n\nThis move cannot be used while Gravity is in effect.",
+        "Teleport is a Psychic-type status move. Power: no direct damage. Accuracy: always hits (no accuracy check). PP: 20. Priority: -6. Target: User. Effect: Does nothing.  Wild battles end immediately.",
+        "Toxic is a Poison-type status move. Power: no direct damage. Accuracy: 90%. PP: 10. Target: Selected Pok\u00e9mon. Effect: Badly poisons the target.  Never misses when used by a Poison-type Pok\u00e9mon."
+      ],
+      "ground_truth": "No, Toxic is a status move with no direct damage -- it badly poisons the target instead.",
+      "faithfulness": 1.0
+    },
+    {
+      "question": "What does Leftovers do?",
+      "answer": "Based on the provided context, the item Leftovers has the following effect:\n\n* **From [Source: leftovers (item)]:** Held: Heals the holder by 1/16 its max HP at the end of each turn. The description also notes that the holder's HP is slowly but steadily restored throughout every battle.",
+      "contexts": [
+        "In the wild, Munchlax can be found holding: Leftovers (100% chance).",
+        "In the wild, Snorlax can be found holding: Leftovers (100% chance), Chesto Berry (100% chance).",
+        "Leftovers is an item in category 'Held items'. Cost: 4000 Poke Dollars. Effect: Held: Heals the holder by 1/16 its max HP at the end of each turn. Fling power: 10. Description: An item to be held by a Pok\u00e9mon. The holder\u2019s HP is slowly but steadily restored throughout every battle.",
+        "Celebrate is a Normal-type status move. Power: no direct damage. Accuracy: always hits (no accuracy check). PP: 40. Target: User. Effect: Does nothing.",
+        "Hold Hands is a Normal-type status move. Power: no direct damage. Accuracy: always hits (no accuracy check). PP: 40. Target: Ally. Effect: Does nothing."
+      ],
+      "ground_truth": "Leftovers heals the holder by 1/16 of its max HP at the end of each turn.",
+      "faithfulness": 1.0
+    },
+    {
+      "question": "What does Choice Band do?",
+      "answer": "Based on the provided context:\n\nAccording to the **Choice Band** item description and effects:\n* It is an item in the 'Choice' category that costs 4000 Poke Dollars [Source: choice-band (item)].\n* When held in battle, the holder has 1.5\u00d7 its Attack [Source: choice-band (item)].\n* When the holder attempts to use a move, all its other moves are disabled until it leaves battle or loses this item [Source: choice-band (item)]. \n* The restriction ends even if the item is swapped for another Choice item via Trick or Switcheroo [Source: choice-band (item)].\n* Its Fling power is 10 [Source: choice-band (item)].\n* Its description is: \"An item to be held by a Pok\u00e9mon. This curious headband boosts Attack but only allows the use of one move\" [Source: choice-band (item)].",
+      "contexts": [
+        "Trick is a Psychic-type status move. Power: no direct damage. Accuracy: 100%. PP: 10. Target: Selected Pok\u00e9mon. Effect: User and target permanently swap held items.  Works even if one of the Pok\u00e9mon isn\u2019t holding anything.  If either Pok\u00e9mon is holding mail, this move will fail.\n\nIf either Pok\u00e9mon has Multitype or Sticky Hold, this move will fail.\n\nIf this move results in a Pok\u00e9mon obtaining Choice Band, Choice Scarf, or Choice Specs, and that Pok\u00e9mon was the latter of the pair to move this turn, then the move it used this turn becomes its chosen forced move.  This applies even if both Pok\u00e9mon had a choice item before this move was used.  If the first of the two Pok\u00e9mon gains a choice item, it may select whatever choice move it wishes next turn.\n\nNeither the user nor the target can recover its item with Recycle.\n\nThis move cannot be selected by Assist or Metronome.",
+        "Switcheroo is a Dark-type status move. Power: no direct damage. Accuracy: 100%. PP: 10. Target: Selected Pok\u00e9mon. Effect: User and target permanently swap held items.  Works even if one of the Pok\u00e9mon isn\u2019t holding anything.  If either Pok\u00e9mon is holding mail, this move will fail.\n\nIf either Pok\u00e9mon has Multitype or Sticky Hold, this move will fail.\n\nIf this move results in a Pok\u00e9mon obtaining Choice Band, Choice Scarf, or Choice Specs, and that Pok\u00e9mon was the latter of the pair to move this turn, then the move it used this turn becomes its chosen forced move.  This applies even if both Pok\u00e9mon had a choice item before this move was used.  If the first of the two Pok\u00e9mon gains a choice item, it may select whatever choice move it wishes next turn.\n\nNeither the user nor the target can recover its item with Recycle.\n\nThis move cannot be selected by Assist or Metronome.",
+        "Choice Band is an item in category 'Choice'. Cost: 4000 Poke Dollars. Effect: Held in battle :   Holder has 1.5\u00d7 its Attack.  When the holder attempts to use a move, all its other moves are disabled until it leaves battle or loses this item.      The restriction ends even if this item is swapped for another Choice item via Trick or Switcheroo. Fling power: 10. Description: An item to be held by a Pok\u00e9mon. This curious headband boosts Attack but only allows the use of one move.",
+        "Transform is a Normal-type status move. Power: no direct damage. Accuracy: always hits (no accuracy check). PP: 10. Target: Selected Pok\u00e9mon. Effect: User copies the target\u2019s species, weight, type, ability, calculated stats (except HP), and moves.  Copied moves will all have 5 PP remaining.  IVs are copied for the purposes of Hidden Power, but stats are not recalculated.\n\nChoice Band, Choice Scarf, and Choice Specs stay in effect, and the user must select a new move.\n\nThis move cannot be copied by Mirror Move, nor forced by Encore.",
+        "Torment is a Dark-type status move. Power: no direct damage. Accuracy: 100%. PP: 15. Target: Selected Pok\u00e9mon. Effect: Prevents the target from attempting to use the same move twice in a row.  When the target leaves the field, this effect ends.\n\nIf the target is forced to attempt a repeated move due to Choice Band, Choice Scarf, Choice Specs, Disable, Encore, Taunt, only having PP remaining for one move, or any other effect, the target will use Struggle instead.  The target is then free to use the forced move next turn, as it didn\u2019t use that move this turn."
+      ],
+      "ground_truth": "Choice Band gives the holder 1.5x Attack, but locks it into using only one move until it switches out or loses the item.",
+      "faithfulness": 1.0
+    },
+    {
+      "question": "What is Water type weak to?",
+      "answer": "Based on the provided context, Water-type Pokemon are weak to (take 2x damage from): Grass, Electric. (Source: type-water)",
+      "contexts": [
+        "Water type damage chart. Water moves are super effective against: Ground, Rock, Fire. Water moves are not very effective against: Water, Grass, Dragon. Water-type Pokemon are weak to (take 2x damage from): Grass, Electric. Water-type Pokemon resist (take 0.5x damage from): Steel, Fire, Water, Ice.",
+        "Fire type damage chart. Fire moves are super effective against: Bug, Steel, Grass, Ice. Fire moves are not very effective against: Rock, Fire, Water, Dragon. Fire-type Pokemon are weak to (take 2x damage from): Ground, Rock, Water. Fire-type Pokemon resist (take 0.5x damage from): Bug, Steel, Fire, Grass, Ice, Fairy.",
+        "Kabuto (Pokedex #140) is a Rock/Water-type Pokemon. Defensively, Kabuto is 4x weak to Grass; 2x weak to Electric, Fighting, Ground; resists Flying, Ice, Normal, Poison (0.5x); resists Fire (0.25x). Base stats: hp 30, attack 80, defense 90, special attack 55, special defense 45, speed 55. Abilities: Swift Swim, Battle Armor, Weak Armor (hidden ability). Egg groups: Water 1, Water 3. Growth rate: medium. Color: Brown. Body shape: Armor. Habitat: sea. Pokedex entry: A POK\u00e9MON that was resurrected from a fossil found in what was once the ocean floor eons ago.",
+        "Magikarp (Pokedex #129) is a Water-type Pokemon. Defensively, Magikarp is 2x weak to Electric, Grass; resists Fire, Ice, Steel, Water (0.5x). Base stats: hp 20, attack 10, defense 55, special attack 15, special defense 20, speed 80. Abilities: Swift Swim, Rattled (hidden ability). Egg groups: Water 2, Dragon. Growth rate: slow. Color: Red. Body shape: Fish. Habitat: water's edge. Pokedex entry: In the distant past, it was somewhat stronger than the horribly weak descendants that exist today.",
+        "Ice type damage chart. Ice moves are super effective against: Flying, Ground, Grass, Dragon. Ice moves are not very effective against: Steel, Fire, Water, Ice. Ice-type Pokemon are weak to (take 2x damage from): Fighting, Rock, Steel, Fire. Ice-type Pokemon resist (take 0.5x damage from): Ice."
+      ],
+      "ground_truth": "Water-type Pokemon are weak to Grass and Electric.",
+      "faithfulness": 1.0
+    },
+    {
+      "question": "What does Water resist?",
+      "answer": "Based on the provided context, Water-type Pok\u00e9mon resist (take 0.5x damage from): Steel, Fire, Water, and Ice. \n\nSource: type-water (type_efficacy)",
+      "contexts": [
+        "Water type damage chart. Water moves are super effective against: Ground, Rock, Fire. Water moves are not very effective against: Water, Grass, Dragon. Water-type Pokemon are weak to (take 2x damage from): Grass, Electric. Water-type Pokemon resist (take 0.5x damage from): Steel, Fire, Water, Ice.",
+        "Fire type damage chart. Fire moves are super effective against: Bug, Steel, Grass, Ice. Fire moves are not very effective against: Rock, Fire, Water, Dragon. Fire-type Pokemon are weak to (take 2x damage from): Ground, Rock, Water. Fire-type Pokemon resist (take 0.5x damage from): Bug, Steel, Fire, Grass, Ice, Fairy.",
+        "Grass type damage chart. Grass moves are super effective against: Ground, Rock, Water. Grass moves are not very effective against: Flying, Poison, Bug, Steel, Fire, Grass, Dragon. Grass-type Pokemon are weak to (take 2x damage from): Flying, Poison, Bug, Fire, Ice. Grass-type Pokemon resist (take 0.5x damage from): Ground, Water, Grass, Electric.",
+        "Ice type damage chart. Ice moves are super effective against: Flying, Ground, Grass, Dragon. Ice moves are not very effective against: Steel, Fire, Water, Ice. Ice-type Pokemon are weak to (take 2x damage from): Fighting, Rock, Steel, Fire. Ice-type Pokemon resist (take 0.5x damage from): Ice.",
+        "Rock type damage chart. Rock moves are super effective against: Flying, Bug, Fire, Ice. Rock moves are not very effective against: Fighting, Ground, Steel. Rock-type Pokemon are weak to (take 2x damage from): Fighting, Ground, Steel, Water, Grass. Rock-type Pokemon resist (take 0.5x damage from): Normal, Flying, Poison, Fire."
+      ],
+      "ground_truth": "Water-type Pokemon resist Steel, Fire, Water, and Ice.",
+      "faithfulness": 1.0
+    },
+    {
+      "question": "How does Poliwhirl evolve into Politoed?",
+      "answer": "Based on the provided context, Poliwhirl evolves into Politoed by trade or linking cord, while holding King\u2019s Rock (source: `evolution-step-104`).",
+      "contexts": [
+        "Poliwhirl evolves into Politoed by trade or linking cord, while holding King\u2019s Rock.",
+        "Politoed (Pokedex #186) is a Water-type Pokemon. Defensively, Politoed is 2x weak to Electric, Grass; resists Fire, Ice, Steel, Water (0.5x). Base stats: hp 90, attack 75, defense 75, special attack 90, special defense 100, speed 70. Abilities: Water Absorb, Damp, Drizzle (hidden ability). Egg groups: Water 1. Growth rate: medium slow. Color: Green. Body shape: Humanoid. Habitat: water's edge. Pokedex entry: If POLIWAG and POLIWHIRL hear its echoing cry, they respond by gather\u00ad ing from far and wide.",
+        "Water Stone is an item in category 'Evolution'. Cost: 3000 Poke Dollars. Effect: Used on a party Pok\u00e9mon :   Evolves an Eevee into Vaporeon, a Lombre into Ludicolo, a Panpour into Simipour, a Poliwhirl into Poliwrath, a Shellder into Cloyster, or a Staryu into Starmie. Fling power: 30. Description: A peculiar stone that can make certain species of Pok\u00e9mon evolve. It is the blue of a pool of clear water.",
+        "In the wild, Politoed can be found holding: King\u2019s Rock (5% chance).",
+        "In the wild, Poliwhirl can be found holding: King\u2019s Rock (5% chance)."
+      ],
+      "ground_truth": "Poliwhirl evolves into Politoed by trading while holding a King's Rock.",
+      "faithfulness": 1.0
+    },
+    {
+      "question": "How does Eevee evolve into Umbreon?",
+      "answer": "Based on the provided context, Eevee evolves into Umbreon by leveling up, during the night, with happiness at least 160 (Source: evolution-step-110).",
+      "contexts": [
+        "Eevee evolves into Umbreon by leveling up, during the night, with happiness at least 160.",
+        "Thunder Stone is an item in category 'Evolution'. Cost: 3000 Poke Dollars. Effect: Used on a party Pok\u00e9mon :   Evolves an Eelektrik into Eelektross, an Eevee into Jolteon, or a Pikachu into Raichu. Fling power: 30. Description: A peculiar stone that can make certain species of Pok\u00e9mon evolve. It has a distinct thunderbolt pattern.",
+        "Fire Stone is an item in category 'Evolution'. Cost: 3000 Poke Dollars. Effect: Used on a party Pok\u00e9mon :   Evolves an Eevee into Flareon, a Growlithe into Arcanine, a Pansear into Simisear, or a Vulpix into Ninetales. Fling power: 30. Description: A peculiar stone that can make certain species of Pok\u00e9mon evolve. The stone has a fiery orange heart.",
+        "Water Stone is an item in category 'Evolution'. Cost: 3000 Poke Dollars. Effect: Used on a party Pok\u00e9mon :   Evolves an Eevee into Vaporeon, a Lombre into Ludicolo, a Panpour into Simipour, a Poliwhirl into Poliwrath, a Shellder into Cloyster, or a Staryu into Starmie. Fling power: 30. Description: A peculiar stone that can make certain species of Pok\u00e9mon evolve. It is the blue of a pool of clear water.",
+        "Starter Eevee is a alternate form of Eevee."
+      ],
+      "ground_truth": "Eevee evolves into Umbreon by leveling up at night with happiness at least 160.",
+      "faithfulness": 1.0
+    },
+    {
+      "question": "What does a Modest nature do?",
+      "answer": "Based on the provided context:\n\nThe **Modest nature** raises special attack by 10% and lowers attack by 10%. It also makes the Pok\u00e9mon like Dry-flavored food and dislike Spicy-flavored food (source: `modest (nature)`).",
+      "contexts": [
+        "The Modest nature. Raises special attack by 10% and lowers attack by 10%. Likes Dry-flavored food, dislikes Spicy-flavored food.",
+        "Modest Mint is an item in category 'Nature mints'. Cost: 20 Poke Dollars. Fling power: 10. Description: When a Pok\u00e9mon smells this mint, its Sp. Atk will grow more easily, but its Attack will grow more slowly.",
+        "The Serious nature. This is a neutral nature with no stat changes.",
+        "The Hardy nature. This is a neutral nature with no stat changes.",
+        "The Docile nature. This is a neutral nature with no stat changes."
+      ],
+      "ground_truth": "Modest raises Special Attack by 10% and lowers Attack by 10%.",
+      "faithfulness": 1.0
+    },
+    {
+      "question": "What is Mega Mewtwo Y?",
+      "answer": "Based on the provided context, Mega Mewtwo Y is a Mega Evolution and battle-only form of Mewtwo (from [Source: form-mewtwo-mega-y-10144 (form)]).",
+      "contexts": [
+        "Mega Mewtwo Y is a Mega Evolution and battle-only form of Mewtwo.",
+        "Mewtwonite Y is an item in category 'Mega Stones'. Effect: Held: Allows Mewtwo to Mega Evolve into Mega Mewtwo Y. Fling power: 80. Description: One of a variety of mysterious Mega Stones. Have Mewtwo hold it, and this stone will enable it to Mega Evolve during battle.",
+        "Mega Mewtwo X is a Mega Evolution and battle-only form of Mewtwo.",
+        "Mewtwonite X is an item in category 'Mega Stones'. Effect: Held: Allows Mewtwo to Mega Evolve into Mega Mewtwo X. Fling power: 80. Description: One of a variety of mysterious Mega Stones. Have Mewtwo hold it, and this stone will enable it to Mega Evolve during battle.",
+        "Charizardite Y is an item in category 'Mega Stones'. Effect: Held: Allows Charizard to Mega Evolve into Mega Charizard Y. Fling power: 80. Description: One of a variety of mysterious Mega Stones. Have Charizard hold it, and this stone will enable it to Mega Evolve during battle."
+      ],
+      "ground_truth": "Mega Mewtwo Y is a Mega Evolution, battle-only form of Mewtwo.",
+      "faithfulness": 1.0
+    },
+    {
+      "question": "What level does Pikachu learn Thunderbolt?",
+      "answer": "Based on the provided context, Pikachu learns Thunderbolt at level 36 (Source: learnset-pikachu).",
+      "contexts": [
+        "Pikachu's current learnset: Level-up moves: level 1: Charm; level 1: Growl; level 1: Nasty Plot; level 1: Nuzzle; level 1: Play Nice; level 1: Quick Attack; level 1: Sweet Kiss; level 1: Tail Whip; level 1: Thunder Shock; level 4: Thunder Wave; level 8: Double Team; level 12: Electro Ball; level 16: Feint; level 20: Spark; level 24: Agility; level 28: Iron Tail; level 32: Discharge; level 36: Thunderbolt; level 40: Light Screen; level 44: Thunder. TM/HM-compatible moves: Agility (TM04), Alluring Voice (TM227), Body Slam (TM66), Brick Break (TM58), Charge (TM173), Charge Beam (TM23), Charm (TM02), Dig (TM55), Disarming Voice (TM19), Draining Kiss (TM37), Eerie Impulse (TM96), Electric Terrain (TM136), Electro Ball (TM72), Electroweb (TM211), Encore (TM122), Endeavor (TM205), Endure (TM47), Facade (TM25), Fake Tears (TM03), Fling (TM43), Focus Punch (TM192), Grass Knot (TM81), Helping Hand (TM130), Knock Off (TM181), Light Screen (TM75), Nasty Plot (TM140), Play Rough (TM127), Protect (TM07), Rain Dance (TM50), Reflect (TM74), Rest (TM85), Reversal (TM134), Sleep Talk (TM70), Substitute (TM103), Surf (TM123), Swift (TM32), Take Down (TM01), Tera Blast (TM171), Thief (TM18), Thunder (TM166), Thunder Punch (TM68), Thunder Wave (TM82), Thunderbolt (TM126), Trailblaze (TM20), Upper Hand (TM229), Volt Switch (TM48), Wild Charge (TM147).",
+        "Pikashunium Z is an item in category 'Z-Crystals'. Effect: Held: Allows cap-wearing Pikachu to upgrade Thunderbolt into 10,000,000 Volt Thunderbolt. Description: This is a crystallized form of Z-Power. It upgrades a Thunderbolt by Pikachu in a cap to a Z-Move.",
+        "Raichu's current learnset: Level-up moves: Thunder Punch (known from start); level 1: Agility; level 1: Charm; level 1: Discharge; level 1: Double Team; level 1: Electro Ball; level 1: Feint; level 1: Growl; level 1: Iron Tail; level 1: Light Screen; level 1: Nasty Plot; level 1: Nuzzle; level 1: Play Nice; level 1: Quick Attack; level 1: Spark; level 1: Sweet Kiss; level 1: Tail Whip; level 1: Thunder; level 1: Thunder Shock; level 1: Thunder Wave; level 5: Thunderbolt. TM/HM-compatible moves: Agility (TM04), Alluring Voice (TM227), Body Slam (TM66), Brick Break (TM58), Charge (TM173), Charge Beam (TM23), Charm (TM02), Dig (TM55), Disarming Voice (TM19), Draining Kiss (TM37), Eerie Impulse (TM96), Electric Terrain (TM136), Electro Ball (TM72), Electroweb (TM211), Encore (TM122), Endeavor (TM205), Endure (TM47), Facade (TM25), Fling (TM43), Focus Blast (TM158), Focus Punch (TM192), Giga Impact (TM152), Grass Knot (TM81), Helping Hand (TM130), Hyper Beam (TM163), Knock Off (TM181), Light Screen (TM75), Nasty Plot (TM140), Play Rough (TM127), Protect (TM07), Rain Dance (TM50), Reflect (TM74), Rest (TM85), Reversal (TM134), Sleep Talk (TM70), Substitute (TM103), Surf (TM123), Swift (TM32), Take Down (TM01), Tera Blast (TM171), Thief (TM18), Thunder (TM166), Thunder Punch (TM68), Thunder Wave (TM82), Thunderbolt (TM126), Trailblaze (TM20), Upper Hand (TM229), Volt Switch (TM48), Wild Charge (TM147).",
+        "Jolteon's current learnset: Level-up moves: Thunder Shock (known from start); level 1: Baton Pass; level 1: Bite; level 1: Charm; level 1: Copycat; level 1: Covet; level 1: Double-Edge; level 1: Growl; level 1: Helping Hand; level 1: Swift; level 1: Tackle; level 1: Tail Whip; level 1: Take Down; level 5: Sand Attack; level 10: Quick Attack; level 15: Baby-Doll Eyes; level 20: Thunder Wave; level 25: Double Kick; level 30: Thunder Fang; level 35: Pin Missile; level 40: Discharge; level 45: Agility; level 50: Thunder; level 55: Last Resort. TM/HM-compatible moves: Agility (TM04), Alluring Voice (TM227), Baton Pass (TM132), Body Slam (TM66), Calm Mind (TM129), Charge (TM173), Charm (TM02), Curse (TM224), Dig (TM55), Double-Edge (TM204), Eerie Impulse (TM96), Electric Terrain (TM136), Electro Ball (TM72), Electroweb (TM211), Endure (TM47), Facade (TM25), Fake Tears (TM03), False Swipe (TM57), Giga Impact (TM152), Helping Hand (TM130), Hyper Beam (TM163), Hyper Voice (TM117), Light Screen (TM75), Metal Sound (TM223), Mud-Slap (TM05), Protect (TM07), Rain Dance (TM50), Rest (TM85), Roar (TM172), Shadow Ball (TM114), Sleep Talk (TM70), Stored Power (TM41), Substitute (TM103), Sunny Day (TM49), Swift (TM32), Take Down (TM01), Tera Blast (TM171), Thunder (TM166), Thunder Fang (TM09), Thunder Wave (TM82), Thunderbolt (TM126), Trailblaze (TM20), Volt Switch (TM48), Weather Ball (TM193), Wild Charge (TM147).",
+        "Gyarados's current learnset: Level-up moves: Bite (known from start); level 1: Flail; level 1: Leer; level 1: Splash; level 1: Tackle; level 1: Twister; level 4: Whirlpool; level 8: Ice Fang; level 12: Brine; level 16: Scary Face; level 21: Waterfall; level 24: Crunch; level 28: Rain Dance; level 32: Aqua Tail; level 36: Dragon Dance; level 40: Hydro Pump; level 44: Hurricane; level 48: Thrash; level 52: Hyper Beam. TM/HM-compatible moves: Avalanche (TM46), Blizzard (TM143), Body Slam (TM66), Bulldoze (TM28), Chilling Water (TM22), Crunch (TM108), Dark Pulse (TM94), Double-Edge (TM204), Dragon Cheer (TM226), Dragon Dance (TM100), Dragon Pulse (TM115), Dragon Tail (TM44), Earthquake (TM149), Endeavor (TM205), Endure (TM47), Facade (TM25), Fire Blast (TM141), Flamethrower (TM125), Giga Impact (TM152), Helping Hand (TM130), Hurricane (TM160), Hydro Pump (TM142), Hyper Beam (TM163), Ice Beam (TM135), Ice Fang (TM10), Icy Wind (TM34), Iron Head (TM99), Lash Out (TM199), Muddy Water (TM209), Outrage (TM156), Protect (TM07), Rain Dance (TM50), Rest (TM85), Roar (TM172), Sandstorm (TM51), Scald (TM188), Scale Shot (TM200), Scary Face (TM06), Sleep Talk (TM70), Spite (TM177), Stone Edge (TM150), Substitute (TM103), Sunny Day (TM49), Surf (TM123), Take Down (TM01), Taunt (TM87), Temper Flare (TM207), Tera Blast (TM171), Thunder (TM166), Thunder Wave (TM82), Thunderbolt (TM126), Water Pulse (TM11), Waterfall (TM77), Whirlpool (TM208)."
+      ],
+      "ground_truth": "Pikachu learns Thunderbolt at level 36.",
+      "faithfulness": 1.0
+    },
+    {
+      "question": "Does Charizard know Air Slash from the start?",
+      "answer": "Yes, Charizard knows Air Slash from the start.\n\nThis fact came from the document **[Source: learnset-charizard (learnset)]**.",
+      "contexts": [
+        "Charizard's current learnset: Level-up moves: Air Slash (known from start); level 1: Dragon Claw; level 1: Ember; level 1: Growl; level 1: Heat Wave; level 1: Scratch; level 1: Smokescreen; level 12: Dragon Breath; level 19: Fire Fang; level 24: Slash; level 30: Flamethrower; level 39: Scary Face; level 46: Fire Spin; level 54: Inferno; level 62: Flare Blitz. TM/HM-compatible moves: Acrobatics (TM14), Aerial Ace (TM27), Air Cutter (TM40), Air Slash (TM65), Blast Burn (TM153), Body Slam (TM66), Breaking Swipe (TM222), Brick Break (TM58), Bulldoze (TM28), Crunch (TM108), Dig (TM55), Double-Edge (TM204), Dragon Cheer (TM226), Dragon Claw (TM78), Dragon Dance (TM100), Dragon Pulse (TM115), Dragon Tail (TM44), Earthquake (TM149), Endure (TM47), Facade (TM25), Fire Blast (TM141), Fire Fang (TM08), Fire Pledge (TM144), Fire Punch (TM67), Fire Spin (TM24), Flame Charge (TM38), Flamethrower (TM125), Flare Blitz (TM165), Fling (TM43), Fly (TM97), Focus Blast (TM158), Focus Punch (TM192), Giga Impact (TM152), Heat Crash (TM189), Heat Wave (TM118), Helping Hand (TM130), Hurricane (TM160), Hyper Beam (TM163), Outrage (TM156), Overheat (TM157), Protect (TM07), Rest (TM85), Roar (TM172), Rock Slide (TM86), Rock Tomb (TM36), Sandstorm (TM51), Scary Face (TM06), Scorching Sands (TM215), Shadow Claw (TM61), Sleep Talk (TM70), Solar Beam (TM168), Substitute (TM103), Sunny Day (TM49), Swift (TM32), Swords Dance (TM88), Take Down (TM01), Temper Flare (TM207), Tera Blast (TM171), Thunder Punch (TM68), Weather Ball (TM193), Will-O-Wisp (TM107). Egg moves (via breeding): Ancient Power, Belly Drum, Bite, Counter, Dragon Rush, Dragon Tail, Iron Tail, Metal Claw.",
+        "Braviary's current learnset: Level-up moves: Superpower (known from start); level 1: Hone Claws; level 1: Leer; level 1: Peck; level 1: Sky Attack; level 1: Wing Attack; level 18: Tailwind; level 24: Scary Face; level 30: Aerial Ace; level 36: Slash; level 42: Whirlwind; level 48: Crush Claw; level 57: Air Slash; level 64: Defog; level 72: Thrash. TM/HM-compatible moves: Acrobatics (TM14), Aerial Ace (TM27), Agility (TM04), Air Cutter (TM40), Air Slash (TM65), Body Slam (TM66), Brave Bird (TM164), Bulk Up (TM64), Close Combat (TM167), Double-Edge (TM204), Dual Wingbeat (TM197), Endure (TM47), Facade (TM25), Feather Dance (TM216), Fly (TM97), Giga Impact (TM152), Heat Wave (TM118), Helping Hand (TM130), Hurricane (TM160), Hyper Beam (TM163), Iron Head (TM99), Metal Claw (TM31), Protect (TM07), Rain Dance (TM50), Rest (TM85), Reversal (TM134), Rock Slide (TM86), Rock Tomb (TM36), Scary Face (TM06), Shadow Claw (TM61), Sleep Talk (TM70), Substitute (TM103), Sunny Day (TM49), Swift (TM32), Tailwind (TM113), Take Down (TM01), Tera Blast (TM171), U-turn (TM60), Zen Headbutt (TM59).",
+        "Noivern's current learnset: Level-up moves: Dragon Pulse (known from start); level 1: Absorb; level 1: Gust; level 1: Moonlight; level 1: Supersonic; level 1: Tackle; level 12: Double Team; level 16: Wing Attack; level 20: Bite; level 24: Air Cutter; level 28: Whirlwind; level 32: Super Fang; level 36: Air Slash; level 40: Screech; level 44: Roost; level 51: Tailwind; level 56: Hurricane; level 62: Boomburst. TM/HM-compatible moves: Acrobatics (TM14), Aerial Ace (TM27), Agility (TM04), Air Cutter (TM40), Air Slash (TM65), Body Slam (TM66), Breaking Swipe (TM222), Brick Break (TM58), Dark Pulse (TM94), Double-Edge (TM204), Draco Meteor (TM169), Dragon Cheer (TM226), Dragon Claw (TM78), Dragon Dance (TM100), Dragon Pulse (TM115), Dragon Tail (TM44), Dual Wingbeat (TM197), Endure (TM47), Facade (TM25), Flamethrower (TM125), Fly (TM97), Focus Blast (TM158), Giga Impact (TM152), Heat Wave (TM118), Hurricane (TM160), Hyper Beam (TM163), Hyper Voice (TM117), Leech Life (TM95), Outrage (TM156), Protect (TM07), Psychic (TM120), Psychic Noise (TM228), Rest (TM85), Scary Face (TM06), Shadow Ball (TM114), Shadow Claw (TM61), Sleep Talk (TM70), Solar Beam (TM168), Substitute (TM103), Sunny Day (TM49), Super Fang (TM183), Swift (TM32), Tailwind (TM113), Take Down (TM01), Taunt (TM87), Tera Blast (TM171), Thief (TM18), U-turn (TM60), Uproar (TM191), Water Pulse (TM11), Wild Charge (TM147), X-Scissor (TM105).",
+        "Venomoth's current learnset: Level-up moves: Air Slash (known from start); level 1: Disable; level 1: Quiver Dance; level 1: Supersonic; level 1: Tackle; level 11: Confusion; level 13: Poison Powder; level 17: Psybeam; level 23: Stun Spore; level 25: Bug Buzz; level 29: Sleep Powder; level 37: Leech Life; level 41: Zen Headbutt; level 47: Poison Fang; level 55: Psychic. TM/HM-compatible moves: Acid Spray (TM13), Acrobatics (TM14), Agility (TM04), Air Cutter (TM40), Air Slash (TM65), Baton Pass (TM132), Bug Bite (TM182), Bug Buzz (TM162), Confuse Ray (TM17), Double-Edge (TM204), Endeavor (TM205), Endure (TM47), Energy Ball (TM119), Facade (TM25), Giga Drain (TM111), Giga Impact (TM152), Hyper Beam (TM163), Leech Life (TM95), Lunge (TM185), Night Shade (TM42), Pounce (TM21), Protect (TM07), Psybeam (TM16), Psychic (TM120), Psychic Noise (TM228), Rest (TM85), Skill Swap (TM98), Skitter Smack (TM219), Sleep Talk (TM70), Sludge Bomb (TM148), Sludge Wave (TM214), Solar Beam (TM168), Struggle Bug (TM15), Substitute (TM103), Sunny Day (TM49), Swift (TM32), Take Down (TM01), Tera Blast (TM171), Thief (TM18), Toxic (TM175), Toxic Spikes (TM91), U-turn (TM60), Venoshock (TM45), Zen Headbutt (TM59).",
+        "Vespiquen's current learnset: Level-up moves: Slash (known from start); level 1: Bug Bite; level 1: Confuse Ray; level 1: Gust; level 1: Poison Sting; level 1: Struggle Bug; level 1: Sweet Scent; level 4: Fury Cutter; level 8: Aromatic Mist; level 12: Fell Stinger; level 16: Fury Swipes; level 20: Swagger; level 24: Roost; level 28: Air Slash; level 32: Power Gem; level 36: Toxic; level 40: Attack Order; level 40: Defend Order; level 44: Destiny Bond. TM/HM-compatible moves: Acrobatics (TM14), Aerial Ace (TM27), Agility (TM04), Air Slash (TM65), Bug Bite (TM182), Bug Buzz (TM162), Confuse Ray (TM17), Dual Wingbeat (TM197), Endeavor (TM205), Endure (TM47), Facade (TM25), Fling (TM43), Giga Impact (TM152), Helping Hand (TM130), Hex (TM29), Hurricane (TM160), Hyper Beam (TM163), Lunge (TM185), Pollen Puff (TM131), Pounce (TM21), Power Gem (TM101), Protect (TM07), Psychic Noise (TM228), Rain Dance (TM50), Rest (TM85), Reversal (TM134), Scary Face (TM06), Skitter Smack (TM219), Sleep Talk (TM70), Sludge Bomb (TM148), Spikes (TM90), Spite (TM177), Struggle Bug (TM15), Substitute (TM103), Sunny Day (TM49), Swift (TM32), Take Down (TM01), Taunt (TM87), Tera Blast (TM171), Thief (TM18), Toxic (TM175), Toxic Spikes (TM91), U-turn (TM60), Venoshock (TM45), X-Scissor (TM105)."
+      ],
+      "ground_truth": "Yes, Charizard knows Air Slash from the start (not learned at a specific level).",
+      "faithfulness": 1.0
+    },
+    {
+      "question": "What can a wild Farfetch'd be found holding?",
+      "answer": "Based on the provided context, a wild Farfetch\u2019d can be found holding a **Leek** with a 100% chance (Source: held-items-farfetchd).",
+      "contexts": [
+        "In the wild, Farfetch\u2019d can be found holding: Leek (100% chance).",
+        "Galar Farfetch\u2019d is a alternate form of Farfetch\u2019d.",
+        "In the wild, Geodude can be found holding: Everstone (5% chance).",
+        "In the wild, Persian can be found holding: Quick Claw (5% chance).",
+        "In the wild, Electabuzz can be found holding: Electirizer (50% chance)."
+      ],
+      "ground_truth": "A wild Farfetch'd can be found holding a Leek (Stick), with 100% chance.",
+      "faithfulness": 1.0
+    },
+    {
+      "question": "Did Steel used to resist Ghost-type moves?",
+      "answer": "Based on the provided context, there is no mention of whether Steel used to resist Ghost-type moves or any information about past versions of the game. The context only states that Steel-type Pokemon resist Normal, Flying, Rock, Bug, Steel, Grass, Psychic, Ice, Dragon, and Fairy (source: `type-steel (type_efficacy)`). Therefore, the provided context does not contain enough information to answer your question.",
+      "contexts": [
+        "Bug type damage chart. Bug moves are super effective against: Grass, Psychic, Dark. Bug moves are not very effective against: Fighting, Flying, Poison, Ghost, Steel, Fire, Fairy. Bug-type Pokemon are weak to (take 2x damage from): Flying, Rock, Fire. Bug-type Pokemon resist (take 0.5x damage from): Fighting, Ground, Grass.",
+        "Fighting type damage chart. Fighting moves are super effective against: Normal, Rock, Steel, Ice, Dark. Fighting moves are not very effective against: Flying, Poison, Bug, Psychic, Fairy. Fighting moves have no effect on: Ghost. Fighting-type Pokemon are weak to (take 2x damage from): Flying, Psychic, Fairy. Fighting-type Pokemon resist (take 0.5x damage from): Rock, Bug, Dark.",
+        "Psychic type damage chart. Psychic moves are super effective against: Fighting, Poison. Psychic moves are not very effective against: Steel, Psychic. Psychic moves have no effect on: Dark. Psychic-type Pokemon are weak to (take 2x damage from): Bug, Ghost, Dark. Psychic-type Pokemon resist (take 0.5x damage from): Fighting, Psychic.",
+        "Ghost type damage chart. Ghost moves are super effective against: Ghost, Psychic. Ghost moves are not very effective against: Dark. Ghost moves have no effect on: Normal. Ghost-type Pokemon are weak to (take 2x damage from): Ghost, Dark. Ghost-type Pokemon resist (take 0.5x damage from): Poison, Bug. Ghost-type Pokemon are immune to: Normal, Fighting.",
+        "Steel type damage chart. Steel moves are super effective against: Rock, Ice, Fairy. Steel moves are not very effective against: Steel, Fire, Water, Electric. Steel-type Pokemon are weak to (take 2x damage from): Fighting, Ground, Fire. Steel-type Pokemon resist (take 0.5x damage from): Normal, Flying, Rock, Bug, Steel, Grass, Psychic, Ice, Dragon, Fairy. Steel-type Pokemon are immune to: Poison."
+      ],
+      "ground_truth": "Yes, through Generation 5, Ghost-type moves were not very effective (0.5x) against Steel. This changed in a later generation.",
+      "faithfulness": 1.0
+    },
+    {
+      "question": "Since Toxic is a Poison-type move, would it be very effective against a Steel-type Pokemon?",
+      "answer": "Based on the provided context, Poison moves (such as Toxic) have no effect on Steel-type Pokemon, meaning they are not very effective (in fact, they have no effect at all). \n\nThis fact comes from **[Source: type-poison (type_efficacy)]**, which states: \"Poison moves have no effect on: Steel.\" Additionally, **[Source: type-steel (type_efficacy)]** confirms that \"Steel-type Pokemon are immune to: Poison.\"",
+      "contexts": [
+        "Steel type damage chart. Steel moves are super effective against: Rock, Ice, Fairy. Steel moves are not very effective against: Steel, Fire, Water, Electric. Steel-type Pokemon are weak to (take 2x damage from): Fighting, Ground, Fire. Steel-type Pokemon resist (take 0.5x damage from): Normal, Flying, Rock, Bug, Steel, Grass, Psychic, Ice, Dragon, Fairy. Steel-type Pokemon are immune to: Poison.",
+        "Poison type damage chart. Poison moves are super effective against: Grass, Fairy. Poison moves are not very effective against: Poison, Ground, Rock, Ghost. Poison moves have no effect on: Steel. Poison-type Pokemon are weak to (take 2x damage from): Ground, Psychic. Poison-type Pokemon resist (take 0.5x damage from): Fighting, Poison, Bug, Grass, Fairy.",
+        "Fairy type damage chart. Fairy moves are super effective against: Fighting, Dragon, Dark. Fairy moves are not very effective against: Poison, Steel, Fire. Fairy-type Pokemon are weak to (take 2x damage from): Poison, Steel. Fairy-type Pokemon resist (take 0.5x damage from): Fighting, Bug, Dark. Fairy-type Pokemon are immune to: Dragon.",
+        "Rock type damage chart. Rock moves are super effective against: Flying, Bug, Fire, Ice. Rock moves are not very effective against: Fighting, Ground, Steel. Rock-type Pokemon are weak to (take 2x damage from): Fighting, Ground, Steel, Water, Grass. Rock-type Pokemon resist (take 0.5x damage from): Normal, Flying, Poison, Fire.",
+        "Ground type damage chart. Ground moves are super effective against: Poison, Rock, Steel, Fire, Electric. Ground moves are not very effective against: Bug, Grass. Ground moves have no effect on: Flying. Ground-type Pokemon are weak to (take 2x damage from): Water, Grass, Ice. Ground-type Pokemon resist (take 0.5x damage from): Poison, Rock. Ground-type Pokemon are immune to: Electric."
+      ],
+      "ground_truth": "No -- Steel type is immune (0x) to Poison-type moves, so Toxic would have no effect on a pure Steel-type Pokemon.",
+      "faithfulness": 0.5
+    },
+    {
+      "question": "Would a Water-type move be super effective against Charizard?",
+      "answer": "Based on the provided context, there is no mention of Charizard, so the context does not contain enough information to answer whether a Water-type move would be super effective against it.",
+      "contexts": [
+        "Water type damage chart. Water moves are super effective against: Ground, Rock, Fire. Water moves are not very effective against: Water, Grass, Dragon. Water-type Pokemon are weak to (take 2x damage from): Grass, Electric. Water-type Pokemon resist (take 0.5x damage from): Steel, Fire, Water, Ice.",
+        "Freeze-Dry is a Ice-type special move. Power: 70. Accuracy: 100%. PP: 20. Target: Selected Pok\u00e9mon. Effect: Inflicts regular damage.  This move is super-effective against the Water type.\n\nThe target\u2019s other type will affect damage as usual.  If this move\u2019s type is changed, it remains super-effective against Water regardless of its type. Additional effects: 10% chance to cause Freeze.",
+        "Fire type damage chart. Fire moves are super effective against: Bug, Steel, Grass, Ice. Fire moves are not very effective against: Rock, Fire, Water, Dragon. Fire-type Pokemon are weak to (take 2x damage from): Ground, Rock, Water. Fire-type Pokemon resist (take 0.5x damage from): Bug, Steel, Fire, Grass, Ice, Fairy.",
+        "Ice type damage chart. Ice moves are super effective against: Flying, Ground, Grass, Dragon. Ice moves are not very effective against: Steel, Fire, Water, Ice. Ice-type Pokemon are weak to (take 2x damage from): Fighting, Rock, Steel, Fire. Ice-type Pokemon resist (take 0.5x damage from): Ice.",
+        "Rock type damage chart. Rock moves are super effective against: Flying, Bug, Fire, Ice. Rock moves are not very effective against: Fighting, Ground, Steel. Rock-type Pokemon are weak to (take 2x damage from): Fighting, Ground, Steel, Water, Grass. Rock-type Pokemon resist (take 0.5x damage from): Normal, Flying, Poison, Fire."
+      ],
+      "ground_truth": "Yes -- Charizard is Fire/Flying type and is 2x weak to Water.",
+      "faithfulness": 0.5
+    }
+  ]
+}

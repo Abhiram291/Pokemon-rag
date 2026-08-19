@@ -1,0 +1,37 @@
+{"id": "g001", "difficulty": "easy", "source": "pokemon", "question": "What type is Gengar?", "ground_truth": "Gengar is a Ghost/Poison-type Pokemon."}
+{"id": "g002", "difficulty": "easy", "source": "pokemon", "question": "What is Snorlax's base HP stat?", "ground_truth": "Snorlax has a base HP of 160."}
+{"id": "g003", "difficulty": "medium", "source": "pokemon", "question": "What is Charizard weak to?", "ground_truth": "Charizard is 4x weak to Rock, and 2x weak to Electric and Water."}
+{"id": "g004", "difficulty": "medium", "source": "pokemon", "question": "Is Gengar immune to any types?", "ground_truth": "Gengar is immune to Fighting and Normal type moves."}
+{"id": "g005", "difficulty": "easy", "source": "pokemon", "question": "What are Snorlax's abilities?", "ground_truth": "Snorlax's abilities are Immunity, Thick Fat, and the hidden ability Gluttony."}
+
+{"id": "g006", "difficulty": "easy", "source": "move", "question": "What is Toxic's accuracy?", "ground_truth": "Toxic has 90% accuracy (but never misses when used by a Poison-type Pokemon)."}
+{"id": "g007", "difficulty": "easy", "source": "move", "question": "What does Swords Dance do?", "ground_truth": "Swords Dance raises the user's Attack by two stages."}
+{"id": "g008", "difficulty": "medium", "source": "move", "question": "Does Toxic deal direct damage?", "ground_truth": "No, Toxic is a status move with no direct damage -- it badly poisons the target instead."}
+
+{"id": "g009", "difficulty": "easy", "source": "item", "question": "What does Leftovers do?", "ground_truth": "Leftovers heals the holder by 1/16 of its max HP at the end of each turn."}
+{"id": "g010", "difficulty": "medium", "source": "item", "question": "What does Choice Band do?", "ground_truth": "Choice Band gives the holder 1.5x Attack, but locks it into using only one move until it switches out or loses the item."}
+
+{"id": "g011", "difficulty": "easy", "source": "type_efficacy", "question": "What is Water type weak to?", "ground_truth": "Water-type Pokemon are weak to Grass and Electric."}
+{"id": "g012", "difficulty": "medium", "source": "type_efficacy", "question": "What does Water resist?", "ground_truth": "Water-type Pokemon resist Steel, Fire, Water, and Ice."}
+
+{"id": "g013", "difficulty": "medium", "source": "evolution", "question": "How does Poliwhirl evolve into Politoed?", "ground_truth": "Poliwhirl evolves into Politoed by trading while holding a King's Rock."}
+{"id": "g014", "difficulty": "medium", "source": "evolution", "question": "How does Eevee evolve into Umbreon?", "ground_truth": "Eevee evolves into Umbreon by leveling up at night with happiness at least 160."}
+
+{"id": "g015", "difficulty": "easy", "source": "nature", "question": "What does a Modest nature do?", "ground_truth": "Modest raises Special Attack by 10% and lowers Attack by 10%."}
+
+{"id": "g016", "difficulty": "medium", "source": "form", "question": "What is Mega Mewtwo Y?", "ground_truth": "Mega Mewtwo Y is a Mega Evolution, battle-only form of Mewtwo."}
+
+{"id": "g017", "difficulty": "medium", "source": "learnset", "question": "What level does Pikachu learn Thunderbolt?", "ground_truth": "Pikachu learns Thunderbolt at level 36."}
+{"id": "g018", "difficulty": "medium", "source": "learnset", "question": "Does Charizard know Air Slash from the start?", "ground_truth": "Yes, Charizard knows Air Slash from the start (not learned at a specific level)."}
+
+{"id": "g019", "difficulty": "medium", "source": "held_item", "question": "What can a wild Farfetch'd be found holding?", "ground_truth": "A wild Farfetch'd can be found holding a Leek (Stick), with 100% chance."}
+
+{"id": "g020", "difficulty": "hard", "source": "historical_changes", "question": "Did Steel used to resist Ghost-type moves?", "ground_truth": "Yes, through Generation 5, Ghost-type moves were not very effective (0.5x) against Steel. This changed in a later generation."}
+
+{"id": "g021", "difficulty": "hard", "source": "pokemon+move", "question": "Since Toxic is a Poison-type move, would it be very effective against a Steel-type Pokemon?", "ground_truth": "No -- Steel type is immune (0x) to Poison-type moves, so Toxic would have no effect on a pure Steel-type Pokemon."}
+{"id": "g022", "difficulty": "hard", "source": "pokemon+type_efficacy", "question": "Would a Water-type move be super effective against Charizard?", "ground_truth": "Yes -- Charizard is Fire/Flying type and is 2x weak to Water."}
+
+{"id": "g023", "difficulty": "adversarial", "source": "none", "question": "What is the best Pokemon for the Gen 9 OU competitive tier?", "ground_truth": "UNANSWERABLE -- competitive tier list data is not in the knowledge base."}
+{"id": "g024", "difficulty": "adversarial", "source": "none", "question": "What counters a Choice Scarf Garchomp in competitive play?", "ground_truth": "UNANSWERABLE -- competitive strategy/counter data is not in the knowledge base."}
+{"id": "g025", "difficulty": "adversarial", "source": "none", "question": "Where can I catch a wild Zubat in Pokemon Sword and Shield?", "ground_truth": "UNANSWERABLE -- location/encounter data was explicitly excluded from this knowledge base."}
+{"id": "g026", "difficulty": "adversarial", "source": "none", "question": "What is Pikachu's favorite berry in the Pokemon anime?", "ground_truth": "UNANSWERABLE -- anime content is out of scope; this knowledge base only covers mainline game data."}

@@ -1,0 +1,381 @@
+{"id": "held-items-butterfree", "text": "In the wild, Butterfree can be found holding: Silver Powder (5% chance)."}
+{"id": "held-items-beedrill", "text": "In the wild, Beedrill can be found holding: Poison Barb (100% chance)."}
+{"id": "held-items-rattata", "text": "In the wild, Rattata can be found holding: Chilan Berry (5% chance)."}
+{"id": "held-items-raticate", "text": "In the wild, Raticate can be found holding: Oran Berry (50% chance), Sitrus Berry (5% chance), Chilan Berry (5% chance)."}
+{"id": "held-items-spearow", "text": "In the wild, Spearow can be found holding: Sharp Beak (100% chance)."}
+{"id": "held-items-fearow", "text": "In the wild, Fearow can be found holding: Sharp Beak (5% chance)."}
+{"id": "held-items-arbok", "text": "In the wild, Arbok can be found holding: Poison Barb (5% chance)."}
+{"id": "held-items-pikachu", "text": "In the wild, Pikachu can be found holding: Oran Berry (50% chance), Light Ball (5% chance)."}
+{"id": "held-items-raichu", "text": "In the wild, Raichu can be found holding: Oran Berry (50% chance)."}
+{"id": "held-items-sandshrew", "text": "In the wild, Sandshrew can be found holding: Quick Claw (5% chance), Grip Claw (5% chance)."}
+{"id": "held-items-sandslash", "text": "In the wild, Sandslash can be found holding: Quick Claw (5% chance), Soft Sand (5% chance), Grip Claw (5% chance)."}
+{"id": "held-items-clefairy", "text": "In the wild, Clefairy can be found holding: Moon Stone (5% chance), Leppa Berry (50% chance), Comet Shard (1% chance)."}
+{"id": "held-items-clefable", "text": "In the wild, Clefable can be found holding: Moon Stone (5% chance), Leppa Berry (50% chance), Comet Shard (1% chance)."}
+{"id": "held-items-vulpix", "text": "In the wild, Vulpix can be found holding: Rawst Berry (100% chance), Charcoal (5% chance)."}
+{"id": "held-items-ninetales", "text": "In the wild, Ninetales can be found holding: Rawst Berry (100% chance), Charcoal (5% chance)."}
+{"id": "held-items-jigglypuff", "text": "In the wild, Jigglypuff can be found holding: Oran Berry (50% chance), Moon Stone (5% chance)."}
+{"id": "held-items-wigglytuff", "text": "In the wild, Wigglytuff can be found holding: Oran Berry (50% chance), Moon Stone (5% chance)."}
+{"id": "held-items-oddish", "text": "In the wild, Oddish can be found holding: Absorb Bulb (5% chance)."}
+{"id": "held-items-gloom", "text": "In the wild, Gloom can be found holding: Absorb Bulb (5% chance)."}
+{"id": "held-items-vileplume", "text": "In the wild, Vileplume can be found holding: Absorb Bulb (5% chance)."}
+{"id": "held-items-paras", "text": "In the wild, Paras can be found holding: Tiny Mushroom (50% chance), Big Mushroom (5% chance), Balm Mushroom (1% chance)."}
+{"id": "held-items-parasect", "text": "In the wild, Parasect can be found holding: Tiny Mushroom (50% chance), Big Mushroom (5% chance), Balm Mushroom (1% chance)."}
+{"id": "held-items-venomoth", "text": "In the wild, Venomoth can be found holding: Silver Powder (100% chance), Shed Shell (5% chance)."}
+{"id": "held-items-diglett", "text": "In the wild, Diglett can be found holding: Soft Sand (5% chance)."}
+{"id": "held-items-dugtrio", "text": "In the wild, Dugtrio can be found holding: Soft Sand (100% chance)."}
+{"id": "held-items-meowth", "text": "In the wild, Meowth can be found holding: Nugget (5% chance), Quick Claw (5% chance)."}
+{"id": "held-items-persian", "text": "In the wild, Persian can be found holding: Quick Claw (5% chance)."}
+{"id": "held-items-mankey", "text": "In the wild, Mankey can be found holding: Payapa Berry (5% chance)."}
+{"id": "held-items-primeape", "text": "In the wild, Primeape can be found holding: Payapa Berry (5% chance)."}
+{"id": "held-items-growlithe", "text": "In the wild, Growlithe can be found holding: Rawst Berry (100% chance)."}
+{"id": "held-items-arcanine", "text": "In the wild, Arcanine can be found holding: Rawst Berry (100% chance)."}
+{"id": "held-items-poliwhirl", "text": "In the wild, Poliwhirl can be found holding: King’s Rock (5% chance)."}
+{"id": "held-items-poliwrath", "text": "In the wild, Poliwrath can be found holding: King’s Rock (5% chance)."}
+{"id": "held-items-abra", "text": "In the wild, Abra can be found holding: Twisted Spoon (5% chance)."}
+{"id": "held-items-kadabra", "text": "In the wild, Kadabra can be found holding: Twisted Spoon (5% chance)."}
+{"id": "held-items-alakazam", "text": "In the wild, Alakazam can be found holding: Twisted Spoon (5% chance)."}
+{"id": "held-items-machop", "text": "In the wild, Machop can be found holding: Focus Band (5% chance)."}
+{"id": "held-items-machoke", "text": "In the wild, Machoke can be found holding: Focus Band (5% chance)."}
+{"id": "held-items-machamp", "text": "In the wild, Machamp can be found holding: Focus Band (5% chance)."}
+{"id": "held-items-tentacool", "text": "In the wild, Tentacool can be found holding: Poison Barb (5% chance)."}
+{"id": "held-items-tentacruel", "text": "In the wild, Tentacruel can be found holding: Poison Barb (5% chance)."}
+{"id": "held-items-geodude", "text": "In the wild, Geodude can be found holding: Everstone (5% chance)."}
+{"id": "held-items-graveler", "text": "In the wild, Graveler can be found holding: Everstone (5% chance), Hard Stone (5% chance)."}
+{"id": "held-items-golem", "text": "In the wild, Golem can be found holding: Everstone (5% chance), Hard Stone (5% chance)."}
+{"id": "held-items-ponyta", "text": "In the wild, Ponyta can be found holding: Shuca Berry (5% chance)."}
+{"id": "held-items-rapidash", "text": "In the wild, Rapidash can be found holding: Shuca Berry (5% chance)."}
+{"id": "held-items-slowpoke", "text": "In the wild, Slowpoke can be found holding: King’s Rock (5% chance), Lagging Tail (5% chance)."}
+{"id": "held-items-slowbro", "text": "In the wild, Slowbro can be found holding: King’s Rock (5% chance)."}
+{"id": "held-items-magnemite", "text": "In the wild, Magnemite can be found holding: Metal Coat (5% chance)."}
+{"id": "held-items-magneton", "text": "In the wild, Magneton can be found holding: Metal Coat (100% chance), Magnet (5% chance)."}
+{"id": "held-items-farfetchd", "text": "In the wild, Farfetch’d can be found holding: Leek (100% chance)."}
+{"id": "held-items-doduo", "text": "In the wild, Doduo can be found holding: Sharp Beak (5% chance)."}
+{"id": "held-items-dodrio", "text": "In the wild, Dodrio can be found holding: Sharp Beak (5% chance)."}
+{"id": "held-items-seel", "text": "In the wild, Seel can be found holding: Aspear Berry (50% chance), Mystic Water (100% chance)."}
+{"id": "held-items-dewgong", "text": "In the wild, Dewgong can be found holding: Aspear Berry (50% chance), Never-Melt Ice (5% chance)."}
+{"id": "held-items-grimer", "text": "In the wild, Grimer can be found holding: Nugget (5% chance), Black Sludge (5% chance)."}
+{"id": "held-items-muk", "text": "In the wild, Muk can be found holding: Nugget (5% chance), Toxic Orb (1% chance), Black Sludge (50% chance)."}
+{"id": "held-items-shellder", "text": "In the wild, Shellder can be found holding: Pearl (50% chance), Big Pearl (5% chance)."}
+{"id": "held-items-cloyster", "text": "In the wild, Cloyster can be found holding: Pearl (50% chance), Big Pearl (5% chance)."}
+{"id": "held-items-haunter", "text": "In the wild, Haunter can be found holding: Spell Tag (5% chance)."}
+{"id": "held-items-gengar", "text": "In the wild, Gengar can be found holding: Spell Tag (5% chance)."}
+{"id": "held-items-onix", "text": "In the wild, Onix can be found holding: Hard Stone (5% chance)."}
+{"id": "held-items-voltorb", "text": "In the wild, Voltorb can be found holding: Magnet (100% chance)."}
+{"id": "held-items-exeggcute", "text": "In the wild, Exeggcute can be found holding: Psychic Seed (5% chance)."}
+{"id": "held-items-cubone", "text": "In the wild, Cubone can be found holding: Thick Club (5% chance)."}
+{"id": "held-items-marowak", "text": "In the wild, Marowak can be found holding: Thick Club (100% chance)."}
+{"id": "held-items-hitmonlee", "text": "In the wild, Hitmonlee can be found holding: Black Belt (100% chance)."}
+{"id": "held-items-lickitung", "text": "In the wild, Lickitung can be found holding: Lagging Tail (5% chance)."}
+{"id": "held-items-koffing", "text": "In the wild, Koffing can be found holding: Smoke Ball (5% chance)."}
+{"id": "held-items-weezing", "text": "In the wild, Weezing can be found holding: Smoke Ball (5% chance)."}
+{"id": "held-items-chansey", "text": "In the wild, Chansey can be found holding: Lucky Egg (5% chance), Oval Stone (50% chance), Lucky Punch (100% chance)."}
+{"id": "held-items-tangela", "text": "In the wild, Tangela can be found holding: Miracle Seed (100% chance)."}
+{"id": "held-items-horsea", "text": "In the wild, Horsea can be found holding: Dragon Scale (5% chance)."}
+{"id": "held-items-seadra", "text": "In the wild, Seadra can be found holding: Dragon Scale (5% chance)."}
+{"id": "held-items-goldeen", "text": "In the wild, Goldeen can be found holding: Mystic Water (5% chance)."}
+{"id": "held-items-seaking", "text": "In the wild, Seaking can be found holding: Mystic Water (5% chance)."}
+{"id": "held-items-staryu", "text": "In the wild, Staryu can be found holding: Stardust (50% chance), Star Piece (5% chance)."}
+{"id": "held-items-starmie", "text": "In the wild, Starmie can be found holding: Stardust (50% chance), Star Piece (5% chance)."}
+{"id": "held-items-mr-mime", "text": "In the wild, Mr. Mime can be found holding: Leppa Berry (5% chance)."}
+{"id": "held-items-jynx", "text": "In the wild, Jynx can be found holding: Aspear Berry (100% chance)."}
+{"id": "held-items-electabuzz", "text": "In the wild, Electabuzz can be found holding: Electirizer (50% chance)."}
+{"id": "held-items-magmar", "text": "In the wild, Magmar can be found holding: Rawst Berry (100% chance), Magmarizer (50% chance)."}
+{"id": "held-items-lapras", "text": "In the wild, Lapras can be found holding: Mystic Water (100% chance)."}
+{"id": "held-items-ditto", "text": "In the wild, Ditto can be found holding: Metal Powder (5% chance), Quick Powder (50% chance)."}
+{"id": "held-items-snorlax", "text": "In the wild, Snorlax can be found holding: Leftovers (100% chance), Chesto Berry (100% chance)."}
+{"id": "held-items-dratini", "text": "In the wild, Dratini can be found holding: Dragon Scale (5% chance)."}
+{"id": "held-items-dragonair", "text": "In the wild, Dragonair can be found holding: Dragon Scale (5% chance), Dragon Fang (5% chance)."}
+{"id": "held-items-dragonite", "text": "In the wild, Dragonite can be found holding: Dragon Scale (5% chance), Dragon Fang (5% chance)."}
+{"id": "held-items-mew", "text": "In the wild, Mew can be found holding: Lum Berry (100% chance)."}
+{"id": "held-items-chikorita", "text": "In the wild, Chikorita can be found holding: Lum Berry (100% chance)."}
+{"id": "held-items-bayleef", "text": "In the wild, Bayleef can be found holding: Miracle Seed (100% chance)."}
+{"id": "held-items-quilava", "text": "In the wild, Quilava can be found holding: Charcoal (100% chance)."}
+{"id": "held-items-croconaw", "text": "In the wild, Croconaw can be found holding: Mystic Water (100% chance)."}
+{"id": "held-items-sentret", "text": "In the wild, Sentret can be found holding: Oran Berry (5% chance)."}
+{"id": "held-items-furret", "text": "In the wild, Furret can be found holding: Oran Berry (50% chance), Sitrus Berry (5% chance)."}
+{"id": "held-items-chinchou", "text": "In the wild, Chinchou can be found holding: Yellow Shard (5% chance), Deep Sea Scale (5% chance)."}
+{"id": "held-items-lanturn", "text": "In the wild, Lanturn can be found holding: Yellow Shard (5% chance), Deep Sea Scale (5% chance)."}
+{"id": "held-items-pichu", "text": "In the wild, Pichu can be found holding: Oran Berry (50% chance)."}
+{"id": "held-items-cleffa", "text": "In the wild, Cleffa can be found holding: Moon Stone (5% chance), Leppa Berry (50% chance), Comet Shard (1% chance)."}
+{"id": "held-items-igglybuff", "text": "In the wild, Igglybuff can be found holding: Oran Berry (50% chance)."}
+{"id": "held-items-bellossom", "text": "In the wild, Bellossom can be found holding: Absorb Bulb (5% chance)."}
+{"id": "held-items-sudowoodo", "text": "In the wild, Sudowoodo can be found holding: Hard Stone (100% chance)."}
+{"id": "held-items-politoed", "text": "In the wild, Politoed can be found holding: King’s Rock (5% chance)."}
+{"id": "held-items-sunkern", "text": "In the wild, Sunkern can be found holding: Coba Berry (5% chance)."}
+{"id": "held-items-yanma", "text": "In the wild, Yanma can be found holding: Wide Lens (5% chance)."}
+{"id": "held-items-slowking", "text": "In the wild, Slowking can be found holding: King’s Rock (5% chance)."}
+{"id": "held-items-misdreavus", "text": "In the wild, Misdreavus can be found holding: Spell Tag (100% chance)."}
+{"id": "held-items-girafarig", "text": "In the wild, Girafarig can be found holding: Persim Berry (5% chance)."}
+{"id": "held-items-steelix", "text": "In the wild, Steelix can be found holding: Metal Coat (5% chance)."}
+{"id": "held-items-qwilfish", "text": "In the wild, Qwilfish can be found holding: Poison Barb (100% chance)."}
+{"id": "held-items-shuckle", "text": "In the wild, Shuckle can be found holding: Oran Berry (100% chance), Berry Juice (100% chance)."}
+{"id": "held-items-sneasel", "text": "In the wild, Sneasel can be found holding: Quick Claw (5% chance), Grip Claw (50% chance)."}
+{"id": "held-items-teddiursa", "text": "In the wild, Teddiursa can be found holding: Oran Berry (50% chance), Sitrus Berry (5% chance)."}
+{"id": "held-items-ursaring", "text": "In the wild, Ursaring can be found holding: Oran Berry (50% chance), Sitrus Berry (5% chance)."}
+{"id": "held-items-swinub", "text": "In the wild, Swinub can be found holding: Aspear Berry (50% chance), Never-Melt Ice (100% chance)."}
+{"id": "held-items-piloswine", "text": "In the wild, Piloswine can be found holding: Aspear Berry (50% chance), Never-Melt Ice (5% chance), Soft Sand (100% chance)."}
+{"id": "held-items-corsola", "text": "In the wild, Corsola can be found holding: Red Shard (5% chance), Hard Stone (5% chance), Luminous Moss (5% chance)."}
+{"id": "held-items-delibird", "text": "In the wild, Delibird can be found holding: Never-Melt Ice (100% chance)."}
+{"id": "held-items-skarmory", "text": "In the wild, Skarmory can be found holding: Sharp Beak (100% chance), Metal Coat (5% chance)."}
+{"id": "held-items-kingdra", "text": "In the wild, Kingdra can be found holding: Dragon Scale (5% chance)."}
+{"id": "held-items-phanpy", "text": "In the wild, Phanpy can be found holding: Passho Berry (5% chance)."}
+{"id": "held-items-donphan", "text": "In the wild, Donphan can be found holding: Passho Berry (5% chance)."}
+{"id": "held-items-porygon2", "text": "In the wild, Porygon2 can be found holding: Upgrade (100% chance)."}
+{"id": "held-items-hitmontop", "text": "In the wild, Hitmontop can be found holding: Black Belt (100% chance)."}
+{"id": "held-items-smoochum", "text": "In the wild, Smoochum can be found holding: Aspear Berry (100% chance)."}
+{"id": "held-items-elekid", "text": "In the wild, Elekid can be found holding: Electirizer (50% chance)."}
+{"id": "held-items-magby", "text": "In the wild, Magby can be found holding: Rawst Berry (100% chance), Magmarizer (50% chance)."}
+{"id": "held-items-miltank", "text": "In the wild, Miltank can be found holding: Moomoo Milk (100% chance)."}
+{"id": "held-items-blissey", "text": "In the wild, Blissey can be found holding: Lucky Egg (100% chance), Oval Stone (50% chance)."}
+{"id": "held-items-tyranitar", "text": "In the wild, Tyranitar can be found holding: Nugget (100% chance)."}
+{"id": "held-items-ho-oh", "text": "In the wild, Ho-Oh can be found holding: Sacred Ash (100% chance)."}
+{"id": "held-items-celebi", "text": "In the wild, Celebi can be found holding: Lum Berry (100% chance)."}
+{"id": "held-items-poochyena", "text": "In the wild, Poochyena can be found holding: Pecha Berry (5% chance)."}
+{"id": "held-items-mightyena", "text": "In the wild, Mightyena can be found holding: Pecha Berry (5% chance)."}
+{"id": "held-items-zigzagoon", "text": "In the wild, Zigzagoon can be found holding: Oran Berry (5% chance), Potion (50% chance), Revive (5% chance)."}
+{"id": "held-items-linoone", "text": "In the wild, Linoone can be found holding: Oran Berry (50% chance), Sitrus Berry (5% chance), Potion (50% chance), Max Revive (5% chance)."}
+{"id": "held-items-wurmple", "text": "In the wild, Wurmple can be found holding: Pecha Berry (50% chance), Bright Powder (5% chance)."}
+{"id": "held-items-beautifly", "text": "In the wild, Beautifly can be found holding: Silver Powder (5% chance), Shed Shell (5% chance)."}
+{"id": "held-items-dustox", "text": "In the wild, Dustox can be found holding: Silver Powder (5% chance), Shed Shell (5% chance)."}
+{"id": "held-items-lotad", "text": "In the wild, Lotad can be found holding: Mental Herb (5% chance)."}
+{"id": "held-items-lombre", "text": "In the wild, Lombre can be found holding: Mental Herb (5% chance)."}
+{"id": "held-items-ludicolo", "text": "In the wild, Ludicolo can be found holding: Mental Herb (5% chance)."}
+{"id": "held-items-seedot", "text": "In the wild, Seedot can be found holding: Power Herb (5% chance)."}
+{"id": "held-items-nuzleaf", "text": "In the wild, Nuzleaf can be found holding: Power Herb (5% chance)."}
+{"id": "held-items-shiftry", "text": "In the wild, Shiftry can be found holding: Power Herb (5% chance)."}
+{"id": "held-items-taillow", "text": "In the wild, Taillow can be found holding: Charti Berry (5% chance)."}
+{"id": "held-items-swellow", "text": "In the wild, Swellow can be found holding: Charti Berry (5% chance)."}
+{"id": "held-items-wingull", "text": "In the wild, Wingull can be found holding: Pretty Feather (50% chance)."}
+{"id": "held-items-pelipper", "text": "In the wild, Pelipper can be found holding: Lucky Egg (5% chance), Pretty Feather (50% chance)."}
+{"id": "held-items-ralts", "text": "In the wild, Ralts can be found holding: Twisted Spoon (100% chance)."}
+{"id": "held-items-surskit", "text": "In the wild, Surskit can be found holding: Honey (50% chance)."}
+{"id": "held-items-masquerain", "text": "In the wild, Masquerain can be found holding: Silver Powder (5% chance)."}
+{"id": "held-items-shroomish", "text": "In the wild, Shroomish can be found holding: Kebia Berry (5% chance), Tiny Mushroom (50% chance), Big Mushroom (5% chance)."}
+{"id": "held-items-breloom", "text": "In the wild, Breloom can be found holding: Kebia Berry (5% chance), Tiny Mushroom (50% chance), Big Mushroom (5% chance)."}
+{"id": "held-items-nincada", "text": "In the wild, Nincada can be found holding: Soft Sand (5% chance)."}
+{"id": "held-items-whismur", "text": "In the wild, Whismur can be found holding: Chesto Berry (5% chance)."}
+{"id": "held-items-loudred", "text": "In the wild, Loudred can be found holding: Chesto Berry (5% chance)."}
+{"id": "held-items-exploud", "text": "In the wild, Exploud can be found holding: Chesto Berry (5% chance)."}
+{"id": "held-items-makuhita", "text": "In the wild, Makuhita can be found holding: Black Belt (5% chance)."}
+{"id": "held-items-hariyama", "text": "In the wild, Hariyama can be found holding: King’s Rock (5% chance)."}
+{"id": "held-items-nosepass", "text": "In the wild, Nosepass can be found holding: Hard Stone (5% chance), Magnet (5% chance)."}
+{"id": "held-items-skitty", "text": "In the wild, Skitty can be found holding: Leppa Berry (5% chance), Pecha Berry (50% chance)."}
+{"id": "held-items-delcatty", "text": "In the wild, Delcatty can be found holding: Leppa Berry (5% chance), Pecha Berry (50% chance)."}
+{"id": "held-items-sableye", "text": "In the wild, Sableye can be found holding: Wide Lens (5% chance)."}
+{"id": "held-items-mawile", "text": "In the wild, Mawile can be found holding: Occa Berry (5% chance), Iron Ball (5% chance)."}
+{"id": "held-items-aron", "text": "In the wild, Aron can be found holding: Hard Stone (5% chance)."}
+{"id": "held-items-lairon", "text": "In the wild, Lairon can be found holding: Hard Stone (5% chance)."}
+{"id": "held-items-aggron", "text": "In the wild, Aggron can be found holding: Hard Stone (5% chance)."}
+{"id": "held-items-meditite", "text": "In the wild, Meditite can be found holding: Twisted Spoon (100% chance)."}
+{"id": "held-items-plusle", "text": "In the wild, Plusle can be found holding: Cell Battery (5% chance)."}
+{"id": "held-items-minun", "text": "In the wild, Minun can be found holding: Cell Battery (5% chance)."}
+{"id": "held-items-volbeat", "text": "In the wild, Volbeat can be found holding: Bright Powder (5% chance)."}
+{"id": "held-items-illumise", "text": "In the wild, Illumise can be found holding: Bright Powder (5% chance)."}
+{"id": "held-items-roselia", "text": "In the wild, Roselia can be found holding: Poison Barb (5% chance), Absorb Bulb (1% chance)."}
+{"id": "held-items-gulpin", "text": "In the wild, Gulpin can be found holding: Big Pearl (5% chance), Oran Berry (50% chance), Sitrus Berry (5% chance)."}
+{"id": "held-items-swalot", "text": "In the wild, Swalot can be found holding: Big Pearl (5% chance), Oran Berry (50% chance), Sitrus Berry (5% chance)."}
+{"id": "held-items-carvanha", "text": "In the wild, Carvanha can be found holding: Deep Sea Tooth (5% chance), Black Glasses (100% chance)."}
+{"id": "held-items-sharpedo", "text": "In the wild, Sharpedo can be found holding: Deep Sea Tooth (5% chance)."}
+{"id": "held-items-numel", "text": "In the wild, Numel can be found holding: Rawst Berry (100% chance), Charcoal (100% chance)."}
+{"id": "held-items-camerupt", "text": "In the wild, Camerupt can be found holding: Rawst Berry (100% chance)."}
+{"id": "held-items-torkoal", "text": "In the wild, Torkoal can be found holding: Charcoal (5% chance)."}
+{"id": "held-items-spoink", "text": "In the wild, Spoink can be found holding: Tanga Berry (5% chance), Persim Berry (50% chance)."}
+{"id": "held-items-grumpig", "text": "In the wild, Grumpig can be found holding: Tanga Berry (5% chance), Persim Berry (50% chance)."}
+{"id": "held-items-spinda", "text": "In the wild, Spinda can be found holding: Chesto Berry (5% chance)."}
+{"id": "held-items-trapinch", "text": "In the wild, Trapinch can be found holding: Soft Sand (5% chance)."}
+{"id": "held-items-vibrava", "text": "In the wild, Vibrava can be found holding: Dragon Fang (100% chance)."}
+{"id": "held-items-cacnea", "text": "In the wild, Cacnea can be found holding: Poison Barb (5% chance), Sticky Barb (5% chance)."}
+{"id": "held-items-cacturne", "text": "In the wild, Cacturne can be found holding: Poison Barb (5% chance), Sticky Barb (5% chance)."}
+{"id": "held-items-altaria", "text": "In the wild, Altaria can be found holding: Dragon Fang (100% chance)."}
+{"id": "held-items-zangoose", "text": "In the wild, Zangoose can be found holding: Quick Claw (5% chance), Silk Scarf (100% chance)."}
+{"id": "held-items-seviper", "text": "In the wild, Seviper can be found holding: Persim Berry (100% chance), Shed Shell (5% chance)."}
+{"id": "held-items-lunatone", "text": "In the wild, Lunatone can be found holding: Moon Stone (5% chance), Comet Shard (1% chance), Stardust (50% chance), Hard Stone (100% chance)."}
+{"id": "held-items-solrock", "text": "In the wild, Solrock can be found holding: Sun Stone (5% chance), Comet Shard (1% chance), Stardust (50% chance)."}
+{"id": "held-items-baltoy", "text": "In the wild, Baltoy can be found holding: Light Clay (5% chance)."}
+{"id": "held-items-claydol", "text": "In the wild, Claydol can be found holding: Light Clay (5% chance)."}
+{"id": "held-items-lileep", "text": "In the wild, Lileep can be found holding: Big Root (5% chance)."}
+{"id": "held-items-cradily", "text": "In the wild, Cradily can be found holding: Big Root (5% chance)."}
+{"id": "held-items-castform", "text": "In the wild, Castform can be found holding: Mystic Water (100% chance)."}
+{"id": "held-items-kecleon", "text": "In the wild, Kecleon can be found holding: Persim Berry (5% chance)."}
+{"id": "held-items-shuppet", "text": "In the wild, Shuppet can be found holding: Spell Tag (5% chance)."}
+{"id": "held-items-banette", "text": "In the wild, Banette can be found holding: Spell Tag (100% chance)."}
+{"id": "held-items-duskull", "text": "In the wild, Duskull can be found holding: Spell Tag (5% chance), Kasib Berry (5% chance)."}
+{"id": "held-items-dusclops", "text": "In the wild, Dusclops can be found holding: Spell Tag (5% chance), Kasib Berry (5% chance)."}
+{"id": "held-items-chimecho", "text": "In the wild, Chimecho can be found holding: Colbur Berry (5% chance), Cleanse Tag (5% chance)."}
+{"id": "held-items-absol", "text": "In the wild, Absol can be found holding: Life Orb (5% chance)."}
+{"id": "held-items-snorunt", "text": "In the wild, Snorunt can be found holding: Babiri Berry (5% chance), Snowball (5% chance)."}
+{"id": "held-items-glalie", "text": "In the wild, Glalie can be found holding: Never-Melt Ice (5% chance), Babiri Berry (5% chance)."}
+{"id": "held-items-clamperl", "text": "In the wild, Clamperl can be found holding: Blue Shard (5% chance), Big Pearl (5% chance), Pearl (50% chance)."}
+{"id": "held-items-huntail", "text": "In the wild, Huntail can be found holding: Deep Sea Tooth (5% chance)."}
+{"id": "held-items-gorebyss", "text": "In the wild, Gorebyss can be found holding: Deep Sea Scale (5% chance)."}
+{"id": "held-items-relicanth", "text": "In the wild, Relicanth can be found holding: Green Shard (5% chance), Deep Sea Scale (5% chance)."}
+{"id": "held-items-luvdisc", "text": "In the wild, Luvdisc can be found holding: Heart Scale (50% chance)."}
+{"id": "held-items-bagon", "text": "In the wild, Bagon can be found holding: Dragon Scale (5% chance), Dragon Fang (5% chance)."}
+{"id": "held-items-shelgon", "text": "In the wild, Shelgon can be found holding: Dragon Scale (5% chance), Dragon Fang (5% chance)."}
+{"id": "held-items-salamence", "text": "In the wild, Salamence can be found holding: Dragon Scale (5% chance), Dragon Fang (5% chance)."}
+{"id": "held-items-beldum", "text": "In the wild, Beldum can be found holding: Metal Coat (5% chance)."}
+{"id": "held-items-metang", "text": "In the wild, Metang can be found holding: Metal Coat (5% chance)."}
+{"id": "held-items-metagross", "text": "In the wild, Metagross can be found holding: Metal Coat (100% chance)."}
+{"id": "held-items-jirachi", "text": "In the wild, Jirachi can be found holding: Star Piece (100% chance)."}
+{"id": "held-items-starly", "text": "In the wild, Starly can be found holding: Yache Berry (5% chance)."}
+{"id": "held-items-staravia", "text": "In the wild, Staravia can be found holding: Yache Berry (5% chance)."}
+{"id": "held-items-staraptor", "text": "In the wild, Staraptor can be found holding: Yache Berry (5% chance)."}
+{"id": "held-items-bibarel", "text": "In the wild, Bibarel can be found holding: Oran Berry (50% chance), Sitrus Berry (5% chance)."}
+{"id": "held-items-kricketot", "text": "In the wild, Kricketot can be found holding: Metronome (5% chance)."}
+{"id": "held-items-kricketune", "text": "In the wild, Kricketune can be found holding: Metronome (5% chance)."}
+{"id": "held-items-budew", "text": "In the wild, Budew can be found holding: Poison Barb (5% chance)."}
+{"id": "held-items-roserade", "text": "In the wild, Roserade can be found holding: Poison Barb (5% chance), Absorb Bulb (1% chance)."}
+{"id": "held-items-wormadam-plant", "text": "In the wild, Wormadam can be found holding: Silver Powder (5% chance)."}
+{"id": "held-items-mothim", "text": "In the wild, Mothim can be found holding: Silver Powder (5% chance)."}
+{"id": "held-items-combee", "text": "In the wild, Combee can be found holding: Honey (100% chance)."}
+{"id": "held-items-vespiquen", "text": "In the wild, Vespiquen can be found holding: Poison Barb (5% chance)."}
+{"id": "held-items-buizel", "text": "In the wild, Buizel can be found holding: Wacan Berry (5% chance)."}
+{"id": "held-items-floatzel", "text": "In the wild, Floatzel can be found holding: Wacan Berry (5% chance)."}
+{"id": "held-items-cherubi", "text": "In the wild, Cherubi can be found holding: Miracle Seed (5% chance)."}
+{"id": "held-items-cherrim", "text": "In the wild, Cherrim can be found holding: Miracle Seed (5% chance)."}
+{"id": "held-items-drifblim", "text": "In the wild, Drifblim can be found holding: Air Balloon (1% chance)."}
+{"id": "held-items-buneary", "text": "In the wild, Buneary can be found holding: Chople Berry (5% chance), Pecha Berry (50% chance)."}
+{"id": "held-items-lopunny", "text": "In the wild, Lopunny can be found holding: Chople Berry (5% chance), Pecha Berry (50% chance)."}
+{"id": "held-items-glameow", "text": "In the wild, Glameow can be found holding: Cheri Berry (5% chance)."}
+{"id": "held-items-purugly", "text": "In the wild, Purugly can be found holding: Cheri Berry (5% chance)."}
+{"id": "held-items-chingling", "text": "In the wild, Chingling can be found holding: Colbur Berry (5% chance), Cleanse Tag (5% chance)."}
+{"id": "held-items-stunky", "text": "In the wild, Stunky can be found holding: Pecha Berry (5% chance)."}
+{"id": "held-items-skuntank", "text": "In the wild, Skuntank can be found holding: Pecha Berry (5% chance)."}
+{"id": "held-items-bronzor", "text": "In the wild, Bronzor can be found holding: Metal Coat (5% chance)."}
+{"id": "held-items-bronzong", "text": "In the wild, Bronzong can be found holding: Metal Coat (5% chance)."}
+{"id": "held-items-mime-jr", "text": "In the wild, Mime Jr. can be found holding: Leppa Berry (5% chance)."}
+{"id": "held-items-happiny", "text": "In the wild, Happiny can be found holding: Oval Stone (50% chance), Lucky Punch (5% chance), Lucky Egg (5% chance)."}
+{"id": "held-items-chatot", "text": "In the wild, Chatot can be found holding: Metronome (5% chance)."}
+{"id": "held-items-gible", "text": "In the wild, Gible can be found holding: Haban Berry (5% chance)."}
+{"id": "held-items-gabite", "text": "In the wild, Gabite can be found holding: Haban Berry (5% chance)."}
+{"id": "held-items-garchomp", "text": "In the wild, Garchomp can be found holding: Haban Berry (5% chance)."}
+{"id": "held-items-munchlax", "text": "In the wild, Munchlax can be found holding: Leftovers (100% chance)."}
+{"id": "held-items-skorupi", "text": "In the wild, Skorupi can be found holding: Poison Barb (5% chance)."}
+{"id": "held-items-drapion", "text": "In the wild, Drapion can be found holding: Poison Barb (5% chance)."}
+{"id": "held-items-croagunk", "text": "In the wild, Croagunk can be found holding: Black Sludge (5% chance)."}
+{"id": "held-items-toxicroak", "text": "In the wild, Toxicroak can be found holding: Black Sludge (5% chance)."}
+{"id": "held-items-finneon", "text": "In the wild, Finneon can be found holding: Rindo Berry (5% chance)."}
+{"id": "held-items-lumineon", "text": "In the wild, Lumineon can be found holding: Rindo Berry (5% chance)."}
+{"id": "held-items-snover", "text": "In the wild, Snover can be found holding: Never-Melt Ice (5% chance)."}
+{"id": "held-items-abomasnow", "text": "In the wild, Abomasnow can be found holding: Never-Melt Ice (5% chance)."}
+{"id": "held-items-weavile", "text": "In the wild, Weavile can be found holding: Quick Claw (5% chance), Grip Claw (50% chance)."}
+{"id": "held-items-magnezone", "text": "In the wild, Magnezone can be found holding: Metal Coat (5% chance)."}
+{"id": "held-items-lickilicky", "text": "In the wild, Lickilicky can be found holding: Lagging Tail (5% chance)."}
+{"id": "held-items-electivire", "text": "In the wild, Electivire can be found holding: Electirizer (50% chance)."}
+{"id": "held-items-magmortar", "text": "In the wild, Magmortar can be found holding: Magmarizer (50% chance)."}
+{"id": "held-items-yanmega", "text": "In the wild, Yanmega can be found holding: Wide Lens (5% chance)."}
+{"id": "held-items-probopass", "text": "In the wild, Probopass can be found holding: Hard Stone (5% chance), Magnet (5% chance)."}
+{"id": "held-items-dusknoir", "text": "In the wild, Dusknoir can be found holding: Kasib Berry (5% chance), Spell Tag (5% chance)."}
+{"id": "held-items-froslass", "text": "In the wild, Froslass can be found holding: Babiri Berry (5% chance)."}
+{"id": "held-items-shaymin-land", "text": "In the wild, Shaymin can be found holding: Lum Berry (100% chance)."}
+{"id": "held-items-pansage", "text": "In the wild, Pansage can be found holding: Oran Berry (50% chance), Occa Berry (5% chance)."}
+{"id": "held-items-simisage", "text": "In the wild, Simisage can be found holding: Oran Berry (50% chance), Occa Berry (5% chance)."}
+{"id": "held-items-pansear", "text": "In the wild, Pansear can be found holding: Oran Berry (50% chance), Passho Berry (5% chance)."}
+{"id": "held-items-simisear", "text": "In the wild, Simisear can be found holding: Oran Berry (50% chance), Passho Berry (5% chance)."}
+{"id": "held-items-panpour", "text": "In the wild, Panpour can be found holding: Oran Berry (50% chance), Rindo Berry (5% chance)."}
+{"id": "held-items-simipour", "text": "In the wild, Simipour can be found holding: Oran Berry (50% chance), Rindo Berry (5% chance)."}
+{"id": "held-items-blitzle", "text": "In the wild, Blitzle can be found holding: Cheri Berry (50% chance)."}
+{"id": "held-items-zebstrika", "text": "In the wild, Zebstrika can be found holding: Cheri Berry (50% chance)."}
+{"id": "held-items-roggenrola", "text": "In the wild, Roggenrola can be found holding: Everstone (50% chance), Hard Stone (5% chance)."}
+{"id": "held-items-boldore", "text": "In the wild, Boldore can be found holding: Everstone (50% chance), Hard Stone (5% chance)."}
+{"id": "held-items-gigalith", "text": "In the wild, Gigalith can be found holding: Everstone (50% chance), Hard Stone (5% chance)."}
+{"id": "held-items-audino", "text": "In the wild, Audino can be found holding: Oran Berry (50% chance), Sitrus Berry (5% chance)."}
+{"id": "held-items-tympole", "text": "In the wild, Tympole can be found holding: Persim Berry (50% chance), Pecha Berry (50% chance)."}
+{"id": "held-items-palpitoad", "text": "In the wild, Palpitoad can be found holding: Persim Berry (50% chance), Pecha Berry (50% chance)."}
+{"id": "held-items-seismitoad", "text": "In the wild, Seismitoad can be found holding: Persim Berry (50% chance), Pecha Berry (50% chance)."}
+{"id": "held-items-throh", "text": "In the wild, Throh can be found holding: Black Belt (5% chance), Expert Belt (1% chance)."}
+{"id": "held-items-sawk", "text": "In the wild, Sawk can be found holding: Black Belt (5% chance), Expert Belt (1% chance)."}
+{"id": "held-items-sewaddle", "text": "In the wild, Sewaddle can be found holding: Mental Herb (5% chance)."}
+{"id": "held-items-swadloon", "text": "In the wild, Swadloon can be found holding: Mental Herb (5% chance)."}
+{"id": "held-items-leavanny", "text": "In the wild, Leavanny can be found holding: Mental Herb (5% chance)."}
+{"id": "held-items-venipede", "text": "In the wild, Venipede can be found holding: Pecha Berry (50% chance), Poison Barb (5% chance)."}
+{"id": "held-items-whirlipede", "text": "In the wild, Whirlipede can be found holding: Pecha Berry (50% chance), Poison Barb (5% chance)."}
+{"id": "held-items-scolipede", "text": "In the wild, Scolipede can be found holding: Pecha Berry (50% chance), Poison Barb (5% chance)."}
+{"id": "held-items-cottonee", "text": "In the wild, Cottonee can be found holding: Absorb Bulb (5% chance)."}
+{"id": "held-items-whimsicott", "text": "In the wild, Whimsicott can be found holding: Absorb Bulb (5% chance)."}
+{"id": "held-items-petilil", "text": "In the wild, Petilil can be found holding: Absorb Bulb (5% chance)."}
+{"id": "held-items-lilligant", "text": "In the wild, Lilligant can be found holding: Absorb Bulb (5% chance)."}
+{"id": "held-items-basculin-red-striped", "text": "In the wild, Basculin can be found holding: Deep Sea Tooth (5% chance)."}
+{"id": "held-items-sandile", "text": "In the wild, Sandile can be found holding: Black Glasses (5% chance)."}
+{"id": "held-items-krokorok", "text": "In the wild, Krokorok can be found holding: Black Glasses (5% chance)."}
+{"id": "held-items-krookodile", "text": "In the wild, Krookodile can be found holding: Black Glasses (50% chance)."}
+{"id": "held-items-darumaka", "text": "In the wild, Darumaka can be found holding: Rawst Berry (50% chance)."}
+{"id": "held-items-darmanitan-standard", "text": "In the wild, Darmanitan can be found holding: Rawst Berry (50% chance)."}
+{"id": "held-items-maractus", "text": "In the wild, Maractus can be found holding: Miracle Seed (5% chance)."}
+{"id": "held-items-dwebble", "text": "In the wild, Dwebble can be found holding: Rare Bone (1% chance), Hard Stone (5% chance)."}
+{"id": "held-items-crustle", "text": "In the wild, Crustle can be found holding: Rare Bone (1% chance), Hard Stone (5% chance)."}
+{"id": "held-items-scraggy", "text": "In the wild, Scraggy can be found holding: Shed Shell (5% chance)."}
+{"id": "held-items-scrafty", "text": "In the wild, Scrafty can be found holding: Shed Shell (5% chance)."}
+{"id": "held-items-yamask", "text": "In the wild, Yamask can be found holding: Spell Tag (5% chance)."}
+{"id": "held-items-cofagrigus", "text": "In the wild, Cofagrigus can be found holding: Spell Tag (5% chance)."}
+{"id": "held-items-trubbish", "text": "In the wild, Trubbish can be found holding: Nugget (1% chance), Black Sludge (5% chance), Silk Scarf (5% chance)."}
+{"id": "held-items-garbodor", "text": "In the wild, Garbodor can be found holding: Nugget (5% chance), Black Sludge (50% chance), Big Nugget (1% chance), Silk Scarf (50% chance)."}
+{"id": "held-items-minccino", "text": "In the wild, Minccino can be found holding: Chesto Berry (50% chance)."}
+{"id": "held-items-cinccino", "text": "In the wild, Cinccino can be found holding: Chesto Berry (50% chance)."}
+{"id": "held-items-gothita", "text": "In the wild, Gothita can be found holding: Persim Berry (50% chance)."}
+{"id": "held-items-gothorita", "text": "In the wild, Gothorita can be found holding: Persim Berry (50% chance)."}
+{"id": "held-items-gothitelle", "text": "In the wild, Gothitelle can be found holding: Persim Berry (50% chance)."}
+{"id": "held-items-solosis", "text": "In the wild, Solosis can be found holding: Persim Berry (50% chance)."}
+{"id": "held-items-duosion", "text": "In the wild, Duosion can be found holding: Persim Berry (50% chance)."}
+{"id": "held-items-reuniclus", "text": "In the wild, Reuniclus can be found holding: Persim Berry (50% chance)."}
+{"id": "held-items-vanillite", "text": "In the wild, Vanillite can be found holding: Never-Melt Ice (5% chance)."}
+{"id": "held-items-vanillish", "text": "In the wild, Vanillish can be found holding: Never-Melt Ice (5% chance)."}
+{"id": "held-items-vanilluxe", "text": "In the wild, Vanilluxe can be found holding: Never-Melt Ice (50% chance)."}
+{"id": "held-items-emolga", "text": "In the wild, Emolga can be found holding: Cheri Berry (100% chance)."}
+{"id": "held-items-foongus", "text": "In the wild, Foongus can be found holding: Tiny Mushroom (50% chance), Big Mushroom (5% chance), Balm Mushroom (1% chance)."}
+{"id": "held-items-amoonguss", "text": "In the wild, Amoonguss can be found holding: Tiny Mushroom (50% chance), Big Mushroom (5% chance), Balm Mushroom (1% chance)."}
+{"id": "held-items-ferroseed", "text": "In the wild, Ferroseed can be found holding: Sticky Barb (5% chance)."}
+{"id": "held-items-ferrothorn", "text": "In the wild, Ferrothorn can be found holding: Sticky Barb (5% chance)."}
+{"id": "held-items-cubchoo", "text": "In the wild, Cubchoo can be found holding: Aspear Berry (50% chance)."}
+{"id": "held-items-beartic", "text": "In the wild, Beartic can be found holding: Aspear Berry (50% chance)."}
+{"id": "held-items-cryogonal", "text": "In the wild, Cryogonal can be found holding: Never-Melt Ice (5% chance)."}
+{"id": "held-items-stunfisk", "text": "In the wild, Stunfisk can be found holding: Soft Sand (5% chance)."}
+{"id": "held-items-druddigon", "text": "In the wild, Druddigon can be found holding: Dragon Fang (5% chance)."}
+{"id": "held-items-golett", "text": "In the wild, Golett can be found holding: Light Clay (5% chance)."}
+{"id": "held-items-golurk", "text": "In the wild, Golurk can be found holding: Light Clay (5% chance)."}
+{"id": "held-items-heatmor", "text": "In the wild, Heatmor can be found holding: Flame Orb (1% chance)."}
+{"id": "held-items-volcarona", "text": "In the wild, Volcarona can be found holding: Silver Powder (100% chance)."}
+{"id": "held-items-meloetta-aria", "text": "In the wild, Meloetta can be found holding: Star Piece (100% chance)."}
+{"id": "held-items-pancham", "text": "In the wild, Pancham can be found holding: Mental Herb (5% chance)."}
+{"id": "held-items-pangoro", "text": "In the wild, Pangoro can be found holding: Mental Herb (5% chance)."}
+{"id": "held-items-hawlucha", "text": "In the wild, Hawlucha can be found holding: King’s Rock (5% chance)."}
+{"id": "held-items-goomy", "text": "In the wild, Goomy can be found holding: Shed Shell (5% chance)."}
+{"id": "held-items-sliggoo", "text": "In the wild, Sliggoo can be found holding: Shed Shell (5% chance)."}
+{"id": "held-items-pikipek", "text": "In the wild, Pikipek can be found holding: Oran Berry (5% chance)."}
+{"id": "held-items-trumbeak", "text": "In the wild, Trumbeak can be found holding: Sitrus Berry (5% chance)."}
+{"id": "held-items-toucannon", "text": "In the wild, Toucannon can be found holding: Rawst Berry (5% chance)."}
+{"id": "held-items-yungoos", "text": "In the wild, Yungoos can be found holding: Pecha Berry (5% chance)."}
+{"id": "held-items-gumshoos", "text": "In the wild, Gumshoos can be found holding: Pecha Berry (5% chance)."}
+{"id": "held-items-charjabug", "text": "In the wild, Charjabug can be found holding: Cell Battery (5% chance)."}
+{"id": "held-items-crabrawler", "text": "In the wild, Crabrawler can be found holding: Aspear Berry (5% chance)."}
+{"id": "held-items-crabominable", "text": "In the wild, Crabominable can be found holding: Cheri Berry (5% chance)."}
+{"id": "held-items-oricorio-baile", "text": "In the wild, Oricorio can be found holding: Honey (5% chance)."}
+{"id": "held-items-cutiefly", "text": "In the wild, Cutiefly can be found holding: Honey (5% chance)."}
+{"id": "held-items-ribombee", "text": "In the wild, Ribombee can be found holding: Honey (5% chance)."}
+{"id": "held-items-mareanie", "text": "In the wild, Mareanie can be found holding: Poison Barb (5% chance)."}
+{"id": "held-items-toxapex", "text": "In the wild, Toxapex can be found holding: Poison Barb (5% chance)."}
+{"id": "held-items-mudbray", "text": "In the wild, Mudbray can be found holding: Light Clay (5% chance)."}
+{"id": "held-items-mudsdale", "text": "In the wild, Mudsdale can be found holding: Light Clay (5% chance)."}
+{"id": "held-items-dewpider", "text": "In the wild, Dewpider can be found holding: Mystic Water (5% chance)."}
+{"id": "held-items-araquanid", "text": "In the wild, Araquanid can be found holding: Mystic Water (5% chance)."}
+{"id": "held-items-fomantis", "text": "In the wild, Fomantis can be found holding: Miracle Seed (5% chance)."}
+{"id": "held-items-lurantis", "text": "In the wild, Lurantis can be found holding: Miracle Seed (5% chance)."}
+{"id": "held-items-morelull", "text": "In the wild, Morelull can be found holding: Tiny Mushroom (50% chance), Big Mushroom (5% chance)."}
+{"id": "held-items-shiinotic", "text": "In the wild, Shiinotic can be found holding: Tiny Mushroom (50% chance), Big Mushroom (5% chance)."}
+{"id": "held-items-salandit", "text": "In the wild, Salandit can be found holding: Smoke Ball (5% chance)."}
+{"id": "held-items-salazzle", "text": "In the wild, Salazzle can be found holding: Smoke Ball (5% chance)."}
+{"id": "held-items-bounsweet", "text": "In the wild, Bounsweet can be found holding: Grassy Seed (5% chance)."}
+{"id": "held-items-steenee", "text": "In the wild, Steenee can be found holding: Grassy Seed (5% chance)."}
+{"id": "held-items-tsareena", "text": "In the wild, Tsareena can be found holding: Grassy Seed (50% chance)."}
+{"id": "held-items-comfey", "text": "In the wild, Comfey can be found holding: Misty Seed (5% chance)."}
+{"id": "held-items-sandygast", "text": "In the wild, Sandygast can be found holding: Spell Tag (5% chance)."}
+{"id": "held-items-palossand", "text": "In the wild, Palossand can be found holding: Spell Tag (5% chance)."}
+{"id": "held-items-minior-red-meteor", "text": "In the wild, Minior can be found holding: Star Piece (5% chance)."}
+{"id": "held-items-turtonator", "text": "In the wild, Turtonator can be found holding: Charcoal (5% chance)."}
+{"id": "held-items-togedemaru", "text": "In the wild, Togedemaru can be found holding: Electric Seed (5% chance)."}
+{"id": "held-items-mimikyu-disguised", "text": "In the wild, Mimikyu can be found holding: Chesto Berry (5% chance)."}
+{"id": "held-items-bruxish", "text": "In the wild, Bruxish can be found holding: Razor Fang (5% chance)."}
+{"id": "held-items-drampa", "text": "In the wild, Drampa can be found holding: Persim Berry (5% chance)."}
+{"id": "held-items-jangmo-o", "text": "In the wild, Jangmo-o can be found holding: Razor Claw (5% chance)."}
+{"id": "held-items-hakamo-o", "text": "In the wild, Hakamo-o can be found holding: Razor Claw (5% chance)."}
+{"id": "held-items-kommo-o", "text": "In the wild, Kommo-o can be found holding: Razor Claw (50% chance)."}
