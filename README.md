@@ -1,4 +1,4 @@
-# Pokemon RAG — Production-Grade Retrieval-Augmented Generation System
+# Pokemon RAG —  Retrieval-Augmented Generation System
 
 A domain-specific "ask-my-Pokedex" RAG system built to demonstrate
 production RAG engineering practices: hybrid retrieval, re-ranking,
