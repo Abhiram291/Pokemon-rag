@@ -7,6 +7,19 @@ and an automated data-refresh pipeline.
 
 ## Architecture
 
+[![PokeRAG architecture diagram](docs/architecture.svg)](https://abhiram291.github.io/pokemon-rag/)
+
+**[Explore the interactive architecture →](https://abhiram291.github.io/pokemon-rag/)**
+Click any component for an explanation and a link to the exact source lines.
+
+**[View the code-health report →](https://abhiram291.github.io/pokemon-rag/code-health.html)**
+Dependency star map, 3D module view and complexity findings, generated with
+[Archify](https://github.com/tt-a1i/archify). Both pages are snapshots of commit
+`24e4865`; see [Regenerating the architecture docs](#regenerating-the-architecture-docs).
+
+<details>
+<summary>Text version</summary>
+
 ```
 PokeAPI CSVs (184 files)
         |
@@ -21,6 +34,8 @@ Citation gate  ->  declines if nothing scores above threshold
         |
 Generation (Gemini)  ->  cited, grounded answer
 ```
+
+</details>
 
 A separate **evaluation harness** (`eval/`) runs a 26-question golden
 dataset through the exact same pipeline and scores it with RAGAS
@@ -171,3 +186,25 @@ once this is in a repo — see below).
 
 Python 3.11 · BM25 (rank_bm25) · sentence-transformers + ChromaDB ·
 Google Gemini API · RAGAS · PokeAPI (data source)
+
+## Regenerating the architecture docs
+
+`docs/` holds the published architecture diagram (`index.html`), its static
+image (`architecture.svg`), the code-health report (`code-health.html`) and the
+diagram source (`architecture.json`). They are served with GitHub Pages from
+the `docs/` folder. With the [Archify](https://github.com/tt-a1i/archify)
+skill installed (`<archify>` below is its install folder):
+
+```bash
+# Rebuild the diagram after editing docs/architecture.json
+# (also update meta.repository.revision to the new commit)
+node <archify>/bin/archify.mjs finalize architecture docs/architecture.json docs/index.html --repo-root . --quality showcase
+node <archify>/bin/export-svg.mjs docs/index.html docs/architecture.svg auto
+
+# Re-run the code-health analysis, then copy the report into docs/
+node <archify>/bin/archify.mjs code-analysis prepare . --out .archify/analysis --language py --ir docs/architecture.json
+cp .archify/analysis/analysis/repo.analysis.html docs/code-health.html
+```
+
+The analysis report embeds the local paths it was run with; replace them
+before committing a new copy.

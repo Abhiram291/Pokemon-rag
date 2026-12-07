@@ -1,0 +1,624 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "PokeRAG Architecture",
+    "output": "docs/index.html",
+    "quality_profile": "showcase",
+    "locale": "en",
+    "repository": {
+      "url": "https://github.com/Abhiram291/pokemon-rag.git",
+      "provider": "github",
+      "link_mode": "web",
+      "revision": "24e48654003f23b36681c7be8f0aa13f093a2a4a"
+    }
+  },
+  "layout": {
+    "mode": "auto"
+  },
+  "components": [
+    {
+      "id": "user",
+      "type": "external",
+      "label": "User",
+      "sublabel": "python ask.py \"…\"",
+      "icon": "person",
+      "sources": [
+        {
+          "path": "ask.py",
+          "line": 46,
+          "end_line": 58
+        }
+      ],
+      "pos": [
+        910,
+        460
+      ],
+      "size": [
+        160,
+        60
+      ]
+    },
+    {
+      "id": "ask",
+      "type": "frontend",
+      "label": "ask.py",
+      "sublabel": "CLI orchestrator",
+      "explanation": "ask.py loads the corpus, builds the retriever and a top-5 reranker, then calls retrieve, rerank, citation_gate and (only on 'answer') generate_answer in sequence. Arrows between pipeline stages show the data handed from one stage to the next.",
+      "sources": [
+        {
+          "path": "ask.py",
+          "line": 21,
+          "end_line": 58
+        }
+      ],
+      "pos": [
+        620,
+        460
+      ],
+      "size": [
+        160,
+        60
+      ]
+    },
+    {
+      "id": "retriever",
+      "type": "backend",
+      "label": "FederatedHybridRetriever",
+      "sublabel": "BM25 + vectors per source, RRF",
+      "explanation": "One BM25 index and one Chroma collection per document source (10 sources). Pulls per_source_k=8 candidates from each source and each method, then fuses all lists with Reciprocal Rank Fusion (k=60), so small sources are never crowded out.",
+      "sources": [
+        {
+          "path": "retriever.py",
+          "line": 61,
+          "end_line": 85
+        },
+        {
+          "path": "retriever.py",
+          "line": 129,
+          "end_line": 156
+        }
+      ],
+      "pos": [
+        620,
+        590
+      ],
+      "size": [
+        160,
+        60
+      ]
+    },
+    {
+      "id": "chroma",
+      "type": "database",
+      "label": "Chroma vector store",
+      "sublabel": "./chroma_db · MiniLM-L6-v2",
+      "explanation": "Persistent Chroma client with one collection per source (pokemon_<source>). Only new or changed documents are upserted (embedded); stale ids are deleted on load.",
+      "sources": [
+        {
+          "path": "retriever.py",
+          "line": 48,
+          "end_line": 49
+        },
+        {
+          "path": "retriever.py",
+          "line": 95,
+          "end_line": 125
+        }
+      ],
+      "pos": [
+        330,
+        590
+      ],
+      "size": [
+        160,
+        60
+      ]
+    },
+    {
+      "id": "reranker",
+      "type": "backend",
+      "label": "Reranker",
+      "sublabel": "term overlap + TF-IDF · top 5",
+      "explanation": "Lexical stand-in for a cross-encoder: score = 0.65 × query-term overlap + 0.35 × TF-IDF cosine, computed against the fused candidates only; keeps the top 5.",
+      "sources": [
+        {
+          "path": "reranker.py",
+          "line": 31,
+          "end_line": 58
+        }
+      ],
+      "pos": [
+        620,
+        720
+      ],
+      "size": [
+        160,
+        60
+      ]
+    },
+    {
+      "id": "gate",
+      "type": "security",
+      "label": "Citation gate",
+      "sublabel": "decline if top score < 0.4",
+      "sources": [
+        {
+          "path": "reranker.py",
+          "line": 61,
+          "end_line": 68
+        }
+      ],
+      "pos": [
+        620,
+        850
+      ],
+      "size": [
+        160,
+        60
+      ]
+    },
+    {
+      "id": "generation",
+      "type": "backend",
+      "label": "generation.py",
+      "sublabel": "builds cited context prompt",
+      "sources": [
+        {
+          "path": "generation.py",
+          "line": 30,
+          "end_line": 42
+        }
+      ],
+      "pos": [
+        620,
+        980
+      ],
+      "size": [
+        160,
+        60
+      ]
+    },
+    {
+      "id": "prompt",
+      "type": "database",
+      "label": "Versioned prompt",
+      "sublabel": "prompts/system_answer.yaml",
+      "sources": [
+        {
+          "path": "prompt_loader.py",
+          "line": 6,
+          "end_line": 16
+        }
+      ],
+      "pos": [
+        330,
+        980
+      ],
+      "size": [
+        160,
+        60
+      ]
+    },
+    {
+      "id": "gemini",
+      "type": "cloud",
+      "label": "Gemini API",
+      "sublabel": "gemini-3.5-flash-lite",
+      "sources": [
+        {
+          "path": "generation.py",
+          "line": 27
+        },
+        {
+          "path": "eval/run_eval.py",
+          "line": 74,
+          "end_line": 80
+        }
+      ],
+      "pos": [
+        620,
+        1110
+      ],
+      "size": [
+        160,
+        60
+      ]
+    },
+    {
+      "id": "corpus",
+      "type": "database",
+      "label": "JSONL knowledge base",
+      "sublabel": "10 *_docs.jsonl · ~7.1k docs",
+      "sources": [
+        {
+          "path": "load_corpus.py",
+          "line": 16,
+          "end_line": 47
+        }
+      ],
+      "pos": [
+        330,
+        300
+      ],
+      "size": [
+        160,
+        60
+      ]
+    },
+    {
+      "id": "pokeapi",
+      "type": "external",
+      "label": "PokeAPI GitHub",
+      "sublabel": "master.tar.gz",
+      "sources": [
+        {
+          "path": "download_pokeapi_csvs.py",
+          "line": 19,
+          "end_line": 37
+        }
+      ],
+      "pos": [
+        910,
+        300
+      ],
+      "size": [
+        160,
+        60
+      ]
+    },
+    {
+      "id": "csvs",
+      "type": "database",
+      "label": "PokeAPI CSVs",
+      "sublabel": "../pokeapi/data/v2/csv",
+      "sources": [
+        {
+          "path": "common.py",
+          "line": 6,
+          "end_line": 12
+        }
+      ],
+      "pos": [
+        620,
+        170
+      ],
+      "size": [
+        160,
+        60
+      ]
+    },
+    {
+      "id": "builders",
+      "type": "backend",
+      "label": "10 doc builders",
+      "sublabel": "build_*_docs.py",
+      "explanation": "build_all.py runs each build_*_docs.py as a subprocess; each builder reads CSVs via common.load_csv and fully rewrites its own JSONL file.",
+      "sources": [
+        {
+          "path": "build_all.py",
+          "line": 16,
+          "end_line": 58
+        },
+        {
+          "path": "build_pokemon_docs.py",
+          "line": 108,
+          "end_line": 112
+        }
+      ],
+      "pos": [
+        330,
+        170
+      ],
+      "size": [
+        160,
+        60
+      ]
+    },
+    {
+      "id": "refresh",
+      "type": "backend",
+      "label": "refresh_pipeline.py",
+      "sublabel": "SHA-256 change detection",
+      "explanation": "Downloads fresh CSVs (unless --skip-download), hashes every CSV against csv_manifest.json, maps changed CSVs to dependent builders, reruns only those, diffs JSONL by id and saves the new manifest.",
+      "sources": [
+        {
+          "path": "refresh_pipeline.py",
+          "line": 130,
+          "end_line": 145
+        },
+        {
+          "path": "refresh_pipeline.py",
+          "line": 179,
+          "end_line": 243
+        }
+      ],
+      "pos": [
+        620,
+        40
+      ],
+      "size": [
+        160,
+        60
+      ]
+    },
+    {
+      "id": "manifest",
+      "type": "database",
+      "label": "csv_manifest.json",
+      "sublabel": "last-known CSV hashes",
+      "sources": [
+        {
+          "path": "refresh_pipeline.py",
+          "line": 46
+        },
+        {
+          "path": "refresh_pipeline.py",
+          "line": 119,
+          "end_line": 127
+        }
+      ],
+      "pos": [
+        910,
+        40
+      ],
+      "size": [
+        160,
+        60
+      ]
+    },
+    {
+      "id": "eval",
+      "type": "backend",
+      "label": "eval/run_eval.py",
+      "sublabel": "golden set → RAGAS gate",
+      "explanation": "Runs the 26-question golden set through the same retrieve → rerank → gate → generate steps, caches successful answers, scores faithfulness with RAGAS and exits non-zero below 0.75 or if an adversarial decline check fails.",
+      "sources": [
+        {
+          "path": "eval/run_eval.py",
+          "line": 111,
+          "end_line": 137
+        },
+        {
+          "path": "eval/run_eval.py",
+          "line": 364,
+          "end_line": 381
+        }
+      ],
+      "pos": [
+        910,
+        590
+      ],
+      "size": [
+        160,
+        60
+      ]
+    },
+    {
+      "id": "golden",
+      "type": "database",
+      "label": "Golden set + caches",
+      "sublabel": "eval/*.jsonl, results/*.json",
+      "sources": [
+        {
+          "path": "eval/run_eval.py",
+          "line": 70,
+          "end_line": 73
+        }
+      ],
+      "pos": [
+        910,
+        720
+      ],
+      "size": [
+        160,
+        60
+      ]
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Offline data pipeline",
+      "wraps": [
+        "csvs",
+        "builders",
+        "refresh",
+        "manifest"
+      ]
+    },
+    {
+      "kind": "region",
+      "label": "Online query pipeline (local)",
+      "wraps": [
+        "ask",
+        "retriever",
+        "chroma",
+        "reranker",
+        "gate",
+        "generation",
+        "prompt"
+      ]
+    },
+    {
+      "kind": "region",
+      "label": "Evaluation harness",
+      "wraps": [
+        "eval",
+        "golden"
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "id": "q",
+      "from": "user",
+      "to": "ask",
+      "label": "question",
+      "variant": "emphasis"
+    },
+    {
+      "id": "load",
+      "from": "corpus",
+      "to": "ask",
+      "label": "load_corpus()"
+    },
+    {
+      "id": "retrieve",
+      "from": "ask",
+      "to": "retriever",
+      "label": "corpus + query",
+      "variant": "emphasis"
+    },
+    {
+      "id": "vec",
+      "from": "retriever",
+      "to": "chroma",
+      "label": "upsert / query"
+    },
+    {
+      "id": "cands",
+      "from": "retriever",
+      "to": "reranker",
+      "label": "RRF candidates",
+      "variant": "emphasis"
+    },
+    {
+      "id": "top5",
+      "from": "reranker",
+      "to": "gate",
+      "label": "top 5 scored",
+      "variant": "emphasis"
+    },
+    {
+      "id": "pass",
+      "from": "gate",
+      "to": "generation",
+      "label": "answer: chunks",
+      "variant": "emphasis"
+    },
+    {
+      "id": "decline",
+      "from": "gate",
+      "to": "user",
+      "label": "decline message",
+      "variant": "dashed",
+      "fromSide": "right",
+      "toSide": "right"
+    },
+    {
+      "id": "tmpl",
+      "from": "prompt",
+      "to": "generation",
+      "label": "render()"
+    },
+    {
+      "id": "llm",
+      "from": "generation",
+      "to": "gemini",
+      "label": "generate_content",
+      "variant": "security"
+    },
+    {
+      "id": "ans",
+      "from": "generation",
+      "to": "user",
+      "label": "cited answer",
+      "variant": "emphasis",
+      "fromSide": "right",
+      "toSide": "right"
+    },
+    {
+      "id": "dl",
+      "from": "pokeapi",
+      "to": "csvs",
+      "label": "download + extract"
+    },
+    {
+      "id": "hash",
+      "from": "refresh",
+      "to": "csvs",
+      "label": "hash CSVs"
+    },
+    {
+      "id": "mf",
+      "from": "refresh",
+      "to": "manifest",
+      "label": "compare / save"
+    },
+    {
+      "id": "rerun",
+      "from": "refresh",
+      "to": "builders",
+      "label": "rerun changed only"
+    },
+    {
+      "id": "readcsv",
+      "from": "csvs",
+      "to": "builders",
+      "label": "load_csv()"
+    },
+    {
+      "id": "write",
+      "from": "builders",
+      "to": "corpus",
+      "label": "write JSONL"
+    },
+    {
+      "id": "gq",
+      "from": "golden",
+      "to": "eval",
+      "label": "26 Q&A"
+    },
+    {
+      "id": "same",
+      "from": "eval",
+      "to": "retriever",
+      "label": "same pipeline",
+      "variant": "dashed"
+    },
+    {
+      "id": "judge",
+      "from": "eval",
+      "to": "gemini",
+      "label": "RAGAS judge",
+      "variant": "dashed"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "amber",
+      "title": "Offline data pipeline",
+      "items": [
+        "PokeAPI CSVs → 10 builders → 10 JSONL sources",
+        "refresh_pipeline reruns only builders whose CSV hashes changed"
+      ]
+    },
+    {
+      "dot": "cyan",
+      "title": "Retrieval",
+      "items": [
+        "Separate BM25 + Chroma index per source",
+        "8 candidates per source per method, fused with RRF",
+        "Embeddings persisted; only changed docs re-embedded"
+      ]
+    },
+    {
+      "dot": "rose",
+      "title": "Gate & generation",
+      "items": [
+        "Lexical reranker keeps top 5",
+        "Gate declines when top score < 0.4 — no LLM call",
+        "Gemini answers from cited chunks only (needs GEMINI_API_KEY)"
+      ]
+    },
+    {
+      "dot": "violet",
+      "title": "Evaluation",
+      "items": [
+        "26 golden questions incl. adversarial declines",
+        "RAGAS faithfulness ≥ 0.75 or exit 1 (CI-ready)"
+      ]
+    }
+  ]
+}
