@@ -7,19 +7,19 @@ and an automated data-refresh pipeline.
 
 ## Architecture
 
-[![PokeRAG architecture diagram](docs/architecture.svg)](https://abhiram291.github.io/pokemon-rag/)
+[![PokeRAG architecture diagram](docs/architecture.svg)](https://abhiram291.github.io/Pokemon-rag/)
 
-**[Explore the interactive architecture →](https://abhiram291.github.io/pokemon-rag/)**
+**[Explore the interactive architecture →](https://abhiram291.github.io/Pokemon-rag/)**
 Click any component for an explanation and a link to the exact source lines.
 
-**[View the code-health report →](https://abhiram291.github.io/pokemon-rag/code-health.html)**
+**[View the code-health report →](https://abhiram291.github.io/Pokemon-rag/code-health.html)**
 Dependency star map, 3D module view and complexity findings, generated with
 [Archify](https://github.com/tt-a1i/archify). Both pages are snapshots of commit
 `24e4865`; see [Regenerating the architecture docs](#regenerating-the-architecture-docs).
 
-| [Atlas: every file and dependency →](https://abhiram291.github.io/pokemon-rag/code-health.html#atlas) | [Atlas 3D: modules by dependency layer →](https://abhiram291.github.io/pokemon-rag/code-health.html#atlas3d) |
+| [Atlas: every file and dependency →](https://abhiram291.github.io/Pokemon-rag/code-health.html#atlas) | [Atlas 3D: modules by dependency layer →](https://abhiram291.github.io/Pokemon-rag/code-health.html#atlas3d) |
 |---|---|
-| [![Atlas star map of the PokeRAG files](docs/images/atlas.png)](https://abhiram291.github.io/pokemon-rag/code-health.html#atlas) | [![Atlas 3D view of the PokeRAG modules](docs/images/atlas-3d.png)](https://abhiram291.github.io/pokemon-rag/code-health.html#atlas3d) |
+| [![Atlas star map of the PokeRAG files](docs/images/atlas.png)](https://abhiram291.github.io/Pokemon-rag/code-health.html#atlas) | [![Atlas 3D view of the PokeRAG modules](docs/images/atlas-3d.png)](https://abhiram291.github.io/Pokemon-rag/code-health.html#atlas3d) |
 
 <details>
 <summary>Text version</summary>
