@@ -22384,5 +22384,22 @@ html[data-theme="dark"] #bauify-atlas.atlas-page { --atlas-amber: #fbbf24; }
   window.__archifyAtlas3d = { mount, get view() { return mounted; } };
 })();
 </script>
+<script id="pokerag-view-links">
+/* Added for the PokeRAG docs: open the tab named in the URL (#diagram, #atlas,
+   #atlas3d) and keep the URL in step when a tab is clicked, so views can be linked. */
+(function () {
+  function sync() {
+    var v = (location.hash || '').slice(1);
+    var b = v && document.querySelector('.views-option[data-view="' + v + '"]');
+    if (b && b.getAttribute('aria-pressed') !== 'true') b.click();
+  }
+  addEventListener('hashchange', sync);
+  if (document.readyState === 'complete') sync(); else addEventListener('load', sync);
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('.views-option[data-view]');
+    if (b) history.replaceState(null, '', '#' + b.dataset.view);
+  });
+})();
+</script>
 </body>
 </html>

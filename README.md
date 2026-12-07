@@ -17,6 +17,10 @@ Dependency star map, 3D module view and complexity findings, generated with
 [Archify](https://github.com/tt-a1i/archify). Both pages are snapshots of commit
 `24e4865`; see [Regenerating the architecture docs](#regenerating-the-architecture-docs).
 
+| [Atlas: every file and dependency →](https://abhiram291.github.io/pokemon-rag/code-health.html#atlas) | [Atlas 3D: modules by dependency layer →](https://abhiram291.github.io/pokemon-rag/code-health.html#atlas3d) |
+|---|---|
+| [![Atlas star map of the PokeRAG files](docs/images/atlas.png)](https://abhiram291.github.io/pokemon-rag/code-health.html#atlas) | [![Atlas 3D view of the PokeRAG modules](docs/images/atlas-3d.png)](https://abhiram291.github.io/pokemon-rag/code-health.html#atlas3d) |
+
 <details>
 <summary>Text version</summary>
 
@@ -207,4 +211,7 @@ cp .archify/analysis/analysis/repo.analysis.html docs/code-health.html
 ```
 
 The analysis report embeds the local paths it was run with; replace them
-before committing a new copy.
+before committing a new copy. The published `docs/code-health.html` also
+carries a small added script (`<script id="pokerag-view-links">`, just before
+`</body>`) that lets `#atlas` and `#atlas3d` links open those tabs; copy it
+into a regenerated report to keep the README links working.
